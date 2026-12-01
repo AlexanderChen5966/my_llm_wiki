@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "Video 2 GLSL 是 gokaygokay 在 X 展示的實驗，讓 Claude Opus 5.5 把 20 秒影片重建成單一 GLSL shader，156KB、無貼圖。本文整理開源 shader-skills 的做法、驗收流程、第三方實驗結果與版權限制。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Video 2 GLSL 是作者自述的實驗：一段 19.3 MB 的影片，被重建成 156 KB 的程式碼，沒有貼圖，也沒有任何影片畫格，只靠數學在螢幕上重畫同樣的畫面。
 

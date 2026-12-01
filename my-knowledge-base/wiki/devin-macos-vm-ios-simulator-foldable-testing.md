@@ -65,3 +65,4 @@ Nader Dabit 展示 Devin 在 macOS 雲端 VM 開發與測試 iPhone Duo（折疊
 - [[agent-device-cross-platform-testing]] — 本機路線：agent-device／Mobile MCP 操作 iOS Simulator 與真機；本篇是雲端 VM＋Computer Use、無實機的路線
 - [[devin-two-years-intelligence-saturation]] — Devin 產品與 Cognition 觀點背景
 - [[agent-operated-tools-permission-and-acceptance-snapshot-2026-10]] — 📎 2026-11-05 新增：Cursor Computer Use 同類路線（macOS 權限要授給輔助程式、檢查指令不證明權限生效）與其他代理操作工具的權限對照
+- [[github-cloud-runner-ai-mobile-app-dev]] — 📎 2026-12-01 新增：同類「雲端跑模擬器」路線改用 GitHub Actions Runner＋Claude Code 雲端 session（Xcode 27／Flutter 雙平台錄影與上架截圖），同樣只是模擬器證據

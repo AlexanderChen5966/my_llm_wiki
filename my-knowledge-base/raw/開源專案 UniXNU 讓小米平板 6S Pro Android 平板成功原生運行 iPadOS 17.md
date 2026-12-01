@@ -8,7 +8,7 @@ created: 2026-11-03
 description: "這個專案的正式名稱叫 UniXNU，由開發者 sharky_dev 與 bluse50 主導，原始貼文 10 月 19 日發出，說得很直接：「我們團隊在搭載 Snapdragon 8 Gen 2 晶片的小米平板 6S Pro 上，成功讓 iPadOS 17"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 由於 AI 的加持，現在各種系統的移植與模擬變的比以前簡單很多，如之前介紹過的 [**AnyPS5**](https://www.kocpc.com.tw/archives/tag/anyps5) 、 **[HackiOS](https://www.kocpc.com.tw/archives/tag/hackios)** 等之類都是，最近在網路上又出現一個全新專案「UniXNU」，可以將 Android 版安裝 iPadOS 系統。目前不管是滑動、開啟設定、拉下通知中心，操作都跟真的 iPad 沒兩樣。不到 48 小時，同一個開發團隊再發一支短片，這次宣告 GPU 驅動也通了，畫面由高通 Adreno 740 硬體直接合成。  
 

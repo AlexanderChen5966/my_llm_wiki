@@ -8,7 +8,7 @@ created: 2026-10-27
 description: "Three.js Assets 是一個以網頁 3D 與 three.js 為核心的素材平台，提供可用於專案的 3D 模型、主題素材包與瀏覽器創作工具，也支援 API、MCP、Blender 和 Unity 整合。本文整理它的主要功能、授權方式與適合的使用情境。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 網站連結 [https://threejsassets.com/](https://threejsassets.com/)
 

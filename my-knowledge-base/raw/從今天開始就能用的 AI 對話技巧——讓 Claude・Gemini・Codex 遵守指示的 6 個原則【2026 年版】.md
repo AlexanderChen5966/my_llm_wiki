@@ -7,7 +7,7 @@ created: 2026-10-21
 description: "[](#%E3%81%AF%E3%81%98%E3%82%81%E3%81%ABai-%E3%81%8C%E6%8C%87%E7%A4%BA%E3%82%92%E5%AE%88%E3%82%89%E3%81%AA%E3%81%84%E3%81%AE%E3%81%AF%E3%81%AA%E3%81%9..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [10月19日](https://codelove.tw/@tony/post/x0nRDa "2026-10-19 09:15:08")
 

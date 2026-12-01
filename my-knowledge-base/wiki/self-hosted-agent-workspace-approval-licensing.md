@@ -6,6 +6,7 @@ source: https://www.aiposthub.com/copilotkit-openbot-10-self-hosting-license-app
 source_2: https://www.aiposthub.com/open-webui-0131-tether-coding-agents-upgrade-license/（aiposthub／Philo〈Open WebUI0.13.1 讓 Claude Code 與 Codex 進模型選單：Tether、工具核准與升級怎麼看？〉，2026-11-09；依 GitHub 發行說明與 Tether LICENSE 整理，未實測）
 source_3: https://www.aiposthub.com/openclaw-enterprise-persistent-agent-pilot-guide/（aiposthub〈OpenClaw Enterprise 開放企業代理平臺〉，2026-10-01；補充資料）
 source_4: https://www.aiposthub.com/openduet-self-host-dependencies/（aiposthub〈OpenDuet 自架教學：開源助理需要哪些服務，模型費用與資料流向怎麼查〉，2026-11-11；補充資料）
+source_5: https://www.aiposthub.com/tencent-octop-self-hosted-ai-workspace-claude-code-acp-guide/（aiposthub／Philo〈Tencent Octop 是什麼？開源自架 AI 工作台，多使用者、多代理與 Claude Code 怎麼接〉，2026-10-20；補充資料）
 official_refs:
   - https://github.com/open-webui/open-webui/releases/tag/v0.13.1
   - https://github.com/open-webui/tether/blob/main/LICENSE
@@ -100,6 +101,15 @@ asset_value: 60
 - 自架仍需 CopilotKit Intelligence 專案（對話與記憶）、資料庫、存憑證用的加密金鑰——呼應本條「記憶元件另授權、另一條資料路徑」
 - **依賴表**（比「支援自架」更接近部署決定）：程式與執行環境（誰更新、備份、排錯）／模型服務（哪家、誰付費）／對話與記憶（存哪、怎麼刪與匯出）／電腦與工具（能開哪些網站、能寫哪些服務）
 - 第一個試用任務：無敏感資料、可人工核對（例：整理指定公開頁面的更新、輸出帶來源的草稿），成功條件寫成「讀了哪些頁、找到哪些變動、結果放哪」
+
+**2026-12-01 補充（來源：aiposthub／Philo〈Tencent Octop 是什麼？開源自架 AI 工作台，多使用者、多代理與 Claude Code 怎麼接〉，https://www.aiposthub.com/tencent-octop-self-hosted-ai-workspace-claude-code-acp-guide/ ，2026-10-20）**：依官方 GitHub 與文件整理（1.0.2 版、MIT），🔴 **作者未實測**，文中控制台截圖為官方 v0.9.8。
+
+- **第四個自架例子，多使用者＋多代理**：TencentCloud 開源的 Octop，單一 Python 程序同時提供網頁、命令列、聊天軟體串接（飛書、釘釘、Telegram、Discord…）與排程；每位使用者可建多個「專家」（代理），各有工作區、模型、頻道與排程；團隊（主持專家派工）仍是 Beta
+- **接 Claude Code／Codex 是經 ACP（Agent Client Protocol）委派，不是內建**：外送方向在專家上開 `acp_runner`，把工作交給主機上已安裝、已登入的 Claude Code、Codex、OpenCode、Cursor CLI 等；內送方向 `octop acp` 讓 Zed 等編輯器把專家當程式代理用。目前只走 stdio、無 HTTP；外部代理的帳號、額度、權限仍由各工具自管
+- 呼應本條「核准」：外部代理要求權限時提示出現在聊天裡由人選；但官方預設 `npx -y` 啟動 Zed 維護的轉接套件，等於免確認下載執行 npm 程式，先確認套件名再啟用
+- 呼應本條「自架≠資料不外送」：選雲端模型對話仍外送；README 說敏感資料離開工作區前會遮蔽，但未說明範圍與規則；compose 檔 Langfuse tracing **預設 true**、金鑰留空時是否送資料文件未說明
+- 呼應本條「單人預設不能直接公開」：直接安裝預設只綁 127.0.0.1，但**官方建議正式環境用的 Docker compose 預設綁 0.0.0.0**；各專家的 API 金鑰存在 SQLite `providers` 表、未說明是否加密（資料庫與備份都當機密）；`rotate-jwt-secret` 會直接覆蓋舊密鑰、無不停機輪替
+- 一行安裝腳本放在騰訊雲物件儲存網址（非 GitHub），先下載讀過或改用 pip／Docker
 
 ## 相關連結
 

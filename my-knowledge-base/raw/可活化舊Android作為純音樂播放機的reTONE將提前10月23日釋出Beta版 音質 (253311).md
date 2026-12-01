@@ -8,7 +8,7 @@ created: 2026-10-27
 description: "Chevelle.fu發佈可活化舊Android作為純音樂播放機的reTONE將提前10月23日釋出Beta版，最新資訊於2026-10-26 12:36：調優先考慮音質與播放器而非維持手機功能明日 10 月 23 日の夜、reTONE の最初のバージョン（ベータ）を公開します。 その前に、少しだけ...#(253311)"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 ![](https://bucket-image.inkmaginecms.com/version/mobile/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/10/1f00e645-326e-4c1f-86cc-35bb68568203.webp)
 

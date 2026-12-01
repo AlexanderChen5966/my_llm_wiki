@@ -3,6 +3,7 @@ title: 傳遞指令的七種載體：判斷「這條指令放錯地方了」
 date: 2026-08-19
 tags: [ai/claude, ai/prompt-engineering]
 source: https://zhuanlan.zhihu.com/p/2059733450484199819（中譯，原文為 Anthropic 官方 blog：claude.com/blog/steering-claude-code-skills-hooks-rules-subagents-and-more）
+source_2: https://codelove.tw/@tony/post/3jAopx（〈實際試用的 Claude 便利技巧 20 選總整理〉，2026-10-28；原文 https://qiita.com/N-Kyo/items/bf4a3a2185db2d28eee5 ；補充資料）
 type: article
 status: processed
 asset_value: 82
@@ -111,6 +112,13 @@ asset_value: 82
 
 ⚠️ 所以它適合「這一次要特別交代的編碼標準／輸出格式」，**不適合長期規範**（長期的該進檔案）。
 
+**2026-12-01 補充（來源：〈實際試用的 Claude 便利技巧 20 選總整理〉，https://codelove.tw/@tony/post/3jAopx ，codelove.tw 翻譯 Qiita 原文 https://qiita.com/N-Kyo/items/bf4a3a2185db2d28eee5 ，2026-10-28）**：作者（自述受訓中新人）以同一份 Terraform 專案實測；測試資料夾無 AWS 資源與連線，功能與費用以 2026-10 為準。本條只取有實測、且呼應症狀 ② 的兩點，其餘 20 項功能清單不收。
+
+- 🔴 **`permissions.deny` 會被繞過，症狀 ② 的「確定性護欄」要疊兩層**：`Bash(terraform apply:*)` 只做字面前綴比對，`terraform -chdir=env/prod apply`（指令前加選項）、`bash -c 'terraform apply'`（包一層 shell）、`/usr/local/bin/terraform apply`（絕對路徑）都擋不住；用 `&&`／`;` 串接的會被拆開判斷，仍擋得住。官方文件明言 deny 規則不是安全邊界
+- **第二層：`PreToolUse` Hook 讀整段命令字串、命中就 `exit 2`**（作者範例：`jq -r '.tool_input.command'` 後 `grep -Eq 'terraform.*(apply|destroy)'`），比 permissions 更早擋下；代價是偏寬鬆，`terraform plan -destroy` 也會被擋。`PostToolUse` Hook 自動 `terraform fmt`，不用另外交代格式
+- **工具清零不等於沒問題**：`/goal` 把 trivy 的 HIGH／CRITICAL 由 6 件降到 0 件（4 件修正、2 件因架構圖設計寫進 README 排除）後，再派 3 個子代理從安全性／成本／可用性平行審查，仍找出 **3 件 High**（三者都建議加 S3 Gateway Endpoint）——靜態分析與 AI 審查要併用（單次實測）
+- 套用別人寫的 Hooks 前先看內容：Hook 以你的權限執行任意命令
+
 ## 相關連結
 - [[synthesis/synthesis-claude-code-internals]] — **本篇為其來源之一**（2026-09-03 重跑，6→8 篇）：官方載體選擇判準，與「每輪組裝」機制互為使用面與機制面
 - [[claude-code-output-styles-concise]] — 七種載體之一（輸出樣式）的實測：🔑 **Concise 縮短的是說明文字，不是資訊**
@@ -124,3 +132,4 @@ asset_value: 82
 - [[claude-agents-skill-file-comparison]] — agents／skill 檔案格式對照
 - [[ai-skills-mcp-plugins-agents-comparison]] — Skills／MCP／Plugins／Agents 的定位比較
 - [[claude-code-mods-overview]] — 2026-10 新增的 App 層擴充：不是跟模型講話，而是改 Claude Code 本身；判斷『指令放哪』時多了這一格
+- 📎 2026-12-01：[[ai-instruction-compliance-six-principles]] — 跨三家 CLI 的實測版：指示夾在資料中段幾乎不被遵守（0/9）、改指示檔開頭破壞快取、SKILL 未用只 +28 tokens

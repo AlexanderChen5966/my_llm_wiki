@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "Tencent Octop 是 MIT 授權的開源自架 AI 工作台，一個程序同時提供網頁、命令列、聊天軟體串接與排程。本文依官方 GitHub 與文件，說明安裝、多使用者與多代理、Claude Code 與 Codex 的接法，以及資料與權限限制。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 2026 年 10 月 19 日，X 上有兩則貼文介紹 Tencent 的 Octop，其中 iam\_chonchol 的那則約有 250 個讚、7.5 萬次瀏覽。
 

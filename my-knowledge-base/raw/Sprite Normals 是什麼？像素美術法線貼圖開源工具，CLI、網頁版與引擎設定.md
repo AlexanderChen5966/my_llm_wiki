@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "Sprite Normals 是 Sprite Fusion 在 2026 年 10 月 19 日公開的 MIT 開源工具，可為像素角色、動畫與圖集產生法線貼圖。本文說明它的演算法並非生成式 AI、網頁版與命令列用法、Godot 與 Unity 設定、輸入限制，以及哪些情況效果有限。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Sprite Normals 要解決的問題很具體：你畫好一隻 32×32 的像素角色，想讓它在移動的光源下有立體感，卻不想為每個動畫格重畫光影。
 

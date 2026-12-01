@@ -165,3 +165,4 @@ Muki 的觀察：OpenAI Ultra Mode 同時調度多個 Agent 並行跑子任務�
 - [[steering-claude-seven-carriers]] — 判斷順序第③層：官方對「指令該放哪個載體」的五個判準
 - [[ai-usage-five-levels]] — 第 5 層升級前提：重複 + 可驗收 + 有價值
 - [[ai-autonomy-by-rule-clarity-verifiability-reversibility]] — 下一個問題：封裝之後，讓 AI 做到哪一步（寫／報告／改副本）（2026-09-29 新增）
+- [[github-cloud-runner-ai-mobile-app-dev]] — 實例：AI 首次跑 Flutter 雲端錄影流程試錯多次，做完請它把過程沉澱成 `flutter-ci-demo-recording` skill（2026-12-01 新增）

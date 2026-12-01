@@ -7,7 +7,7 @@ created: 2026-10-20
 description: "Hoi hoi! 👋我是 @nyaomaru，一位目前正在打造 AI 輔助 CHANGELOG 產生器，並且在實驗 Jev 的前端工程師。😸最近，我一直在思考一個問題。我們要怎麼從 Pull Request 中抽取出這段內容```md## WhyThe previous imp..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [10月12日](https://codelove.tw/@tony/post/3V2b73 "2026-10-12 08:01:48")
 

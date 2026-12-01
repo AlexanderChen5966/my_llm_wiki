@@ -8,7 +8,7 @@ created: 2026-10-27
 description: "Poki 是免安裝的免費線上遊戲平台，打開瀏覽器即可遊玩，並可依動作、賽車、益智、雙人與多人等類型探索遊戲。無論想快速玩一局、和朋友同樂，或在手機與電腦間切換，都能從分類與熱門推薦找到新選擇。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 網站連結 [https://poki.com/](https://poki.com/)
 

@@ -7,7 +7,7 @@ created: 2026-10-30
 description: "[](#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)前言---------------------------------------------我開始使用 Claude 之後，整理了 20 個實際試過、看起來能提升工作效率的功能。  這篇文章的特色是，我是透過..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [10月28日](https://codelove.tw/@tony/post/3jAopx "2026-10-28 17:03:30")
 

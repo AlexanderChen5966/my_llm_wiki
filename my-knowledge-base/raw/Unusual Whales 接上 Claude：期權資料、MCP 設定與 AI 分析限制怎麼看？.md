@@ -8,7 +8,7 @@ created: 2026-11-03
 description: "Unusual Whales Claude 連接器把市場資料帶進對話。解析帳號登入與 API 兩條路徑、資料延遲、期權查詢與驗證方式，避免把資金流當股價預測。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Unusual Whales Claude 連接器讓使用者能用自然語言查詢市場資料，再在同一個對話裡追問。這對原本就會看資料的人，有機會減少切換網站與整理表格的時間。
 

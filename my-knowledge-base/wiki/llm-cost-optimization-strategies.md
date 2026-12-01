@@ -136,6 +136,7 @@ Agent 系統比單次聊天多消耗 3-10x token（規劃 + 工具選擇 + 執�
 - [[claude-opus-5-5-release-notes]] — Opus 5.5 單價降 20%、cache read 降 60%，「成本降 40%」要用合格任務成本驗證
 - [[claude-code-prompt-audit-scope-trap]] — `/doctor prompt-audit` 在 `-p` 下看不到 `~/.claude`，實際有效的是設定化石偵測（與下方「Claude API 官方三招」段的 `/claude-api prompt-audit` 依本機 changelog 為不同指令，待官方文件核對）
 - [[gpt-6-astra-prompting-guide]] — OpenAI GPT-6 單次輸入 >272K tokens 整筆加價（輸入與快取 2 倍、輸出 1.5 倍），長 context 任務要算進每任務成本（2026-09-29 補）
+- [[microsoft-tokeneconomizer-claude-code-benchmark]] — 第一層快取的反面教材：工具 schema 少 29% token 只省 6.2% 美元；附加呼叫的路由模型要指定完整 ID（`haiku` 別名實測跑 Sonnet）；同設定 Opus 5.5 省 6.3%、Fable 5.1 省 14.8%，不能用牌價換算（2026-12-01 補）
 
 ## 補充資料：5 個省 Token 好習慣（PDF 處理差 22 倍）
 

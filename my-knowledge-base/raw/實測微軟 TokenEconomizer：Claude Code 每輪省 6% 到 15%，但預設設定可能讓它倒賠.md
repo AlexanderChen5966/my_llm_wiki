@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "微軟研究院、Microsoft Security 與加州大學柏克萊分校的團隊在 10 月中旬開源了 TokenEconomizer，主打「不換模型、不改代理程式，就能降低 coding agent 在常用 repo 裡的花費」。論文（arXiv:2610.22732）在 SWE-Bench 277…"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 微軟研究院、Microsoft Security 與加州大學柏克萊分校的團隊在 10 月中旬開源了 [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) ，主打「不換模型、不改代理程式，就能降低 coding agent 在常用 repo 裡的花費」。 [論文（arXiv:2610.22732](https://arxiv.org/abs/2610.22732) ）在 SWE-Bench 277 題上回報五組代理與模型組合的成本降低 18.4% 到 30.9%。專案上架兩週多就累積兩千多顆星。
 

@@ -7,7 +7,7 @@ created: 2026-10-14
 description: "*Jev 是個很厲害的決策模型。Gemini Flash-Lite 則是沒什麼人談論的那個模型，但它速度快、準確，而且幾乎免費。以下是我們在兩者之間做選擇時量測到的結果，以及為什麼這組搭配是成本最低的方案。*![我讓 Jev 達到零錯誤了，但我還是在用 Flash-Lite。](https://..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [10月10日](https://codelove.tw/@tony/post/aYWybx "2026-10-10 08:30:13")
 

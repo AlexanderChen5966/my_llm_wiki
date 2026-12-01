@@ -120,3 +120,4 @@ aiposthub 從玩家測試端講同一件事：「到第二段斜坡時，向左�
 - [[awesome-gamedev-agent-skills-router-pattern]] — 跨引擎遊戲開發技能庫
 - [[ai-collaboration-five-step-acceptance-criteria]] — 動工前先定義「什麼叫做完」；本條是它在遊戲開發的具體版本
 - [[agent-bug-fix-eval-green-is-not-correct]] — 測試會過不代表任務成功；對應「只做了程式檢查不可宣稱已實玩」
+- 📎 2026-12-01：[[agent-friendly-asset-libraries]] — GLB 模型與像素特效從哪來：3D Garden／Three.js Assets 附 MCP、可商用但不可轉散布原始檔（皆未實測）

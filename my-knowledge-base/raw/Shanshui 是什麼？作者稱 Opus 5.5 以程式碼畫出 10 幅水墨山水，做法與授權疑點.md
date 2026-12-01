@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "Shanshui 是 Leon Lin 開源的 60 秒水墨山水短片，貼文稱由 Opus 5.5 以約 2.2 萬行 JavaScript 畫出十幅畫，連音效與配樂也由程式合成。本文整理畫面與配樂的做法、倉庫能驗證與不能驗證的部分、MIT 授權與參考畫來源的疑問，以及怎麼自己跑。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Shanshui 是一部 60 秒的水墨山水短片，十幅畫從竹林山谷一路走到雪中寺廟。倉庫的 README 寫明，過程裡沒有載入任何圖片、貼圖、字型或音訊樣本，畫面與配樂都是程式在執行時算出來的。
 

@@ -75,3 +75,4 @@ asset_value: 27
 - [[context7-mcp-server-guide]] — 同為「讓 AI 先查官方文件再動手」的 MCP 用法
 - 📎 2026-10-30：[[claude-code-ui-design-tools-10-repos-fact-check]] — 同作者的 10 個 UI 設計專案查核（Arc UI 不在十項內，本篇為其延伸閱讀；截至 2026-10-15 狀態）
 - 📎 2026-11-19：[[ai-ui-acceptance-unslop-and-design-reference]] — 說出元件名字（Modal／Popover／Tooltip／Toast）或把行為寫清楚的小實驗，與元件互動驗收表
+- 📎 2026-12-01：[[agent-friendly-asset-libraries]] — 同類元件庫 Cult UI（shadcn MCP）與 3D／像素特效素材庫的授權 × 代理接入 × 輸出格式對照（皆未實測）

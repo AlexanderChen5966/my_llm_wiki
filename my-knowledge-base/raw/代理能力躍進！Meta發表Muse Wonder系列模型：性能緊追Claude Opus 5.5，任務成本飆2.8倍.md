@@ -8,7 +8,7 @@ created: 2026-10-13
 description: "Meta發表Muse Wonder系列前沿模型，主打主動記憶與代理任務執行力。第三方評測其智慧指數達56分、較前代顯著進步，但任務成本高出2.8倍。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Meta於美國時間2026年10月12日發表Muse Wonder系列，包含Muse Wonder與Muse Wonder Full兩款模型，定位為「個人與專業AI代理」用的前沿模型，主打能跨對話記住使用者脈絡、遇到卡關會換方法把任務做完。
 

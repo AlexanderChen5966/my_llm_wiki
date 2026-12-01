@@ -8,7 +8,7 @@ created: 2026-10-14
 description: "Ramp 推出 Glass，把公司知識、共享技能、多人協作與專案費用放進 AI 工作區。了解官方內部案例、早期導入與評估方法，判斷團隊何時值得整合工作流程。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Ramp Glass 想解決的是，一位員工找到好的 AI 工作方法之後，其他同事如何直接接著使用。
 

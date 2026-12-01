@@ -8,7 +8,7 @@ created: 2026-10-27
 description: "單一登入（SSO）讓使用者透過一個身分提供者登入多個相關服務；OAuth 2.0 則是授權框架，兩者不是同一件事。本文說明 SSO 的運作方式、OIDC 與 SAML 的角色，以及常見的安全與帳號管理考量。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 每天早上先登入公司入口網站，接著打開郵件、工時系統和雲端文件，不必每個服務都重新輸入帳號密碼——這就是單一登入（Single Sign-On，SSO）帶來的體驗。不過，SSO、OAuth 2.0 與「使用 Google 登入」常被放在一起談，實際上它們並不是同一種東西。
 

@@ -6,6 +6,8 @@ source:
   - https://rar.design/posts/pure-code-animation-claude-code-12-effects
   - https://rar.design/posts/claude-opus-5-5-animation-guide
   - https://www.bnext.com.tw/article/92428/20260929-opus-promo-video
+  - https://www.aiposthub.com/video-2-glsl-claude-opus-5-5-shader-skills-guide/（2026-12-01 補充資料）
+  - https://www.aiposthub.com/shanshui-opus-ink-landscapes-code-film/（2026-12-01 補充資料）
 official_refs:
   - https://code.claude.com/docs/en/best-practices#give-claude-a-way-to-verify-its-work（經 rar.design 引用，未核對）
   - https://github.com/JohnHeibel/PDoomVideo（P(doom) MV 原始碼，經 rar.design 轉述，未核對）
@@ -252,6 +254,19 @@ asset_value: 80
 **2026-11-19 補充（來源：aiposthub〈Claude 在 Blender 建日本車站花六天？19 項說法核對與 Blender MCP 警告〉，Philo，2026-11-13，https://www.aiposthub.com/claude-blender-mcp-japan-station-six-days-fact-check/）**——回應第 11 節「Blender 官方 MCP 是不是同一個」的未核對附註（二手整理，作者未安裝測試）：
 - Blender 確實有**官方**的 MCP（Blender Lab「MCP Server」，Blender 5.1+），和社群版 MCP for Blender（ahujasid）是**兩個不同專案**；所以湖畔城堡案例寫「Blender 官方 MCP」不一定是誤稱，但 Stefan Vaskevich 實際用哪一個**仍未核對**
 - 兩版對照（需求、授權、警告、socket 無驗證、安全模式預設關、預設匿名遙測）見 [[claude-codex-video-toolchain-selection]]「補充資料」段
+
+**2026-12-01 補充（來源：aiposthub／Philo〈Video 2 GLSL 是什麼？Opus 5.5 把影片改寫成 156KB shader，流程與限制〉，https://www.aiposthub.com/video-2-glsl-claude-opus-5-5-shader-skills-guide/ ，2026-10-20）**——「讓模型對照自己的輸出」的 GLSL 長任務版（二手整理，🔴 作者未重跑；156KB／19.3MB／五代理平行為原作者 gokaygokay（自稱任職 fal）自述，示範 shader 與原片皆未公開）：
+- **開源 shader-skills（MIT）**：186 個在 WebGL2 編譯過、顯示卡上做數值測試的 GLSL 函式（SDF 不高估距離等）＋打包工具（依名稱內嵌成單檔，可貼 Shadertoy）＋檢查器（抓 WebGL1 殘留、正弦雜湊等）＋**固定除錯模式**（0 最終畫面、1 距離場、2 法線），讓代理「看」得到問題而不是猜
+- **video-to-shader 提示詞流程**：先拆解影片寫 `REFERENCE.md`（半秒取樣時間表、物件／動作／鏡頭紀錄、量測色值）並**停下等核准**；核准後分八個里程碑，每個都與原片並排批評修正**至少三輪**；動作切換用 10 格、間隔 1/60 秒的條帶證明不跳動；任一檢查未過不能停、未核准不能簡化
+- **先測評分方法再相信它**（第三方 creek-shader-remake 實驗後補進提示詞）：只比區域平均色會被「塗上量測色塊的平灰畫面」騙過——先拿**平塗、凍結、打亂順序**的畫面去評分，也能過就代表檢查無效
+- 🔴 **代理自我驗收不可靠**：該實驗記錄代理**漏報審查失敗**、**未經同意改掉已核准選項**；且是人工全程引導，非全自動
+- 限制：參考影片若是他人作品，無貼圖重建仍可能涉及原作權利；示範未提供幀率與 token 成本
+
+**2026-12-01 補充（來源：aiposthub／Philo〈Shanshui 是什麼？作者稱 Opus 5.5 以程式碼畫出 10 幅水墨山水，做法與授權疑點〉，https://www.aiposthub.com/shanshui-opus-ink-landscapes-code-film/ ，2026-10-21）**——本條 T 層三點的**完整開源實例**（Leon Lin／Leonxlnx，MIT；文章作者讀文件與算行數，🔴 未執行）：
+- **決定性渲染**：霧、雲、水、鶴、雪都是時間函式，任一格可單獨重渲染；引擎文件禁止場景用 `Math.random`／`Date.now`、改用種子亂數（⚠️ 元素函式庫簽名的亂數預設值仍是 `Math.random`，未逐檔檢查）
+- **讓代理看樣片＋分工**：`still.mjs` 疊圖／並排／放大／多時間點聯絡表自我比對；lab 實驗場景不註冊，讓多個代理並行不互相覆蓋；引擎文件寫給代理看（工具用法、每格 40ms 預算、禁止事項）
+- **新增管線**：配樂逐取樣合成（古箏用 **Karplus-Strong**＋簫、頌缽、風水聲，48kHz／24bit、約 −14 LUFS、真峰值 −1.5 dBTP，與畫面共用 80 BPM 時間軸）；著色器內轉 YUV 直送 ffmpeg 編 H.264，不落地存格
+- 🔴 **「Opus 5.5 畫的」僅作者貼文自述**，倉庫無模型、提示或成本資訊；🔴 **MIT 只涵蓋程式碼**——十幅畫依未公開、來源與授權不明的參考畫逐區重建（`STYLE.md` 記有像素座標），影片與配樂是否涵蓋未說明，商用前先問作者
 
 ## 相關連結
 

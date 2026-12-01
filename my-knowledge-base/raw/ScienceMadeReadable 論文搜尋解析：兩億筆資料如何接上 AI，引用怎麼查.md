@@ -8,7 +8,7 @@ created: 2026-10-13
 description: "ScienceMadeReadable 提供大規模論文搜尋與 MCP 入口。本文分清兩億筆紀錄、語意搜尋與摘要的範圍，示範如何追查 DOI、原文與研究限制。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 ScienceMadeReadable 的論文搜尋入口最近在 X 引發討論：AI 助手能查大型學術資料庫，研究資料似乎不必再靠一頁頁搜尋結果慢慢找。
 

@@ -118,6 +118,7 @@ Claude reads `AGENTS.md` from your next session on.」
 - [[claude-code-mods-overview]] — 據官方入門指南（數位時代轉述），Claude Code 的 AGENTS.md 支援與 `/diff` 面板本身就是用 Mods 做的
 - [[agents-md-untrusted-directory-hijack-forever-research]] — 讀到不可信 AGENTS.md 的後果：Forever 公開研究（真實事件為被攔下的安裝嘗試，其餘為受控測試）
 - 📎 2026-11-04：[[claude-md-guide]] 補充段 — aiposthub 二手整理官方 memory 文件：條件明載「工作目錄及上層」、`.claude/CLAUDE.md` 計入阻擋檔案、另有 `/config` 的 `claude-md-and-agents-md` 入口；並陳：新文稱用 `/memory` 查載入路徑，本條引官方稱 AGENTS.md 不出現在 `/memory`／`/context`，不裁決
+- 📎 2026-12-01：[[ai-instruction-compliance-six-principles]] — 三家 CLI 實測（2026-10-18～19）：Codex 只讀 `AGENTS.md` 前 32 KiB、Antigravity 讀 `AGENTS.md`＋`GEMINI.md`、無 S 的 `AGENT.md` 幾乎不讀；Claude Code 2.1.302 行為與本條判定一致
 
 ## 原始摘要
 

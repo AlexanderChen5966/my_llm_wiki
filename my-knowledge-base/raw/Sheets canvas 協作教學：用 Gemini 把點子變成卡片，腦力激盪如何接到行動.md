@@ -8,7 +8,7 @@ created: 2026-10-13
 description: "Google Workspace 展示用 Sheets canvas 建立協作腦力激盪看板。本文說明 Gemini 生成介面、單一資料分頁、共享權限與資料回寫，提供點子、投票和行動項目的準備與驗收方法。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Sheets canvas 這次的官方展示，把腦力激盪放進試算表：團隊可以用卡片整理點子、替構想投票，再分派行動項目。
 

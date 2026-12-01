@@ -180,3 +180,4 @@ Claude Code **2.1.260**（2026-09-03）進了 3 個 Fable 5.1 快取修正，發
 - [[agent-loop-explained]] — Agent Loop 概念；本篇補上「迴圈只有外層一個」的精確界定
 - [[mcp-stateless-architecture]] — MCP 也走 stateless，與本篇 Messages API 無狀態是同一設計哲學
 - [[synthesis-claude-code-internals]] — **本篇為其核心來源**（六篇整合精粹）；該精粹釐清了本篇「三層架構」與五層架構／四機制分工**不是競爭而是三個切面**（runtime / build-time / design-time）
+- [[microsoft-tokeneconomizer-claude-code-benchmark]] — 快取計價的實測後果：工具定義多以快取讀取計價，修剪 29% token 只省 6.2% 美元；MCP 工具因延後載入只列名稱，省下的主要是內建工具 schema（Claude Code 2.1.314）

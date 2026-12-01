@@ -8,7 +8,7 @@ created: 2026-10-27
 description: "GitHub 的雲端 Runner 讓我們能用大部分的電腦和手機開發 Flutter App，生成在 iOS & Android 運行的 App。不需要花時間安裝 Flutter SDK、Android Studio、Xcode 和模擬器，只要一台能連網用雲端 AI 的裝置，即可"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 GitHub 的雲端 Runner 讓我們能用大部分的電腦和手機開發 Flutter App，生成在 iOS & Android 運行的 App。不需要花時間安裝 Flutter SDK、Android Studio、Xcode 和模擬器，只要一台能連網用雲端 AI 的裝置，即可操控 GitHub Runner 開發 Flutter App。
 

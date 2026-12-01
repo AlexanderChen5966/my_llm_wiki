@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "Sunra MCP 讓 Claude Code、Codex、Cursor 等助理直接生成圖片、影片與音訊，官方稱各模型以原廠價計費。本文依官方網站與文件，說明連線方式、計價規則、價格比較的條件，以及控制花費與資料去向的做法。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Sunra MCP 在 2026 年 10 月 19 日由 Sunra 官方 X 帳號宣布推出，貼文在查詢時約有 460 個讚、34 萬次瀏覽，台灣時間是當晚將近午夜。
 

@@ -8,7 +8,7 @@ created: 2026-10-13
 description: "REA 把逆向工程工具接進 Claude Code、Codex 等 AI 代理。本文解析分析流程、官方支援範圍、安裝準備與證據判讀，說明如何研究軟體功能，再寫出能驗證、能維護的實作。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 REA 讓 AI 代理有機會追查一項軟體功能如何運作，而不只是看著畫面猜程式怎麼寫。
 

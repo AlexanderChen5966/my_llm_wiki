@@ -8,7 +8,7 @@ created: 2026-10-13
 description: "treg 把人物搜尋接進 Claude。解析官方找信箱與完整名單流程的不同帳單，說明來源比對、供應商切換與小批驗收，從可用結果計算成本。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 treg 的人物搜尋展示在 X 引發關注，讓 AI 助手透過資料供應商尋找與核對聯絡資訊。對需要整理企業與職務的人，這能減少反覆切換網站的工作。
 

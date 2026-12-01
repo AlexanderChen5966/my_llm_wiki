@@ -7,7 +7,7 @@ created: 2026-10-14
 description: "本文的 chunk 資料中登錄了《名偵探柯南》的資料（另外也有少量《ONE PIECE》和《光之美少女！名偵探》）。如果你不認識《名偵探柯南》，建議先看動畫或把單行本全部讀完再來讀這篇文章。大家是不是把 GraphRAG 的所有判斷都交給 LLM 了？如果是不需要寫文章的判斷，那就交給擅..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [10月10日](https://codelove.tw/@tony/post/ayoJMx "2026-10-10 09:30:10")
 

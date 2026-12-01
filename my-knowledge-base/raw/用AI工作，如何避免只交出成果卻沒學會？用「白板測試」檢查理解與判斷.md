@@ -8,7 +8,7 @@ created: 2026-10-27
 description: "交件前，試著解釋做法、取捨與可能出錯的地方。從Stripe工程師給新人的建議，學會把AI當家教，檢查自己是否真的理解工作。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![](https://pk-img.learnin.tw/prod/photos/2026-09/img-1790646651-30210.gif)](https://edm.bnext.com.tw/martech-trends/?utm_source=web_bn&utm_medium=logo_banner&utm_campaign=2026_martech&utm_content=175752&utm_term=channel_all)
 

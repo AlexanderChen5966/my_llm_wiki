@@ -8,7 +8,7 @@ created: 2026-10-14
 description: "Transitions.dev 分享 UI 骨架生成效果，從元素結構顯示虛線框，再揭露正式介面。了解兩種模式、代理 Skill、載入狀態與減少動畫設定，避免把漂亮展示誤當成產品成效。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Transitions.dev 的新骨架效果，讓介面先顯示虛線輪廓，再逐步露出完整元件，像看見 AI 正在建立畫面。
 

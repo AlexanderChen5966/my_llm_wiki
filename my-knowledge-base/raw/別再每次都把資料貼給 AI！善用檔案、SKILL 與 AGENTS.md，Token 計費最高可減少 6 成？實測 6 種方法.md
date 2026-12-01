@@ -7,7 +7,7 @@ created: 2026-10-29
 description: "![6種資料與指示的傳遞方式的輸入費用比較表，以 1b（只在第一輪貼上並參照）為基準，分成 4 個實驗（測量、短文 10 輪、長文 5 輪）。Claude Code・Claude Sonnet 5.5・短文：1a 兩次貼上 $0.2401（較 1b +136%）、1b 參照指示 $0.1017（基準..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [10月26日](https://codelove.tw/@tony/post/3KK503 "2026-10-26 17:02:03")
 

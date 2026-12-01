@@ -8,7 +8,7 @@ created: 2026-10-27
 description: "GitHub 的 Xcode Runner 讓我們能用大部分的電腦和手機開發 iOS App。就算是 Windows 電腦和 Android 手機，只要能連到網路，依然能用雲端 AI 操控 Xcode Runner 開發 iOS App。而且最新版的 Xcode Runner 提"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*lRDDerALlK7G4fGp9GKL4Q.png)
 

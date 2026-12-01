@@ -8,7 +8,7 @@ created: 2026-10-28
 description: "Strawberry 1.0 更新九種官方 AI 夥伴、自訂外觀與新分頁廣場。解析跨網站工作、會議與檔案脈絡、團隊共享，以及免費瀏覽、月額和加購點數如何分開計算。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 在聊天視窗得到一份名單，和把名單整理進團隊使用的試算表，差別在最後一段操作。Strawberry 1.0 在十月二十六日更新，把 AI 夥伴放進瀏覽器的工作入口。
 

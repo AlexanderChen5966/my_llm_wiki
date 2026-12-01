@@ -8,7 +8,7 @@ created: 2026-10-20
 description: "Reason Network 讓不同電腦的程式代理互相詢問與分工，區域網路可直接連線。本文說明開源引擎、封閉 CLI、團隊身分與雲端費用，協助判斷適合哪種協作。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Reason Network 想處理的是不同 AI 代理各做各的問題。當同事分別用 Claude Code、Codex 或 Grok Bot 工作，代理若能知道彼此的位置與任務，就有機會先詢問，再決定如何分工。
 

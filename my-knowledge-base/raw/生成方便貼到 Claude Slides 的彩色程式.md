@@ -8,7 +8,7 @@ created: 2026-10-28
 description: "彼得潘很喜歡用 Claude Slides 製作投影片，因為它的原理是利用網頁程式製作投影片，可以方便地請 AI 添加傳統投影片做不到的網頁效果。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 彼得潘很喜歡用 Claude Slides 製作投影片，因為它的原理是利用網頁程式製作投影片，可以方便地請 AI 添加傳統投影片做不到的網頁效果。
 

@@ -7,7 +7,7 @@ created: 2026-10-21
 description: "[](#claude-code%E3%81%A7%E5%AE%8C%E7%92%A7%E3%81%AAfigma%E3%82%92%E5%87%BA%E5%8A%9B%E3%81%95%E3%81%9B%E3%81%9F%E3%81%84)想要讓 Claude Code 輸出完美的 Figma--..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [10月19日](https://codelove.tw/@tony/post/3rPlKq "2026-10-19 17:05:27")
 

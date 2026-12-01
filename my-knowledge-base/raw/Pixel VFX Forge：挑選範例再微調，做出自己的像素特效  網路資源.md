@@ -8,7 +8,7 @@ created: 2026-11-03
 description: "Pixel VFX Forge 是一個可自行客製化像素特效的互動網站。使用者可以挑選範例或以文字混合效果，再調整配色、像素風格、圖層與動畫節奏，最後匯出 GIF、Sprite Sheet、MP4 或 Godot 素材包。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 網站連結 [https://www.scenario.com/explorations/pixel-vfx-forge/](https://www.scenario.com/explorations/pixel-vfx-forge/)
 

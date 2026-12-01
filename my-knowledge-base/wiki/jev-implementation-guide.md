@@ -2,11 +2,11 @@
 title: Jev 實作指南 — API、設計模式、限制與取用管道
 date: 2026-09-23
 tags: [ai/agent, ai/workflow, type/how-to]
-source: https://codelove.tw/@tony/post/qJRPLq（原文 https://dev.to/valyuai/how-to-use-jev-a-practical-guide-to-typesafes-system-one-model-g5e）; https://www.aiposthub.com/jev-model-typesafe-ai-beginner-guide/; https://tools.wingzero.tw/articles/4074; https://codelove.tw/@tony/post/a9y7Pa（原文 https://qiita.com/kikuziro/items/2be9091b328d8b844640）; https://www.aiposthub.com/jevgrep-semantic-code-search-ai-agent-cost/; https://rar.design/posts/jev-typesafe-system-one-model-guide; https://vervecode.dev/ai/jev-laya-decision-models/; https://klab.tw/2026/09/laya-review-tutorial/; https://oomol.com/zh-tw/blog/jev-agent-skills/
+source: https://codelove.tw/@tony/post/qJRPLq（原文 https://dev.to/valyuai/how-to-use-jev-a-practical-guide-to-typesafes-system-one-model-g5e）; https://www.aiposthub.com/jev-model-typesafe-ai-beginner-guide/; https://tools.wingzero.tw/articles/4074; https://codelove.tw/@tony/post/a9y7Pa（原文 https://qiita.com/kikuziro/items/2be9091b328d8b844640）; https://www.aiposthub.com/jevgrep-semantic-code-search-ai-agent-cost/; https://rar.design/posts/jev-typesafe-system-one-model-guide; https://vervecode.dev/ai/jev-laya-decision-models/; https://klab.tw/2026/09/laya-review-tutorial/; https://oomol.com/zh-tw/blog/jev-agent-skills/; https://codelove.tw/@tony/post/aYWybx（原文 https://dev.to/theycallmeswift/i-got-jev-to-zero-mistakes-im-still-using-flash-lite-2mo7）; https://codelove.tw/@tony/post/ayoJMx（原文 https://qiita.com/kikuziro/items/6191b5ad83520d181f38）; https://codelove.tw/@tony/post/3V2b73（原文 https://dev.to/nyaomaru/how-do-we-extract-the-why-from-a-pr-into-a-changelog-with-jev-52pk）
 type: article
 status: processed
 asset_value: 80
-updated: 2026-10-08
+updated: 2026-12-01
 ---
 
 把 Jev 接進系統時會反覆回查的參考資料：三個原語的參數上限、五個設計模式、官方自陳的弱項清單、
@@ -260,6 +260,30 @@ client = TypeSafeClient(model="jev-1.13.0")   # 固定版本
 - **reachjalil/jevlogs**：日誌的診斷價值／優先順序／路由，附 npm 與 SKILL.md
 - 官方 Skill **typesafe-ai/skills**（安裝方式見第 1 節）、社群 **rashedInt32/jev-mcp**
 
+### 社群實測：評測路由與 GraphRAG（2026-12-01 補）
+
+**2026-12-01 補充（來源：〈我已把 Jev 的錯誤降到零。我還在使用 Flash-Lite。〉，theycallmeswift／MLH，codelove 2026-10-10 譯自 https://dev.to/theycallmeswift/i-got-jev-to-zero-mistakes-im-still-using-flash-lite-2mo7 ；轉載 https://codelove.tw/@tony/post/aYWybx ）**——作者**自有資料實測**（MLH 的 benchspec 評測執行器＋BFCL 子集），單一團隊、單一任務；10/7 AI Tinkerers NYC 演講長版：
+- 任務：把英文檢查項目路由到程式檢查器（`file_exists`／`glob_count`／`regex`…）或轉交 LLM 評審器；🔑 **兩種錯代價不對稱**——誤轉評審器只多花錢，誤送程式檢查器會「壞結果報綠燈」→ 拿不準就轉交（呼應模式 2「門檻依出錯代價」）
+- 初版 Jev 8 個真實案例 3 次危險判斷、Flash-Lite 0 次；🔑 **一句話修好 Jev**：「想像這個檢查器通過了，這個檢查仍可能是錯的嗎？會就轉交」＋把 criteria 改寫成**檢查器做什麼、看不到什麼**（如 `regex`「無法判斷匹配文字代表什麼」）→ Jev 整棵樹新題 35 次假陽性→0，用一半資料調、另一半也 0。🔴 **加範例反而讓危險判斷加倍**（教成表面模式匹配）——呼應 jaggedness「照字面理解」
+- 失敗型態不同：Jev 是**固定盲點**（同批題反覆錯，可用 prompt 修）；Flash-Lite 約每 5 次錯 1 次的**隨機翻轉**（只能量測）。Gemini 3.8 Flash、Opus 5.5 用弱 prompt 也不出錯，但同一改寫讓它們大量轉交（Opus 正確答案少一半以上）
+- BFCL 子集（Jev 門檻 0.8）：Jev 標籤準確率 94.6%／假陽性 1.1%／261ms／$0.025 每千次；Flash-Lite 96.9%／4.3%／參數全對 93.3%／800ms／$0.257；**Jev→Flash-Lite 串接** 96.4%／1.1%／92.0%／689ms／$0.101。作者另發現 BFCL 答案鍵 7 題錯標「無符合函式」，已排除
+- 🔑 **串接比單用便宜**（benchspec，OpenRouter 計價，每千檢查）：Jev→Flash-Lite **$0.10** vs 單用 Flash-Lite $0.52（Jev→Opus 5.5 $1.18）——第二跳只在需要寫參數時跑（不到 4 成）、prompt 約原本 1/7；代價是平均多約 0.25 秒、繼承 Jev 的路由行為。屬模式 4 級聯的實證
+
+**2026-12-01 補充（來源：〈使用 Jev 建立判斷特化型 GraphRAG（未使用向量）〉，kikuziro，codelove 2026-10-10 譯自 https://qiita.com/kikuziro/items/6191b5ad83520d181f38 ；轉載 https://codelove.tw/@tony/post/ayoJMx ）**——與第 6 節同一作者；有實作比較，但🔴 **作者自承題目設計偏向 Jev 版、不保證精度**，比較數字只在原文圖表中，本條不引：
+- 不用 embedding／向量庫／圖資料庫：6 個判斷點（文章是否出現某實體、兩實體是否相關、問題在問誰、文章是否有助回答、關係能否當線索、蒐集內容是否足夠）全交 Jev，**只有最後寫答案用 LLM**（Haiku 4.5）
+- 圖由人工主資料驅動（9 種別、12 關係、212 實體含別名）；角色間關係故意只用一種「有關係」——拆太細詢問變多、分數被分散不易過門檻
+- 先用程式比對名稱／別名縮小候選（69,960 問→1,457 問；單題輸入約 7 萬→6,400 token）；建圖成本試算約 LLM 擷取的 1/20～1/30（作者估算）；查詢時沿鄰居最多走 3 hop，「夠回答了嗎」由 Jev 決定何時停
+- 比較（同圖、35 題）：Jev 版 vs embedding＋LLM 判斷（成本高 4 倍以上）vs 純 embedding 固定 3 hop（token 暴增、無法正確 hop）；需 hop 的題目 Jev 版最好——但見上方偏題聲明
+- 限制：主資料沒有的實體就斷路；無答案題要找完才拒答，Jev 呼叫約 2.8 倍；用 Jev 再縮減送 LLM 的文章會刪掉橋接文章，拒答 6→10 題；門檻 0.5（往下走）／0.7（停止）是實驗值（見 [[rag-refusal-evidence-gate-threshold-calibration]]）；主資料自動養成五步驟**未實作**；作者評「能用但非常敏感」，模糊問題與摘要仍適合標準 RAG 或 GraphRAG 全域搜尋（GraphRAG 背景見 [[lightrag-architecture-and-query-modes]]）
+
+### 社群實作：從 PR 擷取「為什麼」寫進 CHANGELOG（2026-12-01 補）
+
+**2026-12-01 補充（來源：〈如何透過 Jev 將 PR 中的「為什麼」擷取到 CHANGELOG？〉，nyaomaru，codelove 2026-10-12 譯自 https://dev.to/nyaomaru/how-do-we-extract-the-why-from-a-pr-into-a-changelog-with-jev-52pk ；轉載 https://codelove.tw/@tony/post/3V2b73 ）**——⚠️ 作者即 `changelog-bot` 開發者（**推廣自家開源專案**），Jev 支援仍為實驗性；有評估架構但**文中未公布最終 precision／recall／F1 與採用門檻**：
+- 🔑 **把找理由當「挑選」不是「生成」**：直接問 LLM「為何改」會摘要、改寫或腦補原文沒寫的理由；改成先挑出候選句，最後輸出的 `why` **一字不改是 PR 原文**，沒有可靠理由就回 `null`（寧缺勿編）
+- **先確定性再 AI**：以章節名集合（why／reason／motivation／context／problem…）與 `RATIONALE_MARKER_RE` 正規式找候選句、去掉核取方塊與佔位符等模板雜訊，把整篇 PR 縮成幾個小片段才交給 Jev；v1 架構裡 CHANGELOG 結構由確定性分類＋renderer 負責，WHY 只是可選增強，**AI 停用或失敗也能產出完整 CHANGELOG**；WHY 以 `{prNumber, why, confidence}` 結構化資料交 renderer（同「規則交程式、語意交模型」，見 [[agent-loop-to-graph-workflow-signals]]）
+- **每個候選句問兩題 noul**：「是否明確陳述理由？」＋「該理由是否適用於這個變更？」（擋掉「README 因說明不清而改」這種有理由但不是本變更的句子），**兩個機率各自過最低門檻**才採用——屬模式 2「門檻依出錯代價」的應用
+- **門檻用掃描定，不憑感覺**：benchmark 由 14 例擴到 50 例（明確理由／僅實作／模板雜訊／多語 PR，含大量負面案例），門檻 0.4–0.9 每 0.05 掃一次比 precision／recall／F1；🔑 **ground truth 必須獨立於目前門檻**先定義（呼應 [[rag-refusal-evidence-gate-threshold-calibration]]）
+
 ## 相關連結
 
 - [[jev-system-one-model-concept]] — 同主題的概念面：System One 定位、與 LLM／Structured Output／分類模型／Agent 框架的分界、數字口徑
@@ -287,3 +311,5 @@ client = TypeSafeClient(model="jev-1.13.0")   # 固定版本
 2026-09-29 補充來源分工：《驗證看看是否能透過 Jev 實現 RAG 搜尋的極速化與成本削減》（kikuziro／Qiita，codelove 2026-09-23 轉載）→ 第 6 節 RAG 三個插入點實證；《jevgrep 是什麼？》（aiposthub，2026-09-29）→ 社群實作案例與取用時間軸的 OpenRouter／OpenCode Zen；《只會答選擇題的 AI 有什麼用？》（rar.design，2026-09-21）→ jaggedness 補到 9 項、拆題通用結論、不提供客製訓練、評測原始值、語音銀行門檻例與 9/21 候補名單說法。
 
 2026-10-08 補充來源分工：《Jev 與 Laya 決策模型怎麼用？》（vervecode，2026-09-19）→ none 實驗註、輸入擺放、waitlist 資料點；《Laya 評測與使用教學》（klab，2026-09-25）→ 9/25 執行位置、64k、相容端點；《讓 AI 學會做選擇：Jev 帶來的 5 個 Agent Skill 靈感》（OOMOL，2026-09-18，廠商部落格，Provider／Leina 推廣未收）→ 另一批社群專案、Cloudflare 目錄資料點；OOMOL 提到的只接受文字、問題平行評估、英文最準、jaggedness 弱項本條既有，未重複寫入。
+
+2026-12-01 補充來源分工：《我已把 Jev 的錯誤降到零。我還在使用 Flash-Lite。》（theycallmeswift／MLH，dev.to，codelove 2026-10-10 轉載）與《使用 Jev 建立判斷特化型 GraphRAG（未使用向量）》（kikuziro／Qiita，codelove 2026-10-10 轉載）→ 社群實作案例「社群實測：評測路由與 GraphRAG」小節；兩篇轉載頁的 Google 廣告與站長電商推廣未收。

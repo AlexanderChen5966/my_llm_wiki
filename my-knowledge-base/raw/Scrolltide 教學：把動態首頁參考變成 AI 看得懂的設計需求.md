@@ -8,7 +8,7 @@ created: 2026-10-29
 description: "Scrolltide 教學從免費模板挑選開始，拆解首屏、捲動與手機版需求，附可改寫的 AI 提示詞與驗收表，幫你把動態網站參考變成自己的首頁。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Scrolltide 教學最有用的起點，是先決定首頁要讓訪客看懂什麼，再挑一種能幫忙說明的動態效果。
 

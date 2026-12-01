@@ -2,7 +2,7 @@
 title: AI Native SDLC：程式碼不再是瓶頸，每階段交付一個版本控制的產物
 date: 2026-09-01
 tags: [ai/claude, ai/workflow, dev/architecture]
-source: https://juejin.cn/post/7678278576718299179（中譯轉述）／原文 https://claude.com/blog/the-ai-native-sdlc-playbook（Louis Claxton，Anthropic 應用 AI 團隊，2026-08-21）
+source: https://juejin.cn/post/7678278576718299179（中譯轉述）／原文 https://claude.com/blog/the-ai-native-sdlc-playbook（Louis Claxton，Anthropic 應用 AI 團隊，2026-08-21）／補充：https://codelove.tw/@tony/post/qzoKdx（AI 時代開發流程與團隊樣貌，2026-10-21）
 type: article
 status: processed
 asset_value: 82
@@ -102,6 +102,15 @@ Claude 讀取 `intent.md`，**在組織 Skills 的約束下**產出規格。官�
 - [ ] `plan.md` 的驗收標準用「新人僅憑計畫能否實現」來測，而不是自己覺得夠清楚
 - [ ] 要「一定擋得住」的治理寫成 Hook，不要寫進規格或 `CLAUDE.md`
 - [ ] 引用 Test／Deploy／Maintain 三階段細節前，回原文補齊（本素材該段被截斷）
+
+## 補充資料
+
+**2026-12-01 補充（來源：〈思考 AI 時代的開發流程與團隊的樣貌〉，codelove.tw 譯，2026-10-21，https://codelove.tw/@tony/post/qzoKdx ；原文 https://qiita.com/kizuku_tabata/items/6d5b58ad0cb832d2a4c5 ）**
+⚠️ 個人觀點文、無實測或數據，**作者文末自承本文由 AI 協助撰寫潤飾**；只取與本條 T 層（沙漏形瓶頸）一致的三點：
+- **同一個沙漏，從實務者視角**：實作變快後，需求對齊、任務拆分、Review、文件更新與「確認 AI 產出」反而成為瓶頸，所以要重新設計整個流程，而非只讓個別工作變快
+- **另一份方法論參照：AWS AI-DLC**（AI-Driven Development Life Cycle）三階段 Inception（商業意圖→需求與工作單位）／Construction（設計、實作、測試）／Operations（部署、監控）；特點是把「人與 AI 各做什麼、在哪個階段確認判斷」寫進流程（本文僅概述，未核對 AWS 原始文件）
+- **依規模與風險選流程**：PoC／小工具可「先做出來再邊跑邊想、規格清晰後才整理文件」（不是取消文件，而是重新決定整理時機與深度）；一人＋AI 能省交接與對齊成本，但有審查獨立性、品質保證、知識集中的風險——**不能只讓 AI 檢查 AI 自己的產出**（對照 [[ai-era-quality-assurance-test-oracle]]）
+- 延伸思考見 [[rethink-workflow-not-just-accelerate]]
 
 ## 相關連結
 - [[synthesis/synthesis-ai-dev-workflow-frameworks]] / [[synthesis/synthesis-spec-driven-workflow]] — **本篇為兩份精粹的來源**（2026-09-03 重跑）：唯一的原廠參考實作（產物鏈與提交鏈即審計記錄）

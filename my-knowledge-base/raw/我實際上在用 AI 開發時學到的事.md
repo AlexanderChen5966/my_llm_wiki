@@ -7,7 +7,7 @@ created: 2026-10-21
 description: "我曾經好幾個晚上都在用 AI 做東西，做出了不少功能，然後才突然發現，我其實沒辦法把自己剛完成的一半內容解釋清楚。也有些夜晚，我花了好幾個小時想搞懂某個超小的問題，結果不知怎麼地，從那裡學到的東西反而比前一整晚還多。仔細想想，這其實有點好笑。兩種情況下我都很有效率。兩種情況下我最後也都寫出了..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [10月20日](https://codelove.tw/@tony/post/aYW9Xx "2026-10-20 08:03:03")
 

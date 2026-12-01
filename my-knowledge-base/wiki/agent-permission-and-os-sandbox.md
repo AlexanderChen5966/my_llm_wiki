@@ -156,6 +156,8 @@ profile 的規則是「deny 家目錄 → allow 工作目錄」，後面的規�
 
 正版內建的唯讀指令清單（文件載明**不能自己改**）：`ls`／`cat`／`echo`／`pwd`／`head`／`tail`／`grep`／`find`／`wc`／`which`／`diff`／`stat`／`du`／`cd` 加唯讀形式的 `git`。想讓其中某個改成要問，得自己在設定檔的 `ask` 清單多寫一條（例如 `Bash(cat *)`）。
 
+**2026-12-01 補充（來源：〈實際試用的 Claude 便利技巧 20 選總整理〉，https://codelove.tw/@tony/post/3jAopx ）**：正版 Claude Code 的字串檢查第一層同樣有洞——實測 `Bash(terraform apply:*)` 擋不住 `terraform -chdir=... apply`、`bash -c '...'`、絕對路徑呼叫；作者補一層 `PreToolUse` Hook（整段命令字串比對、`exit 2`）。細節見 [[steering-claude-seven-carriers]] 補充資料。
+
 ## 相關連結
 
 - [[synthesis/synthesis-agent-engineering-architecture]] — **本篇為其來源之一**（2026-09-03 重跑，8→16 篇）：Agent 工程架構精粹，含 Capability scaffolding vs Control plane 二分法

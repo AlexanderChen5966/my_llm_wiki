@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "Chrome 團隊近期推廣三項 WebMCP 開源工具，其中 WebMCP Skill 教 AI 編碼代理設計、審查與實作網頁工具，WebMCP Types 補上 TypeScript 型別。本文整理安裝方式、安全規則、官方評測的讀法與導入前檢查。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 WebMCP Skill 想解決的問題很具體：你的網站有「加入購物車」和「預約訂位」，AI 代理想替使用者操作時，今天多半是看畫面、猜按鈕、一格一格點。WebMCP 的想法是讓網頁直接告訴代理，我這裡有哪些工具、每個工具要填什麼。
 

@@ -5,6 +5,7 @@ tags: [dev/architecture, type/concept]
 source: https://tools.wingzero.tw/articles/4124（DeTools 工具翼零／赤紅翼零〈OAuth 2.0 是什麼？「使用 Google 登入」背後怎麼運作？〉，2026-10-26）
 source_2: https://tools.wingzero.tw/articles/4125（同系列〈JWT 是什麼？Token 如何攜帶與驗證使用者資訊？〉，2026-10-26）
 source_3: https://tools.wingzero.tw/articles/4092（同系列〈Cookie、Session、Token 是什麼？網站如何記住登入狀態〉，2026-10-08；文中引 OWASP Session Management Cheat Sheet、RFC 6750、RFC 7519、MDN）
+source_4: https://tools.wingzero.tw/articles/4126（同系列〈單一登入（SSO）是什麼？它和 OAuth 2.0 有什麼不同？〉，2026-10-27；對應「補充資料」2026-12-01 段）
 type: article
 status: processed
 asset_value: 70
@@ -89,7 +90,17 @@ asset_value: 70
 
 DeTools 工具翼零三篇入門教學：〈Cookie、Session、Token〉說明網站記住登入狀態的三個概念與 Cookie 安全屬性；〈OAuth 2.0〉拆解「使用 Google 登入」的 OAuth 2.0＋OIDC 分工、授權碼流程、三種 Token 與 `state`／PKCE；〈JWT〉說明三段結構、簽章不等於加密、五步驗證與常見陷阱。共同結論：憑證要當密碼保護、解碼不等於可信、外部身分通過後仍要做本站授權。
 
-**合併判斷（2026-11-19）**：既有 auth 相關條目都是特定情境（MCP 伺服器的 OAuth 探測、代理身分 OIDC、Claude 連接器授權），沒有通用的 Web 登入基礎教學，因此合併三篇新建。同系列〈單一登入（SSO）是什麼？它和 OAuth 2.0 有什麼不同？〉仍在 inbox，日後可補進本條。
+**合併判斷（2026-11-19）**：既有 auth 相關條目都是特定情境（MCP 伺服器的 OAuth 探測、代理身分 OIDC、Claude 連接器授權），沒有通用的 Web 登入基礎教學，因此合併三篇新建。同系列〈單一登入（SSO）是什麼？它和 OAuth 2.0 有什麼不同？〉已於 2026-12-01 補進下方「補充資料」。
+
+## 補充資料
+
+**2026-12-01 補充（來源：〈單一登入（SSO）是什麼？它和 OAuth 2.0 有什麼不同？〉 https://tools.wingzero.tw/articles/4126 ）**
+
+- **SSO 是體驗／架構，不是協定**：「登入一次可進多個信任服務」；角色是身分提供者（IdP）與多個服務提供者（SP，OIDC 語境稱 Relying Party）。不是把密碼傳給每個網站，也不是共用同一個瀏覽器 Session——**每個 App 驗完 IdP 回應後仍建自己的 Session、權限與期限**
+- **SSO 兩種常見實作**：**SAML 2.0**（企業瀏覽器式 SSO，IdP 送 XML 的 SAML Response，App 驗簽章、發行者、接收對象、期限）vs **OIDC**（OAuth 2.0 之上，新式 Web／行動／API；驗 ID Token，要呼叫 API 另取 Access Token）。選哪個看 IdP 支援與組織政策，不是「哪個比較新」
+- 「使用 Google 登入」通常是 OIDC，但**單一登入按鈕 ≠ 企業多應用 SSO**；第二個 App 免輸密碼是因為 IdP 登入狀態仍有效，不是 Token 被複製過去
+- 🔴 **從單一 App 登出 ≠ 登出 IdP 或其他 App**：全域登出（SLO）要相關系統都支援並設定好；停權／離職要主動撤銷各 App 存取，不能靠使用者自己登出
+- 🔴 **IdP 成為信任中心**：IdP 帳號或管理設定被入侵會擴及所有服務 → IdP 強制 MFA、保護管理者帳號與金鑰／憑證／回呼網址設定、定期清查仍有效的整合、監控異常登入
 
 ## 相關連結
 

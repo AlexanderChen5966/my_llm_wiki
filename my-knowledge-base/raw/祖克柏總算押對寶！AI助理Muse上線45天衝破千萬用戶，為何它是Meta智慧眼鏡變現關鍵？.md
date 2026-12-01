@@ -8,7 +8,7 @@ created: 2026-10-27
 description: "Meta第三季營收646億美元、年增26%，淨利受和解金拖累。祖克柏稱Muse上線一個半月逾千萬人設定，購物為最大用途，另發新股籌AI資金。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 X
 

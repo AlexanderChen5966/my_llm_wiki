@@ -87,3 +87,4 @@ Moksa 觀點：曾一個下午花近 20 美元（Extended Thinking 最高 + 五�
 - [[claude-code-auto-memory]] — Auto Memory 機制；🔑 `MEMORY.md` 索引常駐 context，超過 200 行會靜默截斷
 - [[claude-md-optimization-techniques]] — CLAUDE.md 瘦身技巧（第 6 招的方法論來源）
 - [[github-copilot-token-reduction]] — 另一 CLI 工具的 token 削減四法對照
+- [[microsoft-tokeneconomizer-claude-code-benchmark]] — 外掛自動修剪工具的 Claude Code 實測（288 次）：預設省 6.2%、修正後省 13.0%；🔴 省 token ≠ 省美元（快取讀取 5% 價），`haiku` 別名可能實際跑 Sonnet 讓它倒賠

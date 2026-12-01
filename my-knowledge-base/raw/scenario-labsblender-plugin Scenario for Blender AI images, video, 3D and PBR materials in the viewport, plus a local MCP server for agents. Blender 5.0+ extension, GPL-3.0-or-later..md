@@ -7,7 +7,7 @@ created: 2026-10-27
 description:
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![Scenario](https://github.com/scenario-labs/blender-plugin/raw/main/docs/images/scenario-logo.png)](https://www.scenario.com/)
 

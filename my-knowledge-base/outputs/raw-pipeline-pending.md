@@ -48,8 +48,6 @@ status: processed
 - ai-interactive-teaching-design.md｜8｜Arduino 互動教學怎麼設計？一次只教一件事，和一次只剩一個按鈕差在哪.md｜先定通過條件再請 AI 做教材｜2026-11-19
 - google-maps-ai-studio-prototyping.md｜8｜Google Maps 整合 AI Studio：一句話做地圖 App，免費 Demo Key 與正式上線怎麼分？.md｜原型與正式上線的差別｜2026-11-19
 - meta-muse-spaces-personal-dashboard.md｜8｜Muse Spaces 上線：用文字做個人看板，背景更新與自訂分頁怎麼用？.md｜對話變常駐看板｜2026-11-19
-- agent-friendly-asset-libraries.md｜12｜Cult UI：開源動態元件幫助你快速搭建酷炫的網站介面，讓你在 Vibe Coding 更加如虎添翼  網路資源.md｜shadcn MCP 接動態元件庫；可連 arc-ui-mcp-claude-code-component-workflow｜2026-11-19
-- agent-friendly-asset-libraries.md｜8｜3D Garden：免費下載可商用的 GLB 模型，快速為遊戲與 3D 場景補齊素材  網路資源.md｜可商用 GLB 模型庫，有自己的 MCP｜2026-11-19
 - langsmith-agent-record-platform.md｜18｜LangSmith 以代理為核心改版：負責人、環境與評估怎麼接在同一筆紀錄？.md｜負責人、環境、評估接在同一筆紀錄；可連 claude-platform-opentelemetry-beta｜2026-11-19
 - microsoft-copilot-sdk-2-session-runtime.md｜18｜Microsoft Copilot SDK 2.0 改用 Rust：共用執行環境、身分與沙箱怎麼分工？.md｜共用執行環境、身分與沙箱分工｜2026-11-19
 - huggingface-openrouter-inference-routing.md｜12｜Hugging Face 整合 OpenRouter：同一把金鑰背後，路由、帳單與資料流向改了什麼？.md｜同一把金鑰背後的路由與資料流向；可連 openrouter-fusion｜2026-11-19
@@ -76,5 +74,26 @@ status: processed
 - phyprobe-ai-video-physics-score.md｜6｜PhyProbe 替 AI 影片量測物理違規：0 到 1 的分數，能代替人類看片嗎？.md｜分數不是違規機率、排序接近人≠分數接近人、門檻要用自己的邊界案例｜2026-11-19
 - pinokio-local-ai-community.md｜4｜Pinokio 多人模式上線：本機 AI 工具如何靠社群分享工作流程？.md｜本機 AI 工具啟動器加社群動態；分享工作流程要附模型、素材、硬體條件與授權｜2026-11-19
 - pixel-art-fundamentals.md｜18｜像素畫怎麼畫？Pixel Art 入門：從紅白機到 HD-2D，學會調色盤、抖色、反鋸齒與色彩循環.md｜色相偏移／抖色／反鋸齒／色彩循環＋Pixelorama 上手；可連 Pixelorama MCP 生圖｜2026-11-19
+- meta-muse-spark-open-weights.md｜8｜代理能力躍進！Meta發表Muse Wonder系列模型：性能緊追Claude Opus 5.5，任務成本飆2.8倍.md｜Muse Wonder 代理型模型綜合分數僅次 Opus 5.5，任務成本為前代 2.8 倍（同檔名合計 20）｜2026-12-01
+- google-sheets-canvas-gemini.md｜12｜Sheets canvas 協作教學：用 Gemini 把點子變成卡片，腦力激盪如何接到行動.md｜Gemini 從資料分頁生成可回寫的互動小應用；先定欄位、投票規則與權限｜2026-12-01
+- sciencemadereadable-paper-search-mcp.md｜18｜ScienceMadeReadable 論文搜尋解析：兩億筆資料如何接上 AI，引用怎麼查.md｜OpenAlex 論文搜尋＋MCP；兩億筆紀錄≠讀過全文，引用回原文查 DOI｜2026-12-01
+- ramp-glass-enterprise-ai-workspace.md｜18｜Ramp Glass 企業 AI 工作區解析：共享知識與技能，如何讓團隊少做一次重工？.md｜企業 AI 工作區：知識連線＋共享 Skills＋多人工作階段；成效數字為廠商自述｜2026-12-01
+- scenario-blender-mcp-ai-assets.md｜18｜Scenario Blender 外掛開源：把 AI 圖片、影片與材質帶進 3D 現場.md｜AI 圖片／影片／材質直接進 Blender 場景；作者未實測（與 image-blaster-concept-to-3d 同領域，未共用檔名）｜2026-12-01
+- podcast-to-youtube-ai-workflow.md｜24｜Podcast 轉 YouTube：音檔、配圖、章節到上架檢查的 AI 工作流.md｜音檔→配圖→章節→上架檢查的 AI 工作流；文末課程業配｜2026-12-01
+- reason-network-p2p-agent-collaboration.md｜12｜Reason Network 推出：讓 Grok Bot、Claude Code 與 Codex 跨電腦協作.md｜跨電腦讓不同代理協作；篇幅短、作者未實測（與 humanlayer-team-review 同領域，未共用檔名）｜2026-12-01
+- sweety-handdraw-video-narrated-drawing.md｜18｜sweety-handdraw-video 更新 v1.4.1：把文章做成手繪講解，聲畫節奏怎麼安排？.md｜文章轉手繪講解影片、聲畫節奏安排；作者未實測｜2026-12-01
+- ai-assisted-learning-vs-progress.md｜12｜我實際上在用 AI 開發時學到的事.md｜用 AI 開發時區分「有進度」與「真的學會」的個人心得｜2026-12-01
+- ai-assisted-learning-vs-progress.md｜16｜用AI工作，如何避免只交出成果卻沒學會？用「白板測試」檢查理解與判斷.md｜白板測試檢查理解；成長斜率概念、Hashimoto 三個自問（同檔名合計 28）｜2026-12-01
+- scenario-blender-mcp-ai-assets.md｜24｜scenario-labsblender-plugin Scenario for Blender AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later..md｜官方 README：本機 MCP 127.0.0.1:9876、免憑證、可 headless、任意 Python 需另開（同檔名合計 42）｜2026-12-01
+- meta-muse-agent-monetization.md｜4｜祖克柏總算押對寶！AI助理Muse上線45天衝破千萬用戶，為何它是Meta智慧眼鏡變現關鍵？.md｜Muse 助理 45 天破千萬用戶、購物為最大用途；Meta 商業面（Muse 系列各檔名全加仍 <50）｜2026-12-01
+- strawberry-ai-browser-companions.md｜8｜Strawberry 1.0 AI 瀏覽器上線：九種工作夥伴、共享脈絡與任務額度怎麼看？.md｜AI 瀏覽器九種工作夥伴、共享脈絡與額度計價；作者未實測｜2026-12-01
+- claude-slides-code-paster.md｜8｜生成方便貼到 Claude Slides 的彩色程式.md｜作者自製工具：產生可貼進 Claude Slides 的語法上色程式碼｜2026-12-01
+- unusual-whales-claude-mcp-market-data.md｜4｜Unusual Whales 接上 Claude：期權資料、MCP 設定與 AI 分析限制怎麼看？.md｜期權資料 MCP 接 Claude；金融方向、作者未實測｜2026-12-01
+- reason-network-p2p-agent-collaboration.md｜12｜Reason 推出 AI 工作夥伴：從程式碼走到桌面、文件與團隊任務.md｜Reason AI 工作夥伴擴到桌面／文件／團隊任務；作者未實測（同檔名合計 24，建條目時可改名 reason-ai-teammate-products）｜2026-12-01
+- webmcp-skill-types-agent-ready-website.md｜48｜WebMCP Skill 與 Types 是什麼？Chrome 團隊推廣的開源工具怎麼用、風險在哪.md｜網頁代理工具設計六階段、字元上限、consequentialHint 標註；差 2 分過門檻，建條目時連 research/chrome-io-2026-agentic-web、tool-description-and-error-message-as-prompt｜2026-12-01
+- sunra-mcp-media-generation-pricing.md｜18｜Sunra MCP 是什麼？讓 Claude Code、Codex 生圖做影片，「原廠價」與最親民定價怎麼核對.md｜程式助理經 MCP 生圖／影片／音訊；核對「原廠價」說法；作者未實測｜2026-12-01
+- sprite-normals-pixel-art-normal-map.md｜18｜Sprite Normals 是什麼？像素美術法線貼圖開源工具，CLI、網頁版與引擎設定.md｜Rust 開源、Sobel 公式算法線（非生成式）；可連 pixel-art-fundamentals、agent-friendly-asset-libraries｜2026-12-01
+- html-motion-loop-brand-backgrounds.md｜8｜Scenario 原作者展示動態圖形模板：12 秒 HTML 循環如何改成品牌背景？.md｜12 秒單一 HTML 無縫循環改品牌背景（Scenario 共同創辦人示範，與 scenario-blender 主題不同）｜2026-12-01
+- wabi-shared-ai-assistant-group-chat.md｜4｜Wabi 2.0 是什麼？把群組聊天變成可操作工具，朋友出遊也能一起用 AI 助理.md｜群組聊天＋AI 助理依任務生成介面；消費型產品｜2026-12-01
 
 > 第 1–5 批（2026-11-05）的分類檔已隨暫存區清除，上列該批素材的 wiki_filename 是 2026-11-19 補建清單時依報告重新指定的。

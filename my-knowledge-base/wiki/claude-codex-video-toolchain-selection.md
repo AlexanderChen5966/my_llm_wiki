@@ -8,6 +8,7 @@ source:
   - https://www.aiposthub.com/finch-remotion-editing-styles-raw-footage-guide/
   - https://www.aiposthub.com/cinetic-claude-code-product-animation-skill-guide/
   - https://www.aiposthub.com/claude-blender-mcp-japan-station-six-days-fact-check/
+  - https://www.aiposthub.com/tesseract-adobe-editable-project-converter/
 official_refs:
   - https://github.com/remotion-dev/remotion/blob/main/LICENSE.md（remotion.dev/license 轉址至此；2026-10-19 Team Lead 核對）
   - https://www.remotion.dev/docs/ai/skills（經 rain.tips 轉述，未核對）
@@ -227,6 +228,16 @@ npx remotion render ProductLaunch out/overlay.mov --image-format=png --pixel-for
 - 社群版 Quickstart 是 `curl … | sh`／`irm … | iex`（下載腳本再執行）；不想跑腳本可直接 `uvx mcp-for-blender setup`
 - **19 項說法核對結論**（IG 貼文把荒船泰廣的 35.7 秒車站影片包裝成教學導流）：準確 9、要加註 6、不準 3、查不到 1。不準多半因為用了作者補充前的資訊——作者自己說**參考葦沢かもめ的 note 做法、一直下具體修改指示、花了 6 天**，「材質全部程序化」說過頭、近景樹用現成素材；「最多人用的是開源 Blender MCP」查不到（星數≠使用量）；作者**沒說接的是哪個 MCP**（他參考的文章用官方版）
 - 參考文章的「AI 自檢說沒問題、實際 45 處穿模」例子屬驗收主題，見 [[ideas/ai-3d-code-structure-vs-appearance-acceptance]]
+
+**2026-12-01 補充（來源：aiposthub〈Tesseract 開源轉檔器：AI 做好的動畫，能回到 Adobe 繼續修改嗎？〉，Philo，2026-10-09，https://www.aiposthub.com/tesseract-adobe-editable-project-converter/）**——依 Mirage 官方 X 公告與 GitHub 文件（github.com/mirage-hq/Tesseract-Converter）整理，**作者未實際轉檔驗收**，本條未回一手核對；屬第 6 節「交付可再編輯專案」的延伸（同 Higgsfield MCP、Editing Styles「MP4 不能取代可編輯來源」）：
+- **Tesseract**（Mirage）是給 AI 代理用的創意工具組，處理影片圖層、合成、關鍵影格、音訊，存成 `.tsrct` 可編輯專案；新增開源 **Tesseract Converter** 在 `.tsrct` 與 Premiere（`.prproj`）／After Effects（`.aep`）之間**雙向轉換**，只產生專案、不輸出成品影片
+- 🔴 **支援程度不一（官方定位）**：Premiere 匯入／匯出、AE 匯入皆「部分支援」（未支援功能可能被近似或省略）；**AE 匯出是「實驗性」**——不能當穩定交付承諾
+- 轉換前先檢視專案，用**合成／序列識別碼**指定目標，不憑名稱挑（同檔常有橫式、直式、測試版，轉錯版本也會順利產生檔案）；交給代理時需求要指向特定作品
+- 素材檢視與轉換分開：檢視正常結束仍可能有被阻擋的素材；替代素材的對應清單要使用者或代理自建，遺失原檔無法靠轉檔找回
+- 匯回 Premiere 可能附帶**連結的 AE 專案**（混合輸出，仍屬實驗性）→ 接手者可能兩套軟體都要有，必須保留**整個輸出資料夾**
+- 驗收建議（作者觀點）：挑一份常改標題／數字、已有確認版成品的小作品試轉，看「畫面是否相符、必要元素能否修改、接手者看不看得懂交付包」；轉換警告留進交付紀錄；成本要算修復時間
+- 授權：轉檔器 MIT，但第三方程式、音樂、畫面素材的權利要另外確認（對應第 9 節「① 授權」）
+- 🚫 aiposthub 學院課程與延伸閱讀導流未收
 
 ## 相關連結
 

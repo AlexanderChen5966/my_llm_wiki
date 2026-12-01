@@ -7,6 +7,8 @@ source_2: https://www.aiposthub.com/agents-md-interface-copy/（aiposthub／Phil
 source_3: https://www.aiposthub.com/ai-design-reference-validation/（aiposthub／Philo〈AI 設計參考怎麼給？從靜態截圖、動態影片到互動狀態的驗收清單〉，2026-11-11）
 source_4: https://www.aiposthub.com/fable-52-ui-component-inventory/（aiposthub／Philo〈Fable 5.2 設計展示怎麼看？31 張卡片、元件清單與互動驗收〉，2026-11-12）
 source_5: https://tools.wingzero.tw/articles/4075（wingzero／赤紅翼零〈Recent：做網站沒靈感？這座設計資料庫把近期好作品都整理好了〉，2026-09-21；補充資料）
+source_6: https://www.aiposthub.com/transitions-dev-ui-skeleton-agent-design/（aiposthub／Philo〈Transitions.dev 骨架動畫教學：讓 AI 生成介面有清楚節奏，也保留可用性〉，2026-10-14；補充資料）
+source_7: https://www.aiposthub.com/ai-creative-scrolltide-guide/（aiposthub／Philo〈Scrolltide 教學：把動態首頁參考變成 AI 看得懂的設計需求〉，2026-10-25；補充資料，作者未實作、有推介關係）
 official_refs:
   - https://github.com/heydamir/unslop
   - https://component.gallery/
@@ -159,6 +161,20 @@ AI 說完成後先測：最主要操作 → 空資料 → 長文字 → 取消�
 - 另收 **OG Images** 與 **App Store Screenshots**（依 App 類型分），可補本條「給截圖」來源（Behance／Dribbble／Mobbin）沒涵蓋的上架頁與分享圖
 - 用法與本條 T 一致：先挑幾個喜歡的版面／字體／配色／動態案例，**拆成具體的設計方向**再交給 AI，而不是只說「做一個漂亮的 SaaS 網站」
 
+**2026-12-01 補充（來源：aiposthub〈Transitions.dev 骨架動畫教學：讓 AI 生成介面有清楚節奏，也保留可用性〉，Philo，2026-10-14，https://www.aiposthub.com/transitions-dev-ui-skeleton-agent-design/）**——依 Jakub Antalik 的 X 貼文與 repo 說明（github.com/Jakubantalik/transitions.dev）整理，**作者未實測生成成果**，本條未回一手核對；補第 3 節 transitions.dev 之外的新功能：
+- **UI 骨架生成 Skill**（repo 的 `skills/transitions-ui-generation`；安裝 `npx skills add Jakubantalik/transitions.dev`）：從元素結構畫出**虛線輪廓再揭露正式介面**，營造「AI 正在建立畫面」；兩種模式 `skeleton`（只骨架＋揭露）與 `skeleton-texts`（另加代理工作訊息、程式內容、階段提示）；宣稱不依賴額外套件、可配合不同框架
+- 🔴 **先分「展示用」還是「等待用」**：展示動畫不能當成實際生成速度的證明；`skeleton-texts` 的階段文字要對應真實工作（沒有驗證紀錄就別寫「資料驗證完成」）
+- 當**真實載入畫面**時的驗收（作者建議，非 Skill 內建）：動畫跟著**資料狀態**結束、不靠固定秒數；失敗要有錯誤說明與重試入口；重試前清掉舊狀態避免與上一輪疊在一起；無法估時就別顯示精確倒數——對應本條狀態表的「載入與失敗」列
+- 🔴 `prefers-reduced-motion`：一般轉場片段有處理，**不能推定骨架生成範例與修改後程式也處理了**；減少動態時正式內容仍要出現（不能停在起點）；另驗**窄螢幕**（帶文字模式易因長字串／程式碼出現水平捲軸）、揭露過程不讓版面跳動
+- 交付時保留**無動畫版本**；骨架節奏要和既有轉場同一組速度與幅度（用樣式變數集中管理），先只動一個元件
+- 授權補充：免費與 Pro 素材條件不同（部分需登入）；程式部分 MIT，轉場與 Skill 可用於不限數量的個人／商業專案，不得重新散佈成競爭的轉場庫——與 B 段既有描述一致
+
+**2026-12-01 補充（來源：aiposthub〈Scrolltide 教學：把動態首頁參考變成 AI 看得懂的設計需求〉，Philo，2026-10-25，https://www.aiposthub.com/ai-creative-scrolltide-guide/）**——🔴 **作者未實作**（文中範本明言「不是已完成的網站測試」）；**有推介關係**：Scrolltide 官網社群連結指向分享清單的 Himanshu 帳號，作者自己點出。只補第 5 節沒有的部分：
+- **依問題選資源類型**（Scrolltide 分模板／元件／Shader／頁面區段／UI 畫面，2026-10-25）：整頁不會排 → 模板（保留真實內容）；缺一段展示 → 區段或元件（保留導覽與其他章節）；排版正常只調氣氛 → 背景效果（保留文字對比與操作區）。Free 標示只代表該項目，取得條件與重用範圍另看
+- **先把首頁縮成一個訊息＋一個動作**，挑參考前填內容表：目標訪客／首頁主標／主圖（已取得使用權）／主要動作／支持資訊——這張表決定動態不能遮住什麼。🔴 **別讓 AI 生成不存在的客戶評價、品牌合作或交付數字**，進了漂亮模板更容易被當成事實
+- 動態規則要寫「觸發條件＋開始／結束狀態」（停在哪、標題是否仍可見、能否往回捲），並限定「只採參考中的圖片進場關係，不複製品牌、文案與作品」；已有網站加「只改首頁主視覺，保留導覽、網址與其他章節」
+- **首頁五情境驗收**（通過條件／失敗先改什麼）：第一次打開（讀得到服務與下一步）、**手機直向**（文字完整、按鈕沒被擠出）、**往下捲再回來**（內容沒消失或卡住）、**偏好減少動態**（資訊完整、無大幅持續移動）、**鍵盤操作**（找得到並能啟動主要連結）；捲動不能是讀到價格／聯絡方式的唯一途徑
+
 ## 相關連結
 
 - [[emil-design-engineer-skills]] — 設計工程師把隱性判斷（ease-out vs ease-in、半透明陰影 vs 實線邊框）做成 Skills，與 unslop 同為「把設計判斷寫成 AI 可遵循的規則」
@@ -173,3 +189,4 @@ AI 說完成後先測：最主要操作 → 空資料 → 長文字 → 取消�
 - [[ai-flavor-removal-writing-skills]] — 文字版的去 AI 味，與 UI 模板感是同一類問題
 - [[agent-eval-regression-testing]] — 「做對一次不代表下次」：本條各實驗每組只跑 3～5 次，結論同樣只適用那幾次
 - 📎 2026-11-19：[[ai-design-skills-anti-template]] — 驗收工具補充：Hallmark 三層檢查與八種寬度、Huashu Design 設計體檢、Jakub Krehel `interface-review`／`break`
+- 📎 2026-12-01：[[figma-mcp-maker-checker-design-review]] — Figma 清稿的製作／檢查分離：檢查端唯讀、證據限 Plugin API 實測值、評分標準寫進 skill、兩圈不收斂交人

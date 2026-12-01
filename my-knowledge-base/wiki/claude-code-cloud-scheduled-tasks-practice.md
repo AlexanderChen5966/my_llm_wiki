@@ -155,3 +155,4 @@ asset_value: 132
 - [[grok-bot-routine-automation-ladder]] — 「先做對一次、再固化、最後才排程」與排程五要素（失敗 vs 空結果分開寫），與本條「第一輪只交草稿、被擋寫無資料」同一套紀律
 - [[agent-task-system-background-scheduling]] — 工程面：時區、漏跑、重試
 - [[boris-cherny-prompt-to-verification]] — 賭注從提示移到驗證：本條「數字由程式算、另寫核對程式」的實例
+- [[github-cloud-runner-ai-mobile-app-dev]] — 雲端 session 的另一種用法：綁 GitHub repo 讓 AI 指揮 Actions Runner 建置 iOS／Flutter App、錄模擬器影片（2026-12-01 新增）

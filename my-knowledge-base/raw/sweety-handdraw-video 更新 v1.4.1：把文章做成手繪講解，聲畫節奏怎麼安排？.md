@@ -8,7 +8,7 @@ created: 2026-10-20
 description: "sweety-handdraw-video 是把主題或文章做成手繪講解影片的開源技能，由 AI 規劃口播與分鏡，本機工具處理描線、填色、配音對齊和輸出。本文依 v1.4.1 官方文件，說明畫面範圍、版本檢查與製作分工，整理配音、字型和試做準備，也釐清新版功能與舊樣片之間的差別，協助知識創作者評估導入方式。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 把文章變成邊畫邊講的影片，困難常在聲音已經講完，畫面卻還沒畫到重點。sweety-handdraw-video 嘗試把這種聲畫落差納入製作流程。
 

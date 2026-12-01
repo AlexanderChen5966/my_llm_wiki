@@ -8,7 +8,7 @@ created: 2026-11-03
 description: "pixelfx 是一個可互動的像素特效圖庫，收錄攻擊、火焰、爆炸、魔法、天氣與介面動畫等遊戲常用效果。你可以先在瀏覽器中預覽，再調整色盤、速度、背景與鏡像方向，確認視覺效果後複製程式碼或輸出精靈圖，方便整合到網頁遊戲與其他遊戲引擎。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 網站連結 [https://patch-gg.github.io/pixelfx/](https://patch-gg.github.io/pixelfx/)
 

@@ -8,7 +8,7 @@ created: 2026-10-13
 description: "Mirage 為 Tesseract 推出開源轉檔器，讓 AI 創意專案與 Premiere Pro、After Effects 專案雙向轉換。本文解釋可編輯專案的價值、目前部分與實驗性支援、素材依賴及交付驗收，幫內容團隊判斷何時值得嘗試這條新工作流程。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 AI 做出一段影片之後，客戶又改了標題，剪輯師需要的往往不只是一份可以播放的成品。
 

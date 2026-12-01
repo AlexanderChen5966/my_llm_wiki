@@ -8,7 +8,7 @@ created: 2026-10-16
 description: "Scenario Blender 開源外掛把生成素材帶進場景，本文分清圖片、材質與模型交付，解釋 MCP、雲端額度和可修改專案，提供一個物件的試用方法。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Scenario Blender 外掛把 AI 圖片、影片、3D 與材質生成放回正在製作的場景，最近由作者在 X 發布，吸引 3D 創作者注意。
 

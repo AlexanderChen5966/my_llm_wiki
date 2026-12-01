@@ -8,7 +8,7 @@ created: 2026-10-20
 description: "Podcast 轉 YouTube 怎麼做？比較 RSS 匯入與自行製作影片，整理音檔、逐字稿、配圖、影片章節與上架檢查，讓 Claude Code 協助完成文案與進度紀錄，建立能重複使用的節目後製流程。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Podcast 轉 YouTube，可以用節目封面搭配音檔，也可以加入照片與字幕，做成觀眾看得懂的影片。但音檔剪完以後，還有畫面、說明欄與上架紀錄需要處理。
 

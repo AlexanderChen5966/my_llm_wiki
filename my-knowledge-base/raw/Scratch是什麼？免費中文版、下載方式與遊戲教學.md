@@ -8,7 +8,7 @@ created: 2026-10-16
 description: "Scratch是MIT開發的免費積木式程式工具，不必寫程式碼就能做動畫和遊戲。本文比較網頁版與桌面版差異，並帶新手用5步驟做出第一個小遊戲。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 2026.10.16 | [教育/人文](https://www.bnext.com.tw/categories/humanity)
 

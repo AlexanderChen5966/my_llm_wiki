@@ -7,7 +7,7 @@ created: 2026-10-21
 description: "[](#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)前言---------------------------------------------最近，越來越常有機會在工具開發或提案用的 PoC（概念驗證）開發中，活用 Claude Code、Codex 這類 A..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [10月21日](https://codelove.tw/@tony/post/qzoKdx "2026-10-21 08:15:12")
 
