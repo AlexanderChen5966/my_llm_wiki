@@ -8,7 +8,7 @@ created: 2026-11-05
 description: "有聲單檔HTML動畫怎麼交付？SKatalyst 分享用 Claude Code 與 Opus 5.5 製作單一HTML短片、反覆批評修改的案例。本文拆解可借用的審片方法，附時間碼回饋格式，不把作者自評當成品質保證。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 有聲單檔HTML動畫能在一個網頁檔裡播放，代表它方便攜帶，不代表故事、節奏和聲音已經做好。SKatalyst 的分享有趣之處，是把模型批評自己作品的過程也放進來。
 

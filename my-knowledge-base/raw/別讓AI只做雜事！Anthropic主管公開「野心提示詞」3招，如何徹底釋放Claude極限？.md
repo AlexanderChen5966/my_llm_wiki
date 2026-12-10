@@ -8,7 +8,7 @@ created: 2026-11-05
 description: "AI不只能幫你改信。Anthropic工程主管拆解高度、深度、廣度3招，附可直接複製的提示詞，教你把交給Claude的題目想得更遠、更深、更廣。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 2026.11.03 | [AI與大數據](https://www.bnext.com.tw/categories/ai)
 

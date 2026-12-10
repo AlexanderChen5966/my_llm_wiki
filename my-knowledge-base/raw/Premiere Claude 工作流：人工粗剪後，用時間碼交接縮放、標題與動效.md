@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "Premiere Claude 工作流可以保留人工粗剪，再把縮放、字體、音效與片尾拆成明確修改任務。本文從創作者案例整理交接規格、提示詞與回填檢查，說明如何保住內容與節奏。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 已經剪好的片段，只想加一個縮放與標題，卻因為重做整支影片而連節奏都變了，這是交接範圍不清楚常見的代價。
 

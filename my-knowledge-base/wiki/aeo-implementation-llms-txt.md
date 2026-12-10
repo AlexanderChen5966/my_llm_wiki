@@ -2,7 +2,7 @@
 title: AEO 實作技巧與 llms.txt 規格：讓 AI 搜尋引擎引用你的內容
 date: 2026-07-09
 tags: [ai/workflow, type/how-to]
-source: https://israynotarray.com/ai/20260408/3734112946/
+source: https://israynotarray.com/ai/20260408/3734112946/ ；https://www.bnext.com.tw/article/92922/geo-ai-agents-recommend-articles-7-rules（2026-12-09 補充資料）
 type: article
 status: processed
 asset_value: 56
@@ -59,6 +59,16 @@ AI Overviews 引用來源中只有不到四成來自 Google 排名前十頁面�
 - **模擬 AI 幫顧客購物的完整流程找斷點**：親自用 ChatGPT/Gemini/Claude 模擬從商品搜尋、比較到結帳的完整流程，測試三關——AI 找得到你嗎？推薦正確嗎？能完成結帳嗎？逐一檢查資料正確性、庫存即時性與交易串接
 
 這三點的共同角度是「品牌方主動建置 AI 可用的基礎設施與資料閉環」，而非單純優化被動內容供 AI 抓取，可視為 AEO/GEO 從「內容層」延伸到「系統與資料層」的落地動作。
+
+**2026-12-09 補充（來源：數位時代〈怎麼讓ChatGPT推薦你的文章？2,484次實測揭密：「改標題」就能讓AI引用率飆升〉，蘇柔瑋整理，2026-11-05，https://www.bnext.com.tw/article/92922/geo-ai-agents-recommend-articles-7-rules）**
+
+> 🔴 **二手整理＋模擬環境**：轉述 Every 評估主管 Mike Taylor 2026-10 的實驗（https://every.to/also-true-for-humans/how-to-get-ai-agents-to-recommend-your-articles ，本庫未核對）；文末自註「本文初稿為 AI 編撰」。實驗用**固定候選來源＋模擬搜尋結果**，**未測真實 AI 導流**，未測 Google AI 模式／Perplexity，樣本是單一作者 38 篇 AI 主題英文文章。文末業配略過。
+
+- **設計**：2,484 次獨立對話、4 個模型（Claude Opus／Sonnet／Haiku 5.5、GPT-6.1-Sol），每次 5～8 筆隨機排序結果，要 AI 回答問題並引用最有用的 2 篇；分無使用者／一行提問／完整人物設定三種條件
+- **只改標題＋副標、內文不動**：〈The Ultimate Guide to Prompt Engineering〉→〈Prompt Engineering in Five Principles: A Practical Guide〉，副標從觀點句改成列出五原則＋附範例，引用 2/240 → 240/240；答案導向副標 vs 抽象標語：94% vs 1%、100% vs 8%、71% vs 0%——本條「先給答案再補脈絡」延伸到**標題與摘要層**
+- **資訊順序**：開頭直接講讀者學到什麼（96–100%）＞先講痛點或作者資歷（約 50%）；**只加「(Updated 2026)」年份沒用**（2% → 0%，但不能推論到價格、法規等時效性主題）——與本條「新鮮度」要素並非矛盾，是「光改年份不算更新」
+- **同站同主題會互搶**：AI 常集中引用一篇（4 篇企業導入 AI 文：92%／12%／8%／0%），改主力文標題後另一篇從 65% 掉到 19%，但站內總占比上升→ 先定**主力文章**，與本條 Topic Cluster 的「一篇主文」對應；目標讀者寫明確（使用者資訊愈完整，Every 占比 42%→45%→50%）
+- **AI 自己想讀 ≠ 替人找答案**：讓 AI 從 38 篇挑想讀的 5 篇，與真人流量排名相關係數約 0（偏好談 AI 自身限制的文章）；替使用者找資訊時才偏好最能回答問題的那篇
 
 ## 相關連結
 - [[agent-readiness-cloudflare-audit]] — 🔑 **落地驗收工具**：用 Cloudflare 免費工具量化「AI 到底讀不讀得懂你的官網」，把本篇的實作變成可量測的體檢

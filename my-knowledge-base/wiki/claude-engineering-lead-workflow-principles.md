@@ -2,7 +2,7 @@
 title: Felix Rieseberg 工作術：Claude 工程主管的 AI 協作原則
 date: 2026-06-15
 tags: [ai/claude, pkm/workflow]
-source: https://www.koc.com.tw/archives/felix-rieseberg-workflow
+source: https://www.koc.com.tw/archives/felix-rieseberg-workflow ；https://www.bnext.com.tw/article/92896/claude-ambition-altitude-depth-range（2026-12-09 補充資料）
 type: article
 status: processed
 asset_value: 78
@@ -76,6 +76,18 @@ Felix 的 anti-to-do list：不是記「要做什麼」，而是記「不應該�
 - [ ] 建立自己的 anti-to-do list：記錄「我不應該再手動做的事」
 - [ ] 下次遇到繁瑣任務，先問「能往上提一層嗎？」再行動
 - [ ] 試用 Reverse Interview Method：讓 Claude 先問你問題
+
+## 補充資料
+
+**2026-12-09 補充（來源：數位時代〈別讓AI只做雜事！Anthropic主管公開「野心提示詞」3招，如何徹底釋放Claude極限？〉，李先泰整理，2026-11-03，https://www.bnext.com.tw/article/92896/claude-ambition-altitude-depth-range）**
+
+> 🔴 **二手整理**：轉述 Felix 2026-10-13 部落格〈How to be more ambitious: A tutorial for humans with models〉（https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/ ），**文末自註「本文初稿為 AI 編撰」**；本庫**未回 Felix 原文核對**，「廣度」那段提示詞是媒體依其方法自擬、非原文。文末業配與本主題無關，略過。
+
+- **四個方向：速度／高度／深度／廣度**。速度＝把既有工作做快；**高度**即本條第 2 節「抽象層上移」——交代想要的結果而非任務（例：從逐一修當機改成「讓 App 保持不當機」），且要先改造流程（讓 Claude 自己抓當機報告、對應 git commit、給三平台電腦重現與驗證）；判準：「工作成果需要開會討論」就值得拉高度
+- **深度（新）**：叫模型「扮演專家」通常只換用詞、做法沒變。前置提示詞：要「更深的版本而不是更大的版本」，改寫前先說出（1）頂尖專業者會做但我沒要求的事（2）他們會從哪份**最原始的材料**著手（3）具體方法與工具（4）除了你和我之外，什麼能證明結果是對的——再據此改寫我的提示詞
+- **深度五技巧**：堅持業界頂尖工具（Markdown 表格→資料庫＋統計模型）；訂不合理目標並說它合理（10 秒→200 毫秒）；拿原始資料**反驗假設**（「請從原始資料重現『流失是 onboarding 問題』這個結論」）；產出新知識（建客戶模擬找最早流失訊號，並在沒看過的資料上驗證）；**找外部裁判**——2026-10 時他仍堅持不讓 AI 自評，最好是 AI 能自己執行、立刻拿到回饋的工具
+- **廣度（新）**：先**把名詞換成動詞**（「季度簡報」→「30 分鐘內讓一群忙碌的人相信一個因果故事並在不確定中做決定」，出自《The Art of Innovation》），再組跨領域團隊（分析師、記者、編輯；上台加動態與音效設計師；紅隊找做空投資人、鑑識會計師）；🔴 要求的是**照該領域的做法查**，只模仿口吻只會讓對話變怪
+- **限制**：三招都假設 AI 有能自行裝軟體的電腦、並透過 MCP 等接得到原始資料；只在對話框貼幾段文字做不到深度；較適合有明確最終目標的工作，創作類較不適用
 
 ## 相關連結
 

@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "beamnxw 分享把 Claude 動畫拆成六組可編輯控制項的做法。本文解釋移動距離、字體、模糊、速度曲線、跟隨與預備動作，附 Remotion 修稿需求範本。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 「更有動感一點」很難變成精準的修改。把物件移多遠、什麼時候停、標題要留多久寫成數值，代理才能知道這次要改哪一段。
 

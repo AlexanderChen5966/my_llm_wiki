@@ -95,5 +95,7 @@ status: processed
 - sprite-normals-pixel-art-normal-map.md｜18｜Sprite Normals 是什麼？像素美術法線貼圖開源工具，CLI、網頁版與引擎設定.md｜Rust 開源、Sobel 公式算法線（非生成式）；可連 pixel-art-fundamentals、agent-friendly-asset-libraries｜2026-12-01
 - html-motion-loop-brand-backgrounds.md｜8｜Scenario 原作者展示動態圖形模板：12 秒 HTML 循環如何改成品牌背景？.md｜12 秒單一 HTML 無縫循環改品牌背景（Scenario 共同創辦人示範，與 scenario-blender 主題不同）｜2026-12-01
 - wabi-shared-ai-assistant-group-chat.md｜4｜Wabi 2.0 是什麼？把群組聊天變成可操作工具，朋友出遊也能一起用 AI 助理.md｜群組聊天＋AI 助理依任務生成介面；消費型產品｜2026-12-01
+- python-certifi-emudhra-ca-revocation.md｜18｜Python 憑證事件更新：pip、certifi、uv 怎麼修，為何只更新系統還不夠？.md｜pip 內附獨立 certifi、虛擬環境／容器要逐一盤點更新；開發環境供應鏈安全｜2026-12-09
+- seven-day-delivery-scope-prompt.md｜12｜專案卡住怎麼辦？七天交付計畫 Prompt 與刪減範圍教學.md｜停滯專案用七天交付計畫刪減範圍；可連 ideas/ai-task-decomposition-prompt-template｜2026-12-09
 
 > 第 1–5 批（2026-11-05）的分類檔已隨暫存區清除，上列該批素材的 wiki_filename 是 2026-11-19 補建清單時依報告重新指定的。

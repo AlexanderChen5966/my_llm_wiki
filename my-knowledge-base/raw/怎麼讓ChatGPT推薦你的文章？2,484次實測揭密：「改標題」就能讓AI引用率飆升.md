@@ -8,7 +8,7 @@ created: 2026-11-05
 description: "根據科技媒體的AI測試，發現只改標題與副標，引用率就從約1%升至100%。本文整理7個GEO優化技巧，教你調整文章標題、摘要與內容定位。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 2026.11.05 | [AI與大數據](https://www.bnext.com.tw/categories/ai)
 

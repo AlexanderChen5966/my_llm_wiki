@@ -7,6 +7,8 @@ source_2: https://www.aiposthub.com/ai-creative-lottiefiles-ui-motion-guide/（a
 source_3: https://www.aiposthub.com/ai-animation-saas-launch-prompt-workflow/（aiposthub／Philo〈Moritz 的 AI 產品發布片提示詞：讓 Claude 找素材，也保留真實功能〉，2026-10-24）
 source_4: https://www.aiposthub.com/ai-animation-huashu-launch-prompt-workflow/（aiposthub／Philo〈Huashu-motion 教學：先比較三個方向，再做能點選修改的產品發布片〉，2026-10-24）
 source_5: https://www.aiposthub.com/hairline-ai-agent-skill-isometric-line-animation/（aiposthub／Philo〈Hairline 提供 AI 設計技能，把描述轉成可互動線條動畫〉，2026-10-07；工具本體已收在 [[claude-codex-video-toolchain-selection]]）
+source_6: https://www.aiposthub.com/ai-animation-huashu-art-prompt-workflow/（aiposthub／Philo〈huashu-art-motion 教學：讓畫面裡的元素真的動起來，藝術風格怎麼選？〉，2026-10-24；2026-12-09 補充）
+source_7: https://www.aiposthub.com/ai-animation-motion-controls-prompt-workflow/（aiposthub／Philo〈Remotion 動效修改教學：把移動、字體與速度拆成六個可調參數〉，2026-10-24；2026-12-09 補充）
 official_refs:
   - https://github.com/showheyohtaki/motion-prompt（經 aiposthub 轉述，本庫未核對）
   - https://github.com/LottieFiles/motion-design-skill（經 aiposthub 轉述，本庫未核對）
@@ -131,6 +133,28 @@ asset_value: 148
 - **Moritz 篇（36）**：讓 Claude 選產品、找真實素材做 SaaS 發布片；原作者公開初始需求並回覆用 HyperFrames；真實素材也要搭配真實操作的鏡頭依據表、改寫需求單、陌生人試看驗收
 - **Huashu-motion 篇（24）**：三方向關鍵影格、先驗最難鏡頭、按 C 點選留言修改、產品資料夾準備、需求單、聲音單獨驗收
 - **Hairline 篇（18）**：工具本體已在 [[claude-codex-video-toolchain-selection]]；本條只取「少量方向再細化」「寫明輸出形態與不可改條件」
+
+## 補充資料
+
+**2026-12-09 補充（來源：huashu-art-motion 教學：讓畫面裡的元素真的動起來，藝術風格怎麼選？ https://www.aiposthub.com/ai-animation-huashu-art-prompt-workflow/）**
+
+> 同站同作者（aiposthub／Philo）二手整理；示範影片為 Voxyz_ai 公開內容、**非本站實測**；需求範本為站方改寫、**非原作者逐字、未做成片實測**。原始專案：https://github.com/alchaincyf/huashu-art-motion（本庫未核對）。
+
+- **huashu-art-motion 是 Huashu-motion 的姊妹 Skill**（同為花叔），處理藝術風格動畫與解說片段：用**風格卡**把審美描述拆成可執行規則（例：星空旋轉、燈光向外擴散），所以要交代「**什麼在動**」，只寫畫家名字不夠；一張插畫慢慢放大 ≠ 畫裡元素真的在動
+- **先選主動作，再選風格**：例「書頁打開、內容變成城市」；觀念轉換要說哪個形狀保留／哪個變形，數據要說座標先出現、數值如何增加，跨風格世界要說主角往哪走、跨界時換什麼。另加兩項配合風格的**循環動作**（窗光、雲）
+- 同樣**先給三種構圖的靜態關鍵影格再做完整動畫**；不要只把範例的人物、房間換顏色（會被舊構圖綁住）
+- **驗收把鏡頭移動與物件移動分開看**：忽略鏡頭後仍要有清楚主動作，只剩背景緩移就重寫動作需求、不要加濾鏡；轉場前後主體位置要接得上（鎖定一條移動路徑）；專案的數值檢查腳本通過 ≠ 敘事清楚，仍要以正常速度看完成片
+- 授權：程式與文件授權和作者角色、部分示範影像分開；講課動畫不必模仿畫家，白板、圖表、形狀變化等解說語法即可
+
+**2026-12-09 補充（來源：Remotion 動效修改教學：把移動、字體與速度拆成六個可調參數 https://www.aiposthub.com/ai-animation-motion-controls-prompt-workflow/）**
+
+> 同站同作者二手整理；做法出自 beamnxw 的 X 貼文，示範影片屬 himanshutwtxs（引用時保留其署名）；修稿範本為站方改寫、**非原作者完整 prompt、未做成片實測**。
+
+- **把動效拆成六個可調參數，集中在一份設定**：移動距離、字體配置（大小／字距／換行）、動態模糊、速度曲線、跟隨動作（主體停後尾端多晚停）、預備動作（正式移動前小幅反向蓄力）——第 2 節「修稿換成具體要求」的參數化版本，修稿可直接指向單一項目
+- **Remotion＋GSAP 要以影片影格為準**：拖到同一影格必須看到同一畫面，否則預覽正常、輸出錯位；實作前讓代理讀專案所用版本的 Remotion GSAP 整合文件（`use-gsap-timeline`）與官方 `remotion-dev/skills`
+- **一次只改一組數值、另存版本比較**（例：預備動作 +3 格 → 確認後尾端延後 2 格停下）；第一次只挑一個圖形進場
+- **閱讀時間從文字完整出現那一刻起算**（範本：完整出現後停留 1.5 秒），不要把慢慢進場時間算進去
+- 不是每個鏡頭都要六項全上（靜態數字卡可能只需字體與停留）；設定調好仍要檢查輸出片段的時間軸整合、字體載入與畫面邊界
 
 ## 相關連結
 

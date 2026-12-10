@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "開發者 0xProbability 分享 Luma 與 House Control 更新，把自製電視首頁和住家控制整合在同一個介面。示範從選電影延伸到燈光情境，呈現 AI 協助開發個人工具的一種用途。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 開發者 0xProbability 分享 Luma 與 House Control 更新，把自製電視首頁和住家控制整合在同一個介面。
 

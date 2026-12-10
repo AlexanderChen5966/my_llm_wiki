@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "Python 憑證事件源於 eMudhra 中間憑證問題影響仍信任相關憑證的 Python 連線工具。本文依 Python 官方公告整理 pip 26.2.2、certifi 2026.10.19、uv 0.13.4 與新版 Python，說明虛擬環境、容器和安全更新檔案的確認方式，避免把風險誤寫成 PyPI 已遭入侵。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Python 憑證事件提醒我們，電腦更新完成後，下載套件的連線仍可能信任有問題的憑證。原因是同一台機器裡，可能存在不只一份信任清單。
 

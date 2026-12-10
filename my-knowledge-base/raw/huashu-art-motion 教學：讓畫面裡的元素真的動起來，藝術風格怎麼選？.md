@@ -8,7 +8,7 @@ created: 2026-11-04
 description: "huashu-art-motion 用程式製作藝術風格動畫與解說片段。從公開專案看懂風格卡、構圖、主動作與循環動作，附可改寫需求範本，區分程式授權與角色素材權利。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 一張插畫慢慢放大，和畫裡的風、光、角色真的在動，是兩種不同的觀看感受。huashu-art-motion 想處理的是後者，先設計畫面，再讓元素按各自的規律運動。
 

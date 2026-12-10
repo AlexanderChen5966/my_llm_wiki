@@ -8,7 +8,7 @@ created: 2026-11-05
 description: "motion2code 是把動態設計影片重建為 SVG 與 GSAP 程式的開源技能。本文說明取樣、時間軸、逐格差異與循環接縫的檢查方法，並區分動畫重建、互動網站與參考素材的使用範圍。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 motion2code 想解決的是動畫交付後「連一個字都不好改」的問題。因為生成影片通常已經把文字、圖形與動作壓成畫面，要換品牌顏色或調整節奏，就得重新處理整支影片。
 

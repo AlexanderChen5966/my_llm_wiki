@@ -8,6 +8,8 @@ source:
   - https://www.bnext.com.tw/article/92428/20260929-opus-promo-video
   - https://www.aiposthub.com/video-2-glsl-claude-opus-5-5-shader-skills-guide/（2026-12-01 補充資料）
   - https://www.aiposthub.com/shanshui-opus-ink-landscapes-code-film/（2026-12-01 補充資料）
+  - https://www.aiposthub.com/motion2code-video-svg-gsap-editable-animation/（2026-12-09 補充資料）
+  - https://www.aiposthub.com/ai-animation-single-html-prompt-workflow/（2026-12-09 補充資料）
 official_refs:
   - https://code.claude.com/docs/en/best-practices#give-claude-a-way-to-verify-its-work（經 rar.design 引用，未核對）
   - https://github.com/JohnHeibel/PDoomVideo（P(doom) MV 原始碼，經 rar.design 轉述，未核對）
@@ -267,6 +269,21 @@ asset_value: 80
 - **讓代理看樣片＋分工**：`still.mjs` 疊圖／並排／放大／多時間點聯絡表自我比對；lab 實驗場景不註冊，讓多個代理並行不互相覆蓋；引擎文件寫給代理看（工具用法、每格 40ms 預算、禁止事項）
 - **新增管線**：配樂逐取樣合成（古箏用 **Karplus-Strong**＋簫、頌缽、風水聲，48kHz／24bit、約 −14 LUFS、真峰值 −1.5 dBTP，與畫面共用 80 BPM 時間軸）；著色器內轉 YUV 直送 ffmpeg 編 H.264，不落地存格
 - 🔴 **「Opus 5.5 畫的」僅作者貼文自述**，倉庫無模型、提示或成本資訊；🔴 **MIT 只涵蓋程式碼**——十幅畫依未公開、來源與授權不明的參考畫逐區重建（`STYLE.md` 記有像素座標），影片與配樂是否涵蓋未說明，商用前先問作者
+
+**2026-12-09 補充（來源：aiposthub／Philo〈motion2code：把動態影片拆成可改的 SVG 程式，逐格比對如何做？〉，https://www.aiposthub.com/motion2code-video-svg-gsap-editable-animation/ ，2026-10-24）**——與上方 Video 2 GLSL 同一路線（參考影片→可改程式→並排比對），這版改輸出 **SVG＋GSAP**（二手整理，🔴 作者未自行測試，六個畫廊案例為原作者 Lovis Odin 示範；來源片由 MiniMax H3 Max 生成、Opus 5.5 重建）：
+- **單一 GSAP 時間軸＋可 seek 到指定秒數**：不同物件各用計時器會隨載入速度漂移；統一時鐘才能重複取得「第 6 秒」那一格——本條 `draw(t)` 原則的 GSAP 版；輸出也靠時間定位逐格渲染，避免螢幕錄影掉幀／重複幀
+- **取樣規則**：每 **0.25 秒**取一格，另外保存偵測到的硬切前後畫面（固定間隔會跳過轉場瞬間）；並從來源萃取色盤，不讓模型憑印象寫「差不多的藍」
+- **逐格並排比對**：工具列出各時間點差異、挑出差異最大片段先修；🔑 差異分數只是找問題的入口，不能單獨判合格（重排版像素差大但合規、按鈕拼錯字面積小但必改）；生成影片本身可能拼錯字，要依來源提示的正確文案重建，不把錯字抄回程式
+- **循環接縫檢查**：最後一刻必須回到開頭畫面，用腳本檢查首尾一致；自動檢查另含程式錯誤、網路請求、自動播放、時間定位是否決定性、字型載入完才截圖
+- **適用範圍**：扁平圖形、動態字、介面展示；實拍材質、人物表情、複雜光影要先評估；網站錄影轉真網站（ScrollTrigger、觸控、手機版）是另一種交付，前端互動頁不含後端能力；SVG 可無限放大 ≠ 增加原片沒有的細節
+- 開源 MIT（https://github.com/lovisdotio/motion2code ，本庫未核對）；畫廊來源片僅供比較，素材權利另計；需 Python 3.9+、ffmpeg、Playwright。驗收建議「現場改一個字／換品牌色再重跑同一時段比較」
+
+**2026-12-09 補充（來源：aiposthub／Philo〈有聲單檔HTML動畫怎麼交付？從SKatalyst短片檢查音畫與素材依賴〉，https://www.aiposthub.com/ai-animation-single-html-prompt-workflow/ ，2026-10-24）**——單檔 HTML 交付的驗收清單（二手整理；SKatalyst 原貼只有成片，**未提供 HTML 原始檔**；85 KB、47 分鐘、Claude 自評 6／10 皆作者自述；審片範本為站方改寫、🔴 未實測）：
+- **聲音、畫面、外部依賴分開驗收**：分別測第一次開啟、點擊播放、從頭重播——瀏覽器的聲音啟動限制可能讓「無聲預覽」看起來像正常；重播時聲音要回到起點、不殘留上一輪音軌
+- **離線開一次**：確認字體、圖像、音訊都隨檔案帶走；「檔案很小」可能只是大部分素材仍在網路上；離線不是需求時也要在交付說明列出仍需連線的素材
+- **換一台電腦／瀏覽器開**，抓本機字體與外部連結依賴
+- **HTML 預覽 vs MP4 對同一時間點**比節奏與音畫一致——網頁能互動與影片正確輸出是兩個驗收項目
+- 每則意見帶時間碼＋畫面或聲音證據＋可重測的修正；🔴 模型自評分數只能排序問題，不能當完成標準（與上方 Video 2 GLSL「代理自我驗收不可靠」一致）
 
 ## 相關連結
 
