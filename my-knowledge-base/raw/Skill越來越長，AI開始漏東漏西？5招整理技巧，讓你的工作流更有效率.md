@@ -8,7 +8,7 @@ created: 2026-11-10
 description: "電子報從選題到存檔，整個流程都寫在一份主檔裡。規則放旁邊、改稿原因自動累積、檢查放最後，Skill 才不會越寫越亂。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![](https://pk-img.learnin.tw/prod/photos/2026-09/img-1790646651-30210.gif)](https://edm.bnext.com.tw/martech-trends/?utm_source=web_bn&utm_medium=logo_banner&utm_campaign=2026_martech&utm_content=175753&utm_term=channel_all)
 

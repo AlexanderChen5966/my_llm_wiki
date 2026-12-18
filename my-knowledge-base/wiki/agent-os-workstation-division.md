@@ -39,6 +39,16 @@ Agent OS 不是多建幾個 Agent，也不是讓一個萬能 AI 接管所有事�
 - [ ] 高風險動作（刪除/歸檔/發布/改長期記憶）一律停在「待確認」，AI 只給建議不自動落地
 - [ ] 模型是租來的，上下文（怎麼分工/怎麼驗收/怎麼決定落地）是自己的資產
 
+## 補充資料
+
+**2026-12-16 補充（來源：Axton Liu〈装好 Claude Code 就吃灰？我用六个 Skills 搭了一条内容流水线〉，https://www.axtonliu.ai/newsletters/ai-2/posts/six-skills-claude-code-content-pipeline ，剪藏 2026-11-11）**——同作者把「工位」用在自己的內容生產；作者自身實踐，數字皆自述、本庫未核對。文末 MAPS 課程與付費社群推廣不收。
+- 🔑 **先有工作流再配工具**：多數人先裝十幾個 Skills 再找問題，試過一輪就吃灰；反過來先列出每天的活（做內容六步），每一步配一個 Skill
+- 六工位：① 選題（每天 7 點監控 31 個同行頻道、1,400 多支影片的播放數據；自寫未開源，自己做只要說清「監控誰／看什麼數據／何時跑」）② 審稿（ai-pair：Claude 寫、Codex＋Gemini 交叉審）③ 封面配圖（smart-illustrator 出概念方案，例：五輪才定稿）④ 圖解動畫（Excalidraw Diagram，屬 [[obsidian-visual-skills]]，影片與文章一圖兩用）⑤ 字幕校對並轉文章（約 700 塊字幕 → 45 段＋30 多條編輯建議）⑥ 一條命令推送網站／Newsletter／微信公眾號草稿箱／X
+- 對照本條四工位：審稿工位就是「核查者獨立於生產者」，而且換成不同公司的模型；每個工位最後都由人拍板（封面迭代五版、審稿意見改不改由人定）＝「確認工位只出建議」
+- 作者把「工具堆」和「工作系統」的差別歸到三件事：把任務說清楚、畫邊界、驗收結果——即本條的工位定義四要素（方法論見 [[maps-framework]]）
+- 審稿用的 ai-pair 就是 [[ai-pair-skill]] 的開源原版（Claude 創作＋兩個異廠牌 reviewer、content-team 模式）；本庫用的是自改 v4.3，角色與骨架相同，但主要拿來做程式碼 review，reviewer 改走 Copilot／agy 並加了動態模型分配
+- 作者引 Claude Code 使用洞察報告：用量最高的一個月 5.5 萬多則訊息、6 千多個會話、300 多萬行程式改動；自寫 70 多個 Skills，天天用的是這 6 個
+
 ## 相關連結
 
 - [[loop-engineering-6-components]] — Loop Engineering 六組件（子代理交叉驗證同一原則）

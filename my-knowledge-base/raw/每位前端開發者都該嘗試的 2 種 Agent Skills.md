@@ -7,7 +7,7 @@ created: 2026-11-10
 description: "我一直很喜歡嘗試新的代理技能。任何能幫助我提升效率的東西，我都樂於嘗試。今天我發現了兩個新的技能，想跟你分享。第一個是 Impeccable。Impeccable 把一個平淡無奇、由 AI 建立的網站，直接做出了設計感。效果其實相當不錯！Diagram Design 則是把同一個網站畫成了它的運..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [11月08日](https://codelove.tw/@tony/post/ayoLgx "2026-11-08 11:02:15")
 

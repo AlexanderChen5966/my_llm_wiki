@@ -8,7 +8,7 @@ created: 2026-11-10
 description: "sprite-gen 是一套開源的 2D 遊戲精靈圖與動畫圖集製作工具，結合 Python 命令列流程和 Codex／Claude 技能。從一張角色圖出發，它可以協助生成不同動作、清除色鍵背景、擷取透明影格，再整理成遊戲可使用的 sprite atlas 與影格資訊；也能從影片製作透明動態循環。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 網站連結 [https://github.com/aldegad/sprite-gen](https://github.com/aldegad/sprite-gen)
 

@@ -194,6 +194,15 @@ Run --method--> .run() --calls--> LinuxContainer
 - **官方基準（作者自測、小樣本）**：約 100 萬行的 ERPNext、6 題、LLM 對照事實清單評分，關鍵事實涵蓋率 grep＋閱讀 **70.8% → 加圖查詢 82.0%**，每次查詢約 14 萬 token。只能證明「方向有幫助」，不能換算成自家省多少；README「雲端版省 80% token」無測試條件，屬宣傳
 - 🔴 **授權修正**：本文正文寫的 MIT 已過時——**0.9.25（2026-07-22）起改為 Apache-2.0**（多了專利條款，用 MIT 評估過的法務要重看）。2026-10-20 約 12.9 萬星、最新 0.9.92；倉庫已移到 Graphify-Labs 組織。星數與版本為原文所述，未另行核對
 
+**2026-12-16 補充（來源：AI 郵報 Joanna Chang〈【爆款 Skill 實測】Graphify 教學：把程式碼變成知識關聯圖，讓 AI 幫你快速理解專案〉https://www.aiposthub.com/graphify-skill-tutorial/ ，2026-11-04；作者只用 wayou/t-rex-runner 小規模實測，其餘整理自官方）**
+
+- **前面沒收的四個指令**：`graphify prs`／`prs 42`／`prs --conflicts`（PR 儀表板，找碰到相近模組的 PR、排審查順序；🔴 標出的「潛在衝突」不代表 Git 一定會合併衝突，需要 GitHub repo 與 PR 權限）、`/graphify . --wiki` 與 `graphify export callflow-html`（Markdown Wiki＋函式呼叫流程圖，當交接文件初稿，業務規則與例外流程要人補）、`graphify merge-graphs`（合併兩份圖譜）
+- **三個情境 prompt**（共同點：要求附原始碼位置與判斷依據、把「圖譜已確認的關聯」和「推測」分開、先不要改程式）：
+  - 接手舊專案：「列出主要入口、核心功能群組、依賴最多的模組，以及我應該先讀的五個檔案，每一項附原始碼位置與判斷依據」——與上方 apple/containerization 實測「圖負責挑檔、AI 負責讀懂」一致
+  - PM 評估需求影響：「列出相關函式、API、狀態處理與上下游路徑……把已確認關聯與推測分開，不要直接修改程式」；外部銀行介面、法遵、人工核對流程若不在原始碼裡，圖不會知道
+  - 工程師改共用函式：「找出［函式名稱］所有可解析到的呼叫者、相依模組與相關路徑，建議修改前應檢查的測試情境」
+- 星數：2026-11 初約 14 萬（原文 141.9k），二手數字未核對；跨 repo、Jira／Sentry 整合屬另付費的 Graphify Cloud
+
 ## 相關連結
 
 - [[refactor-with-claude-code-measured-by-graph]] — 同系列 0814 篇：那顆 92 方法 / 76.7% 佔比的 VC 重構實錄，是本篇對照組

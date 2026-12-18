@@ -9,6 +9,7 @@ source_4: https://www.aiposthub.com/ai-animation-huashu-launch-prompt-workflow/�
 source_5: https://www.aiposthub.com/hairline-ai-agent-skill-isometric-line-animation/（aiposthub／Philo〈Hairline 提供 AI 設計技能，把描述轉成可互動線條動畫〉，2026-10-07；工具本體已收在 [[claude-codex-video-toolchain-selection]]）
 source_6: https://www.aiposthub.com/ai-animation-huashu-art-prompt-workflow/（aiposthub／Philo〈huashu-art-motion 教學：讓畫面裡的元素真的動起來，藝術風格怎麼選？〉，2026-10-24；2026-12-09 補充）
 source_7: https://www.aiposthub.com/ai-animation-motion-controls-prompt-workflow/（aiposthub／Philo〈Remotion 動效修改教學：把移動、字體與速度拆成六個可調參數〉，2026-10-24；2026-12-09 補充）
+source_8: https://www.aiposthub.com/motion-reference-prompt-libraries/（aiposthub／Philo〈動態提示詞資源怎麼選？OneShotPrompts 與 Motion Library 的用法與限制〉，2026-11-11；2026-12-16 補充）
 official_refs:
   - https://github.com/showheyohtaki/motion-prompt（經 aiposthub 轉述，本庫未核對）
   - https://github.com/LottieFiles/motion-design-skill（經 aiposthub 轉述，本庫未核對）
@@ -155,6 +156,16 @@ asset_value: 148
 - **一次只改一組數值、另存版本比較**（例：預備動作 +3 格 → 確認後尾端延後 2 格停下）；第一次只挑一個圖形進場
 - **閱讀時間從文字完整出現那一刻起算**（範本：完整出現後停留 1.5 秒），不要把慢慢進場時間算進去
 - 不是每個鏡頭都要六項全上（靜態數字卡可能只需字體與停留）；設定調好仍要檢查輸出片段的時間軸整合、字體載入與畫面邊界
+
+**2026-12-16 補充（來源：動態提示詞資源怎麼選？OneShotPrompts 與 Motion Library 的用法與限制 https://www.aiposthub.com/motion-reference-prompt-libraries/）**
+
+> 同站同作者（aiposthub／Philo，2026-11-11）二手整理、非實測；兩站的收錄數量與條款以當下官網為準。
+
+- 第 1 節 Motion Prompt 之外的兩個「給動作名字」資源：**OneShotPrompts**（oneshotprompts.com）有技巧目錄分類，站方交代範例怎麼做、怎麼檢查；示範附作者自己列的**缺點**，可直接轉成修稿要求（例：「結尾停留縮短，保留最後標題的閱讀時間」）。**Motion Library**（kittenjam-motion-library.vercel.app）可預覽效果、複製提示詞，適合從「我需要一個進場動作」開始找
+- 🔑 複製來的提示詞先**拿掉寫死的顏色與尺寸**，只借動作時補「沿用專案字體與主題色」；再補上內容、總長、觸發條件（如「第一次載入只播一次」）與 reduced-motion 時直接顯示
+- 分清交付：網頁動畫可互動，MP4 是固定影格，做完前者仍要另外渲染或錄製；先交 10 秒測片，檢查輸出格式、影格率、聲音
+- 選資源不比收錄數量，比看不看得懂、用法清不清楚、能不能接上自己的環境；參考個別技巧和整批重製技巧庫是兩回事，後者先看網站條款
+- 比較法：固定同一段文字與尺寸試兩種動態，比閱讀是否清楚、動作是否有用途，好用的留下累積成自己的風格規則（時長與緩動可查 [[motion-reference-easing-dictionary]]）
 
 ## 相關連結
 

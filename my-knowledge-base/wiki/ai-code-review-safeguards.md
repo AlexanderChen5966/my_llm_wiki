@@ -116,3 +116,4 @@ AI 為了讓程式碼看起來邏輯自洽，會捏造不存在的 npm 套件或
 - [[claude-code-review-ga-quick-standard-deep]] — 雲端 Code Review 正式服務的三檔深度；該服務不跑測試、不批准 PR，人工與測試仍不可省
 - [[claude-code-team-layered-review-human-approval]] — Claude Code 團隊的分層審查：依風險決定零／一／兩位人工核准，AI 核准不能頂替要求中的人工核准
 - [[ai-code-migration-maintenance-verification]] — 📎 2026-11-19：舊碼面的對應——AI 搬遷與清理技術債的驗證（行為不變、刪除要執行證據）
+- [[ai-code-review-logic-bugs-invariants]] — 📎 2026-12-15：業務規則類邏輯錯誤（不當機、但違反 invariant）怎麼讓 AI 審查抓得到——先寫規則、要可執行反例

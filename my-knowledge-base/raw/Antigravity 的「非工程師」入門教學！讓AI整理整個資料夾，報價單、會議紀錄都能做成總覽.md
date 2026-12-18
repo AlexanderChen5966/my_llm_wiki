@@ -8,7 +8,7 @@ created: 2026-12-08
 description: "Antigravity新增Knowledge Work，可讀取多份檔案，協助整理資料並產出文件。本文整理免費與付費方案差異、權限設定和使用方法。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![](https://pk-img.learnin.tw/prod/photos/2026-11/img-1795680706-16434.gif)](https://bnext.surveycake.biz/s/we8VP?utm_source=web_bn&utm_medium=logo_banner&utm_campaign=2026_AI%20TAIWAN&utm_content=182247&utm_term=channel_all)
 

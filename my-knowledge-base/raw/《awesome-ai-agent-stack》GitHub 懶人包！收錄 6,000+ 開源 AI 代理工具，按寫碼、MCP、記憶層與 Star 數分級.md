@@ -8,7 +8,7 @@ created: 2026-12-09
 description: "GitHub 開源目錄《awesome-ai-agent-stack》一次收錄超過 6,000 個 AI 代理工具，依寫碼代理、MCP 伺服器、記憶層、RAG 與評測架構分層並按 Star 數動態排序。本文為台灣開發者拆解這張開源地圖怎麼查最有效率。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 每天早上打開社群媒體與 GitHub Trending，幾乎都有十幾個新的開源 AI 代理專案橫空出世。
 

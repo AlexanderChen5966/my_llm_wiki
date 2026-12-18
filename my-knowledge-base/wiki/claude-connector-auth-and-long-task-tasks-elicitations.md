@@ -88,6 +88,13 @@ asset_value: 32
 - 排除：兩篇文末的「訂閱 AI 郵報」導流與站內「延伸閱讀」連結（含 Uber MCP Gateway、Managed Agents 等站內導流）不收。
 - 未查：特定外掛是否已支援 Tasks／Elicitations；各連接器除 Supabase 外的設定細節；Tasks 在後續規範版是否仍屬實驗性。
 
+**2026-12-15 補充（來源：AI Post Hub〈Claude MCP Skills 公開測試：連上服務就有工作手冊，哪些方案今天能用？〉，Philo，2026-11-26，https://www.aiposthub.com/claude-mcp-skills-beta/ ）**：轉述 Anthropic 2026-11-24 產品公告（claude.com/resources/articles/skills-over-mcp-tasks-and-more）與 MCP 擴展文件，方案狀態為 **2026-11-25 查詢快照**；作者明說非實測，本庫未對一手核對。
+- 🔴 **狀態已更新（正文 10-24／11-05 快照不改寫，以此段為新狀態）**：**Tasks 與 Elicitations 已轉為正式提供給 Pro／Max／Ultra**，Team／Enterprise 陸續推出；正文「規範中 Tasks 屬實驗性」指的是 MCP 2025-11-25 規範，與 Claude 產品端正式提供是兩回事。官方範例：Tasks＝ZoomInfo 深入公司與聯絡人研究；Elicitations＝Supabase 建付費專案或破壞性資料庫操作前確認，Railway、GitHub 亦用
+- **Skills over MCP 公開測試（2026-11-24，Claude 與 Claude Code）**：MCP 伺服器可附帶**按需載入、隨伺服器更新**的 skills（工具＝執行動作，技能＝何時用、怎麼接成流程）；Pro／Max／Ultra 預設開、Team 需管理員啟用、Enterprise 即將推出；免費方案未列。規範層為 SEP-2640（ext-skills，原文僅以延伸閱讀標題提及，未展開）
+- **不是所有連接器自動升級**：協定相同不代表服務已發布技能；公告範例 Shopify、HubSpot、Atlassian，Carta 仍是未來項目
+- **風險**：遠端指引會隨伺服器變動（要知道連的是誰、對方能改什麼）；外部服務的建議流程未必等於公司內部核准程序；讀到操作說明不代表動作已完成，仍要回服務核對結果
+- **File Uploads 仍為即將推出**（PDF、試算表、圖片交給伺服器而不穿過對話），依賴此能力的流程要等實際取得
+
 ## 相關連結
 
 - [[agent-skills-vs-mcp]] — MCP 與 Skills 的分工；本條目談的是 MCP 連接器的授權與長任務通道

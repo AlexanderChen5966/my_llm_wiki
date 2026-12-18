@@ -8,7 +8,7 @@ created: 2026-11-19
 description: "ag-ui-protocol/ag-ui 定義了 AI 代理與前端 UI 之間串流文字、工具呼叫與狀態同步的標準協議，讓開發者不再為每個代理框架重寫前端串接程式。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 做 AI 應用最痛苦的時刻，往往不是模型調教，而是每次後端想從 LangChain 換成 CrewAI 或 Pydantic AI，前端的串流渲染與工具狀態程式碼就得全部重寫一次。
 

@@ -8,7 +8,7 @@ created: 2026-11-24
 description: "Zilliz 開源的 Claude Context 在 GitHub 突破 1.2 萬星，透過 BM25 與向量混合檢索加上 AST 語法樹切片，讓 Claude Code 與 Cursor 精準搜尋百萬行程式碼並減少約 40% Token 消耗。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 打開 Claude Code 或 Cursor 準備重構大型專案，最怕看到 AI 一邊 `grep` 一邊把整包資料夾塞進對話視窗。
 

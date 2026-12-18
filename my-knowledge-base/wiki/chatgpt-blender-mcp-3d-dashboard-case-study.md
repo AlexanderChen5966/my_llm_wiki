@@ -40,3 +40,4 @@ asset_value: 58
 
 - [[ai-web-design-system-guide]] — AI 協作 Web 設計系統完整框架，可補充本篇未涉及的需求前期規劃面向
 - 📎 2026-10-19：[[ideas/ai-3d-code-structure-vs-appearance-acceptance]] — 3D 結構（接觸、連續、穿模、文字）與外觀分開驗收，與本篇「驗收標準寫進提示詞」同方向；[[claude-codex-video-toolchain-selection]] — MCP for Blender 改名與安全模式（aiposthub 轉述）
+- 📎 2026-12-15：[[blender-agent-skills-and-mcp]] — 代理在 Blender 工作要分兩層：MCP／外掛（含 Scenario 本機 MCP）負責操作與素材，Skill（blender-skills）負責建模流程與品質知識

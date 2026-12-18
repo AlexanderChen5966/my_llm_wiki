@@ -8,7 +8,7 @@ created: 2026-11-13
 description: "Tobi App Designer Skill 是什麼？先做三個方向，免費版與 Pro 怎麼選。AI 做 App 時，如果第一個畫面就沿用熟悉模板，後面加再多頁也可能只是同一種外觀。Tobi 的 App Designer 把選方向放在寫完整介面之前，要求先比較三個方案。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 AI 做 App 時，如果第一個畫面就沿用熟悉模板，後面加再多頁也可能只是同一種外觀。Tobi 的 App Designer 把選方向放在寫完整介面之前，要求先比較三個方案。
 

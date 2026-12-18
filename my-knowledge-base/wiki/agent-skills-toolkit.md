@@ -204,6 +204,12 @@ gemini skills install https://github.com/addyosmani/agent-skills.git --path skil
 **7 個 Slash 命令觸發對應的 Skill 自動啟動**：
 - Skills 也會**自動觸發**——設計 API 時觸發 `api-and-interface-design`，建 UI 時觸發 `frontend-ui-engineering`
 
+**2026-12-15 補充（來源：〈Addy Osmani Agent Skills 是什麼？近 12 萬星前端大師級技能庫，如何讓 AI 寫出不亂改的乾淨程式碼？〉https://www.aiposthub.com/addyosmani-agent-skills-web-architecture/ ）**
+> ⚠️ 整理型介紹、作者未實測；星數為文章引用快照，未核對。
+- **快照**：2026-11 約 119,112 星、MIT；除上方各平台安裝法外，也可用 `npx skills` 安裝（跨 Claude Code／Cursor／Codex／Gemini CLI）
+- **與 `CLAUDE.md` 分工**：`CLAUDE.md` 寫專案專屬的目錄結構與指令，agent-skills 提供跨專案通用的工程方法論與檢查清單，兩者互補不衝突
+- **別一次全裝**：重度測試規範會拖慢快速原型（改一行字也跑全套流程）；多層規劃／驗證／自審步驟會增加模型呼叫與 Token 成本——先挑一兩項最常出錯的環節（如程式碼審查、安全重構）試跑一週，確認品質提升大於額外 API 費用再擴充（呼應本頁 B 層「一次性原型不適用」）
+
 ## 相關連結
 - [[superpowers-framework]] — obra 的強制 TDD 工程紀律框架（Mandatory Workflow）
 - [[gstack-framework]] — YC CEO Garry Tan 的完整 Sprint 框架（角色分工）

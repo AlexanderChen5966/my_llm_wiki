@@ -8,7 +8,7 @@ created: 2026-11-19
 description: "browser-use/browser-harness 將特定網站的操作知識封裝為 Markdown 技能與隔離執行外殼，大幅降低網頁代理迷航與權限外洩風險，一篇看懂架構與設定方法。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 讓 AI 代理幫你操作網頁聽起來很美好，但只要實際跑過幾次就會發現現實非常骨感。代理不是在複雜的下拉選單裡瘋狂點擊迷航，就是每次都要把整個網頁龐大的 DOM 樹與截圖反覆塞進模型上下文，跑一趟任務就燒掉好幾百萬個 Token，速度又慢得令人抓狂。
 

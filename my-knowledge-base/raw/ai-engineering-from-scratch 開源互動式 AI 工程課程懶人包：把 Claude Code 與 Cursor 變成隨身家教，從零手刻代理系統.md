@@ -8,7 +8,7 @@ created: 2026-11-30
 description: "ai-engineering-from-scratch 是 GitHub 熱門開源互動式 AI 工程課程，涵蓋 500 多堂課與免費技能指令，教你用 Claude Code 與 Cursor 當隨身家教，從零手刻 Transformer、RAG 與多代理系統，台灣工程師轉職實戰必看。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 打開瀏覽器收藏夾，裡面是不是躺了十幾個 Stanford、MIT 公開課連結、幾十篇 RAG 教學文章，還有去年買了卻只看過前三章的線上課程？對多數台灣軟體工程師或想轉職 AI 領域的開發者來說，最大的痛點從來不是「找不到資源」，而是「看懂了投影片卻寫不出系統」，或是直接套用 LangChain、LlamaIndex 等高階框架後，一旦線上環境出錯、Token 爆量或檢索準確率卡關，完全不知道底層發生了什麼事。
 

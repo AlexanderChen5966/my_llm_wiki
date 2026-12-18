@@ -8,7 +8,7 @@ created: 2026-11-10
 description: "Ifverse 用極簡動畫說 What If 腦洞：原稿數據顯示，頻道起步約一個月、發布 33 支影片，增加 60,133 名訂閱者，近 28 天播放突破 940 萬。本文拆解選題公式、找題流程，並附上一段可直接改寫使用的短片提示詞。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 不露臉，也能做出讓人想看完的動畫頻道嗎？這次拆解的樣本是 YouTube 頻道 Ifverse（@IfverseTales）。
 

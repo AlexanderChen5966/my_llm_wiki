@@ -130,6 +130,26 @@ Anthropic Academy 於 2026 年 3 月推出，整合 Claude 生態系所有學習
 
 ⚠️ **時效提醒**：Claude Academy 改版仍在滾動（單元數、繁中覆蓋率、匯入功能開放批次），本節數字為 2026-08-24／25 兩篇來源的快照。
 
+**2026-12-15 補充（來源：AI Post Hub〈Anthropic FDE 學習路徑怎麼上？11 門課約 9.5 小時，8 門有公開版、3 門只在合作夥伴站〉，Philo，2026-12-12，https://www.aiposthub.com/anthropic-claude-fde-learning-path-11-courses-20261212/）**
+
+> 作者逐頁比對官方路徑頁與公開 Claude Academy，可信度較高；但無法確認合作夥伴站版本與公開版逐堂一致。
+
+- **Claude Forward Deployed Engineer path**：自學、約 9.5 小時、11 門；報名按鈕寫免費，但🔴 **整條路徑只開放 Claude Partner Network 成員**（站在 anthropic-partners.skilljar.com）。先備條件是會寫軟體且直接和客戶團隊合作過；與 Claude Developer 路徑共用 9 門，核心課完成一次會計入所有含它的路徑。**結業產出是一份客戶試點計畫**：比較基準線、開工前談妥的成功指標、先上線範圍、第一批使用者怎麼導入
+- **11 門中 8 門在公開 Claude Academy 有同名課或教學**：AI Capabilities and Limitations、AI Fluency for Builders（與 CodePath 合作、先寫驗收測試）、Choosing the right Claude model（公開版是 7 分鐘教學）、Claude Platform 101（最長，手寫代理迴圈 → Tool Runner → Managed Agents）、Claude Code 101、Claude Code in action、Introduction to MCP、Introduction to agent skills。**第 3、10、11 門只在合作夥伴站**：Claude Platform and Model Foundations、Delivery Methodology、Driving enterprise adoption of Claude
+- **網路整理版的替代**（三者都是官方資源，但不是原課、不能當完成路徑的證明）：2026-12-07 FDE 方法文章〈How Anthropic's engineers turn ideas into AI agents〉（5 階段 13 步驟，最接近 Delivery Methodology）、Introduction to evals（4 堂、只處理單次 Messages API 呼叫，不含代理評測）、Deploying Claude Enterprise with confidence（14 堂，偏 IT 管理員的五個設定決定）
+- **兩站時數標示差很多**：第 1 門路徑頁約 60 分、公開版標 3.5 小時；第 2 門約 45 分 vs 3 小時。課程本身不收費，但 Platform 101／MCP／evals 會實際呼叫 API、Claude Code 101 要付費方案或 API 金鑰
+- **Platform 101 課程頁寫明的雲端限制**：Google Cloud 代管的 Claude 不支援程式執行、Agent Skills、MCP 連接器與 Managed Agents；Bedrock 不支援前三項，Managed Agents 由 AWS 以不同用戶端提供
+- ⚠️ 名稱區隔：這條線上路徑的 FDE＝**Forward** Deployed Engineer；Frontier Academy 的 Residency 是 **Frontier** Deployed Engineer（提名制、4 天密集課＋12 週駐點，見 [[ideas/anthropic-enterprise-push-frontier-academy-barclays-2026-10]]）。路徑之後的認證考試資格見 [[claude-official-certifications]]；FDE 職涯面見 [[fde-frontend-ai-career-transition]]
+
+**2026-12-15 補充（來源：AI Post Hub〈Anthropic 官方免費互動式 Prompt Engineering 教學庫懶人包！9 大章節從零學會結構化輸出、思維鏈與避免幻覺實戰〉，2026-12-02，https://www.aiposthub.com/anthropic-prompt-engineering-interactive-tutorial-free-guide-20261202/）**
+
+> ⚠️ 介紹的教材是 2024 年的舊內容，本篇是懶人包式二手介紹、作者未實測、語氣誇大；以下只取教材結構，效果宣稱不採用。
+
+- **Academy 平台以外的另一個官方免費資源：GitHub `anthropics/courses`**。主課 `prompt-eng-interactive-tutorial` 共 9 章：① 基本提示結構（System／User 分工）② 清晰直接（把模型當第一天報到的聰明實習生）③ 指定角色 ④ **用 XML 標籤分離資料與指令**（也是防提示詞注入的基本功，見 [[prompt-injection-vs-jailbreak]]）⑤ 格式化輸出與 Prefill ⑥ 先思考再回答（`<thinking>`／`<answer>`）⑦ Few-shot 範例 ⑧ 避免幻覺（給「資料中未提及」的退路、先引述原文再作答）⑨ 從零組裝複雜提示詞
+- **兩種練習版本**：Jupyter Notebook（工程師）與 Google Sheets＋Claude for Sheets（非工程師）；每章附練習題與自動批改，要 API Key 才能即時跑，也可直接在 GitHub 讀 `.ipynb` 再貼到網頁版 AI 手動練
+- **同 repo 的進階課**：`real_world_prompting`（真實商業案例）、`prompt_evaluations`（評測）、`tool_use`（工具呼叫）
+- 因為是 2024 年教材，部分 API 技巧在新模型上可能已有不同做法，實際使用以官方最新文件為準；提示詞技巧的演進脈絡見 [[synthesis-prompt-engineering-evolution]]
+
 ## 相關連結
 
 - [[claude-official-certifications]] — 🔑 付費認證考試（Pearson 監考 / Credly 發證）那一側；與本篇的完課徽章屬不同系統

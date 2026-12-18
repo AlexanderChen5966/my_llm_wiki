@@ -7,6 +7,9 @@ source_2: https://tools.wingzero.tw/articles/4181（赤紅翼零〈3D Garden：�
 source_3: https://tools.wingzero.tw/articles/4111（赤紅翼零〈Three.js Assets：免費商用 3D 模型庫，加快網站與遊戲原型製作〉，2026-10-20）
 source_4: https://tools.wingzero.tw/articles/4143（赤紅翼零〈pixelfx：給像素遊戲開發者的特效圖庫，預覽、客製到引擎匯出一次完成〉，2026-11-02）
 source_5: https://tools.wingzero.tw/articles/4133（赤紅翼零〈Pixel VFX Forge：挑選範例再微調，做出自己的像素特效〉，2026-10-29）
+source_6: https://tools.wingzero.tw/articles/4150（赤紅翼零〈Polyfork：免費下載可客製化 3D 模型，還能交給 AI 代理搭建場景〉，2026-11-05）
+source_7: https://tools.wingzero.tw/articles/4153（赤紅翼零〈sand3d：免費 3D 資源庫，探索五大模型資料集方便在 AI 生成的專案上應用〉，2026-11-06）
+source_8: https://tools.wingzero.tw/articles/4152（赤紅翼零〈sprite-gen：專為 Codex 與 Claude 打造的遊戲精靈圖 Agent Skill〉，2026-11-06）
 type: reference
 status: processed
 asset_value: 56
@@ -71,6 +74,27 @@ asset_value: 56
 
 **合併判斷（2026-12-01）**：五篇單篇皆未達建條目門檻，但共同點一致——「附 MCP／skill／API、讓代理直接取用的素材庫」，合計 56 合併建條。像素畫技法（Pixel Art 入門，待合併清單 pixel-art-fundamentals）與 Scenario Blender 外掛（待合併清單 scenario-blender-mcp-ai-assets）主題不同，未併入，日後建條目時互連。
 
+## 補充資料
+
+**2026-12-16 補充（來源：赤紅翼零〈Polyfork：免費下載可客製化 3D 模型，還能交給 AI 代理搭建場景〉https://tools.wingzero.tw/articles/4150 ，2026-11-05）**
+
+第六個來源，同樣是依官網整理的二手介紹、作者未實測。和表中 3D Garden／Three.js Assets 不同的地方：
+
+- **參數化模型**：部分資產帶可讀取的設定參數，可在網站預覽器或下載檔中調整顏色、比例、部件；同套件共用色盤、比例與格線規則（減少風格與尺度對不上）；角色可換服裝、身形、區域顏色，**骨架一致所以既有動作可沿用**
+- **接入**：MCP server＋REST API，讓 Claude Code、Cursor、Codex 搜尋模型、查資產資訊、**找相配資產**、預覽場景
+- **格式**：GLB 下載或官方 CDN 載入；three.js 可用 ES module 直接建立場景物件（官方示例不需額外 loader 或非同步等待）；另可匯入 Godot、Blender、Unity、Unreal
+- **授權**：個人與商業作品（遊戲、App、網站、客戶專案）可用、**免標註來源**；🔴 **不得轉售、重新上傳或以素材包散布原始或修改過的模型檔**（與 3D Garden／Three.js Assets 同類限制）；在自家平台代使用者託管模型要另看平台授權。付費 HD／PBR／個人 CDN 訂閱，方案價格以官方頁為準
+
+**2026-12-16 補充（來源：赤紅翼零〈sand3d：免費 3D 資源庫，探索五大模型資料集方便在 AI 生成的專案上應用〉https://tools.wingzero.tw/articles/4153 、〈sprite-gen：專為 Codex 與 Claude 打造的遊戲精靈圖 Agent Skill〉https://tools.wingzero.tw/articles/4152 ，皆 2026-11-06）**
+
+同站同日兩篇，都是依 GitHub／Hugging Face 官方頁整理的二手介紹、作者未實測。兩者不是「現成素材下載」，而是**讓代理自己產生素材的程式／工具**，三欄照樣適用：
+
+- **sand3d**（github.com/Sandflow-ai/sand3d）：以 Python（透過 Blender `bpy`）**用程式描述 3D 物件**；Hugging Face 上有 Objaverse（日常物件）、CAD（機械零件）、Articraft（帶關節的可動物件）、NVIDIA SimReady（模擬資產）、AutoMate（機械組件）五組「模型程式」資料集與 Explorer。用途是讓 LLM 照它的建模詞彙寫出可重現（同一份程式產生同一網格）、可檢查修改的模型
+  - 格式：GLB（網頁／引擎）、URDF（機器人模擬）、USD／USDA（Omniverse、Isaac Sim）、OBJ、STL；各格式保留的材質、關節、姿態不同，要依目標軟體確認。主要資源是程式，要網格檔得自己匯出
+  - 🔴 授權分兩層：**資料集 CC BY 4.0（使用與再散布要署名）**、函式庫 Apache 2.0；執行需 Python＋相容的 Blender `bpy` 環境
+- **sprite-gen**（github.com/aldegad/sprite-gen，Apache-2.0）：Python CLI＋Codex／Claude Skill，從**一張角色圖逐列生成動作影格**→ 色鍵轉透明 alpha → 組 sprite atlas＋manifest（每個動作的影格位置、速度、循環）；另有挑選預覽介面、影片轉透明循環、切圖／調色／陰影等獨立工具，可匯出 Aseprite 或給 Phaser、Flame
+  - 🔴 生成要接外部影像／影片模型，**按次計費 API 的費用另計**；文件自己提醒朝向判斷可能出錯，步行、奔跑等循環要過動作檢查，產出圖集不等於可上線
+
 ## 相關連結
 
 - [[arc-ui-mcp-claude-code-component-workflow]] — 同為「元件庫＋MCP＋shadcn registry」的路線，含授權（Pro 商業授權≠可轉售）與四輪驗收；Cult UI 是同類的另一個來源
@@ -80,3 +104,4 @@ asset_value: 56
 - [[awesome-gamedev-agent-skills-router-pattern]] — 跨引擎遊戲開發技能庫，可與 pixelfx／Scenario 的素材 skill 並用
 - [[godot-claude-code-text-project-prompt-and-acceptance-traps]] — Godot 專案驗收坑；匯入 SpriteFrames 後仍要在引擎內確認
 - [[agent-skills-vs-mcp]] — MCP（查詢、取用）與 skill（工作流程）的分工，對應本條「接入方式」一欄
+- [[blender-agent-skills-and-mcp]] — 原待合併的 Scenario Blender 外掛已建條：與 blender-skills 合併，談代理在 Blender 的操作層與流程知識層（📎 2026-12-15）

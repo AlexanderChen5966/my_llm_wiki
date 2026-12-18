@@ -8,7 +8,7 @@ created: 2026-11-30
 description: "本文整理ChatGPT Image 2.0圖像類型、180組實用提示詞，涵蓋品牌社群、工作應用、生活實用、靈感創作與照片風格轉換，打造高質感圖像。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 隨著 ChatGPT Image 2.0 正式上線，AI 圖像生成的質感、細節與指令理解能力都有明顯提升。從商業設計、品牌社群素材到個人創作，許多過去需要反覆調整的圖片，如今只要給對提示詞，就能更快產出接近需求的成果。
 

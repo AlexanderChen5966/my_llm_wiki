@@ -8,7 +8,7 @@ created: 2026-12-03
 description: "ChatGPT dot向部分Plus用戶開放測試，台灣也在適用地區內。本文整理dot與ChatGPT Work差異、各方案開放情況、開通步驟等。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![](https://pk-img.learnin.tw/prod/photos/2026-11/img-1795680706-16434.gif)](https://bnext.surveycake.biz/s/we8VP?utm_source=web_bn&utm_medium=logo_banner&utm_campaign=2026_AI%20TAIWAN&utm_content=182246&utm_term=channel_all)
 

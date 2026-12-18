@@ -8,7 +8,7 @@ created: 2026-12-03
 description: "不是所有工作習慣都適合放進 AI 的自訂指令。我請 AI 訪談我，整理出一份工作背景說明書，再用三個問題決定每條資訊該放在哪裡。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![](https://pk-img.learnin.tw/prod/photos/2026-11/img-1795680706-16434.gif)](https://bnext.surveycake.biz/s/we8VP?utm_source=web_bn&utm_medium=logo_banner&utm_campaign=2026_AI%20TAIWAN&utm_content=182246&utm_term=channel_all)
 

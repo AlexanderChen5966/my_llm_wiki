@@ -60,6 +60,22 @@ Excel「常用」分頁右側「增益集」→ 搜尋 Claude → 「Claude by A
 
 韋惟珊（數位時代，2026-10-06）。同一份 4,000 多筆訂單，三種提示詞三種結果；結論是用成果與驗收條件取代指定做法；附驗收三件事與安裝路徑。約後 1/3 為《星城》更名業配稿與 YouTube 廣告殘留，不收錄；文首／文末的訂閱導流與延伸閱讀亦不收錄。
 
+## 補充資料
+
+**2026-12-15 補充（來源：AI Post Hub〈Claude for Excel 官方外掛實戰教學！儲存格級別引用查證、跨分頁公式除錯與財務模型審計免寫程式指南〉，Philo，2026-12-08，https://www.aiposthub.com/claude-for-excel-microsoft-365-addin-tutorial-20261208/ ）**：⚠️ 疑似 AI 量產、全文無實測、資料來源未附連結，以下皆未核對官方。
+- **外掛名稱與平台（依原文）**：AppSource 上架名稱為「Claude for Microsoft 365（內含 Claude for Excel）」，免費安裝；支援 Excel 網頁版、Windows 與 **Mac** 版 Microsoft 365；需 Claude Pro 以上（Pro／Max／Team／Enterprise，免費帳號登入會被擋，與正文一致）；公司帳號需 IT 開放增益集；安裝時**確認發行者為 Anthropic**
+- **安裝路徑並陳**：原文寫「常用或插入 > 增益集 > 更多增益集」，正文寫「常用 > 增益集」、名稱「Claude by Anthropic」；介面可能隨版本不同
+- **儲存格級別引用（Cell-level Citations）**：回答中的關鍵數字附「工作表!儲存格」標籤，點擊跳到該格，方便人工複核
+- **跨分頁公式審計提示詞**：一次要求檢查四件事——錯誤值（#REF!／#VALUE!／#DIV/0!）與循環參照、拖曳公式中途被硬編碼數字覆蓋、彙總頁加總範圍漏掉新增明細列、用表格列出座標與修正建議
+- 「幾十秒掃完整份結構」「Excel／Word／PowerPoint／Outlook 共享同一套脈絡」**未附佐證，未證實**
+
+**2026-12-15 補充（來源：AI Post Hub〈Claude in Excel 與 PowerPoint 原生側邊欄實戰！跨工作表抓異常、套用母片品牌色自動產出簡報教學〉，Philo，2026-12-10，https://www.aiposthub.com/claude-in-excel-powerpoint-native-sidebar-tutorial-20261210/ ）**：⚠️ 與上篇同作者、內容高度重複，疑似 AI 量產、無實測。
+- **Claude in PowerPoint 母片流程**：打開公司標準母片檔（不要開白檔）→ 先請 Claude「列出所有母片版型（Layouts）與主題色票」確認看懂 → 貼 Excel 結論、逐頁指定版型與標題字數上限 → 單頁不滿意就點該頁要求精簡（例：3 點、每點 ≤25 字）
+- **Excel 免 VBA 雙變數敏感度分析矩陣**：請 Claude 在空白區建動態參照公式＋條件格式色階；另一用法是掃描「同列都是公式、唯獨這格是數字」的 hardcode
+- **實務習慣**：表頭單列扁平（不合併儲存格）、母片版型取有意義名稱（不要「自訂版面配置 1」）、十萬列以上先用 Power Query／樞紐彙總再交給 Claude
+- **與 Microsoft 365 Copilot 比較（🔴 作者主觀、無測試）**：Copilot 勝在生態系整合（搜 Teams／Outlook／SharePoint）、Claude 勝在推理與公式審計，建議「日常行政用 Copilot、財務建模與策略簡報用 Claude」雙軌
+- 側邊欄仍會把儲存格上下文送到 Anthropic 推理，合規看公司方案與 IT 白名單審核
+
 ## 相關連結
 
 - [[claude-dashboards-beta-2026-10]] — 相鄰但不同產品：Claude app 的 Dashboards（接資料倉儲、存於 Artifacts），非 Excel 增益集；不可互相取代

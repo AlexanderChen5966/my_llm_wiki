@@ -156,3 +156,15 @@ Prompt Engineering（Stage 2）→ Context Engineering（Stage 3+）→ Harness 
 | Scale | Agentic Coding | MP 正式量產 |
 
 > 經驗法則：**如果這個東西壞了會有人打電話給你，用 Agentic Coding。**
+
+**2026-12-15 補充（來源：〈ai-engineering-from-scratch 開源互動式 AI 工程課程懶人包：把 Claude Code 與 Cursor 變成隨身家教，從零手刻代理系統〉https://www.aiposthub.com/ai-engineering-from-scratch-interactive-terminal-course-20261125/ ）**
+> ⚠️ 懶人包整理、作者未實測；文中「繁中報價稽核代理」與「準確率 72%→91%」是**示範情境，非實測數據**。
+- **課程以 Agent Skills 形式安裝**：`npx skills add rohitg00/ai-engineering-from-scratch`（MIT，自稱 500+ 堂），讓 Claude Code／Cursor／Codex 當蘇格拉底式家教——先做程度測驗跳過已會單元，實作時只給函式介面與邊界條件、要學習者自己補關鍵邏輯，寫完再 review 並追問進階題（家教「不給答案」的設計對照 [[ai-tutor-withhold-answer-architecture]]）
+- **六階段「先手刻原理→工程化→才用框架」**：數學與 ML 地基、Transformer（手刻 BPE、注意力）、檢索與評測、代理架構與 MCP、多代理與記憶、安全與上線；每堂課終點是可運作的產出物（Skill、Agent、MCP server、評測腳本）——與本頁 T「不動手就學不會」同一主張
+- **省錢與節奏**：基礎單元用輕量或本地模型、複雜多代理除錯才切旗艦；每完成一個模組就把進度寫進 `progress.md` 再 `/clear` 開新對話；手刻是為了理解，上線回歸 pgvector 等成熟元件
+
+**2026-12-15 補充（來源：〈Ai-Roadmap 免費開源 AI 學習路線圖懶人包：從 Python 到 LangGraph 與 MCP 實戰〉https://www.aiposthub.com/udaysharmadev-ai-roadmap-free-learning-path/ ）**
+> ⚠️ 整理型介紹、作者未實測；測試數、題數為文章引述，未核對 repo。
+- **udaysharmadev/Ai-Roadmap（MIT）是可離線執行的教材庫**，不是連結清單：可測試的 `src/ai_roadmap/`、5 本 Colab 相容筆記本、7 個作品集專案、離線範例資料、`pytest -q` 跑 90 個測試不需 API Key、`python -m ai_roadmap.progress` 追蹤里程碑
+- **7 階段**：Python／數學 → 資料處理 → 傳統 ML → 深度學習 → 生成式 AI 與代理（RAG、ReAct、CrewAI、LangGraph、MCP）→ 作品集 → 部署與 MLOps（Docker、FastAPI、MLflow）；比本頁路線多了 ML 前段與 MLOps 收尾
+- **軟體工程師快速路線**：直接跳 Phase 4–5；`templates/` 附 `streamlit_rag`、`crewai_team`、`mcp_server`、`fastapi_ml`、`mlflow_tracking` 五個起手式範本（求職、接案段與本庫關注方向較遠，略）

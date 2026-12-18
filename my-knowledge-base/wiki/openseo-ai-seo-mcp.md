@@ -38,6 +38,16 @@ LLM 本身無法取得即時 SEO 數據。OpenSEO 的核心價值是把 SEO 能�
 - [ ] Skills（本地封裝工作流）+ MCP（連即時外部資料）的分工，呼應 agent-skills-vs-mcp
 - [ ] 開源自架 + 第三方資料按量計費的模型，可作為工具選型參考
 
+## 補充資料
+
+**2026-12-15 補充（來源：AI Post Hub〈Claude SEO 是什麼？3.1 萬星 Claude Code SEO 技能組與 GEO 實戰教學〉，Philo，2026-11-23，https://www.aiposthub.com/agricidaniel-claude-seo-universal-skill/ ）**：同類工具——把 SEO 做成 Claude Code 外掛（skills＋subagents）。⚠️ 星數、「3,888 項測試」、自家站 12 週 10.8K 點擊、成本對比表**皆轉述作者 README、未實測**；作者另有付費 Pro 搶先版。
+- **AgriciDaniel/claude-seo**（MIT）：29 個子技能＋20 個專責代理，做成 `/seo` 指令；`/seo audit <url>` 先辨識網站類型（SaaS／電商／在地／媒體／代理商）調整權重，再**最多平行派 17 個代理**，產出依影響力與修正成本排序的行動清單
+- **與 OpenSEO 的差別**：OpenSEO 走 MCP 取第三方即時 SEO 資料；claude-seo 以本機爬取＋分析為主，GSC／GA4／PageSpeed／CrUX、SE Ranking、Profound、Bing IndexNow 等是 9 項選配擴充（需各自憑證）
+- **值得看的指令**：`/seo geo`（被 AI Overviews／ChatGPT／Perplexity 引用的可能性）、`/seo agentic`（llms.txt、Markdown 版本、WebMCP、Lighthouse Agentic Browsing）、`/seo drift`（SQLite 快照 baseline／compare，抓改版後誤設 `noindex`、canonical 錯指、sitemap 遺漏）
+- **模型分工**：內容、叢集、GEO 等分析派 Opus，其餘用 Sonnet
+- **安裝**：需 Claude Code 1.0.33 以上，`/plugin marketplace add AgriciDaniel/claude-seo` → `/plugin install` → `/seo setup`（建隔離 Python 環境與 Chromium）；Windows 建議 clone 後跑 `install.ps1`，**避免 `irm | iex`**
+- 平行 subagent 審查架構可對照 [[research/ai-marketing-suite-claude-skills]]；GEO／llms.txt 概念見 [[aeo-implementation-llms-txt]]、[[aeo-seo-geo-llmo-glossary]]
+
 ## 相關連結
 
 - [[agent-skills-vs-mcp]] — Skills vs MCP 分工

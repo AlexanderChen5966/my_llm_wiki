@@ -8,7 +8,7 @@ created: 2026-11-20
 description: "Agent Skills（SKILL.md）標準是什麼？從 Anthropic 開源破 19.7 萬星的規格出發，拆解如何用 npx skills 跨 Claude Code、Cursor 與 Gemini CLI 一鍵安裝與共用開發技能。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 以前工程師換一套 AI 寫程式工具，最頭痛的就是規則檔全部要重寫一遍：在 Cursor 要維護 `.cursorrules`，換到 Claude Code 要改寫 `CLAUDE.md`，試用 Gemini CLI 或 Codex 又得重新複製貼上一堆提示詞。
 

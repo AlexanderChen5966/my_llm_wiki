@@ -8,7 +8,7 @@ created: 2026-11-25
 description: "在Claude討論好的評估，送進Gemini Notebook，變成主管能自己點的網站、你通勤能聽的語音，也能請Gemini挑毛病，兩邊都是免費。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![](https://pk-img.learnin.tw/prod/photos/2026-09/img-1790646651-30210.gif)](https://edm.bnext.com.tw/martech-trends/?utm_source=web_bn&utm_medium=logo_banner&utm_campaign=2026_martech&utm_content=175755&utm_term=channel_all)
 

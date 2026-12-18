@@ -8,7 +8,7 @@ created: 2026-11-30
 description: "解析 GitHub 破 3.1 萬星的 AgriciDaniel/claude-seo：整合技術 SEO、E-E-A-T、Schema 驗證、AI 搜尋（GEO）與 Agent 就緒度檢測的 Claude Code 免費外掛教學。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 做網站 SEO 健檢最花時間的，往往不是看不懂報表，而是工具太分散：技術爬蟲開一個軟體、Core Web Vitals 跑另一個網站、Schema 驗證開第三個分頁，最後還得自己整理優先順序寫成簡報。
 

@@ -8,6 +8,8 @@ source:
   - https://www.kocpc.com.tw/archives/670578
   - https://www.bnext.com.tw/article/92576/claude-opus-5.5
   - https://www.aiposthub.com/awesome-opus-video-prompts/
+  - https://www.aiposthub.com/silencio-3d-website-attribution/（2026-12-16 補充）
+  - https://www.aiposthub.com/lemo-opuscar-video-skill/（2026-12-16 補充）
 official_refs:
   - https://github.com/athemeroy/awesome-opus-5-5-videos（README 本體即本次剪藏，一手；凍結快照 2026-09-26 21:05 CST；docs/、data/ 子頁本批未讀）
   - https://github.com/yihui-dev/awesome-opus5-5-videos（README 本體即本次剪藏，一手；README 自述 2026-09-29 更新、2026-09-30 剪藏；prompts/ 與 data/videos.json 本批未讀）
@@ -98,7 +100,7 @@ asset_value: 51
 
 | 專案 | 內容 | 注意 |
 |---|---|---|
-| Lemo-Opuscar（lemomo-ai） | 39 種風格畫廊、導演指南、技法指南、範例場景程式 | 授權：**程式碼 MIT；指南、風格檔、影片 CC BY 4.0**（另受第三方素材條款限制）；創作者稱 Canvas／WebGL 畫出、未用影片生成模型，但 repo 無法稽核每次模型呼叫 |
+| Lemo-Opuscar（lemomo-ai） | 39 種風格畫廊、導演指南、技法指南、範例場景程式（2026-11 已增至 66 種，見補充資料） | 授權：**程式碼 MIT；指南、風格檔、影片 CC BY 4.0**（另受第三方素材條款限制）；創作者稱 Canvas／WebGL 畫出、未用影片生成模型，但 repo 無法稽核每次模型呼叫 |
 | Papermotion（francozanardi） | 剪紙動畫引擎：確定性物理、角色骨架、離線渲染、縮圖總表、聲音檢查 | ⚠️ **同一個 repo 混有兩種模型標籤**：snow／demo／rooftops／sea 標 Opus 5.5，light／embers 標 **GPT 6 Astra** → 逐支看標籤 |
 | ClaudeAnimationBase（JohnHeibel） | p5.js＋p5.brush 動畫起手專案（表情、分鏡、縮圖總表、渲染流程） | 起手專案是可重用的輸入，不是每支成品的完整原始碼 |
 | Motion Graphics Music Video skill（makevoid） | Claude Code plugin＋Ruby 工具組，依歌曲與 brief 規劃組裝 MV | 會呼叫 **Fal** 的生圖／生影片／生音訊模型 → 不能當成「動態畫面全由 Opus 產生」的證據 |
@@ -136,6 +138,20 @@ asset_value: 51
 - 重做時記下：**模型設定、需要的素材、總時間、修改輪數**——差異才找得到原因，不會把失敗全歸給提示詞
 - 小規模復作法：把長片縮成 **10～15 秒、一個場景、一個主張**，文字換成自己的內容、保留原作連結；先要可執行專案，再查字、缺素材、聲音、能否輸出指定格式（網頁動畫到 MP4 還有輸出這一關）；兩版並排比構圖／可讀性／節奏／完整性，修改要指出具體時間點
 - 倉庫授權和個別創作者作品權利要分開確認（與第 2 節「yihui-dev 未見授權聲明」一致）
+
+**2026-12-16 補充（來源：aiposthub〈SILENCIO 立體捲動網站案例：看到 AI 展示影片，先查作品年代與原始作者〉，Philo，2026-11-11，https://www.aiposthub.com/silencio-3d-website-attribution/）**——查核型二手整理、非實測；本條「歸因驗收」用在**網站**展示影片的實例：
+- X 帳號 monokern 的貼文以「用 Claude Code 做網站」為題，展示立體商品隨捲動轉換的畫面；畫面實為 SILENCIO 團隊的 Digital Products 網站——**Awwwards 2023 年 4 月月選**（2023-05-31 團隊文章），技術是 Three.js＋GSAP＋壓縮模型，創意到開發都由團隊內部完成
+- 🔑 原作較早**不排除**後來有人用 AI 復作，但復作主張需要另外的專案、操作過程或說明支持；原作影片證明不了復作花的時間與工具。也不宜直接說貼文造假——指出來源與證據缺口就好
+- 寫法：「這段畫面的設計來源是 SILENCIO（2023）」，再另列尚未證實的 AI 製作主張，兩件事分開寫
+- 最快的查法：從畫面上的品牌、網址、作品名找團隊介紹與**有日期**的案例頁；AI 能不能做出類似效果，要用新的可重現專案驗證，作品年代只處理歸屬
+- 要借它的設計方法（拆故事 → 用自己的內容寫小場景 → 需求清單 → 最小原型），做法見 [[ai-ui-acceptance-unslop-and-design-reference]] 第 5 節；原作字體、圖片、模型、品牌各有權利
+
+**2026-12-16 補充（來源：aiposthub〈lemo-opuscar 是什麼？與 HyperFrames 的分工、影片製作流程與素材授權〉，Philo，2026-11-11，https://www.aiposthub.com/lemo-opuscar-video-skill/）**——整理自 GitHub README、非實測；更新第 5 節 Lemo-Opuscar 一列：
+- 風格數：截至 2026-11-11 列出 **66 種**（第 5 節的 39 種是 athemeroy 查核日 2026-09-27 的數字）；作者稱風格**針對 Claude Opus 5.5 調校**，換模型不能假設效果相同
+- 定位：技能＋程式製作工具箱（Canvas／WebGL 把程式描述渲染成影格），**不是影片生成模型**，要有能執行工作的代理與環境
+- 與 [[hyperframes-heygen-html-to-video]] 的分工：lemo-opuscar 偏「帶示範的風格工具箱」，HyperFrames 管影片專案組織、預覽、輸出。先判斷缺哪一環（沒方向 → 看風格示範；有內容 → 定腳本與時間；有專案 → 處理渲染輸出），別一次裝很多工具卻不知道誰負責最後的 MP4（選型見 [[claude-codex-video-toolchain-selection]]）
+- 🔴 授權細節：程式 MIT、多數示範影片與靜態圖 CC BY 4.0，但**六支示範的旁白音軌不在這項授權內**（Chalkboard、Circuit Board、Desktop Flythrough、Isometric Picture Book、Printed Long Take、Broadcast News Package），引用前看 CREDITS 與音軌條件；自己另加的字體、音效、品牌素材另查
+- 試片：10 秒、一個主張＋兩個畫面＋一個結尾，先確認能重現、能改字、能輸出，再加旁白音樂；記下輪數與時間來評估量產成本
 
 ## 相關連結
 

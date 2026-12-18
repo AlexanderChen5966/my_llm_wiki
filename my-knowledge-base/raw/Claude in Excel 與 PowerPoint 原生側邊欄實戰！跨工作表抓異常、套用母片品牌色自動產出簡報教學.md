@@ -8,7 +8,7 @@ created: 2026-12-10
 description: "Anthropic 推出的 Claude in Excel 與 Claude in PowerPoint 原生側邊欄完整實戰教學！示範免寫 VBA 跨工作表公式除錯、財務模型審計，以及直接讀取公司簡報母片品牌色與版型自動生成可編輯 PPTX。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 每個職場人幾乎都經歷過這種崩潰循環：每週一早上要先打開一個有十幾張分頁的 Excel 總表，花兩小時檢查為什麼某個加總公式突然跳出錯誤訊息，或者哪個部門的數字又對不上。
 

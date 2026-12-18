@@ -8,7 +8,7 @@ created: 2026-11-26
 description: "Claude Install as app 將 Artifacts 變成 Mac、Windows 桌面小工具，所有方案逐步開放。看懂安裝步驟、三層權限、更新授權與用量限制，先做一個每天用得到的工作工具。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 常用的會議準備頁，每次都要先找回聊天紀錄才能打開，工具做出來了，入口卻還藏在對話裡。
 

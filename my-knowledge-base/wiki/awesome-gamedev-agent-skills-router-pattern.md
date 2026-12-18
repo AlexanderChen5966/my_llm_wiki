@@ -80,3 +80,4 @@ asset_value: 27
 - [[skill-md-writing-techniques]] — Skill 列表 context 預算上限與觸發率，路由可緩解此問題
 - [[claude-skills-asset-building]] — 把領域知識資產化成 Skills 的方法
 - [[ideas/claude-code-game-studios-note]] — 遊戲開發的另一條路：多 Agent 虛擬工作室，與本庫（知識型技能）互補
+- [[blender-agent-skills-and-mcp]] — blender-skills 以 blender-core 為路由入口分派 28 項 Blender 技能，同一種路由模式（📎 2026-12-15）

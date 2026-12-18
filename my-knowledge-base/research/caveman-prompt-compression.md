@@ -153,3 +153,9 @@ curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/main/install.
 - Skill 放在 `~/.openclaw/workspace/skills/caveman/SKILL.md`
 - SOUL.md 自動注入，每個 turn 都啟用 caveman 模式，無需每 session 輸入 `/caveman`
 - 可用 `--uninstall` 乾淨移除
+
+## 補充資料（2026-12）
+
+**2026-12-16 補充（來源：codelove.tw 小編精選轉載〈每位前端開發者都該嘗試的 2 種 Agent Skills〉，2026-11-08，https://codelove.tw/@tony/post/ayoLgx ；原文 dev.to erikch）**
+- 作者（Kiro 使用者）自述用 Caveman「還沒看到多少節省」，並引 Reddit r/kiroIDE〈Top 10 Kiro skill repos〉討論串裡一位使用者的回報：**token 用量反而增加**，與 repo 引用的研究結果相反
+- 🔴 兩者都是個人回報、沒有數字，本庫未核對；但方向與上方疑慮一致（官方 benchmark 只算 output tokens、返工成本可能抵銷節省）——採用前用 `/caveman-stats` 或自己的用量紀錄實測，不要只看 README 的 65%

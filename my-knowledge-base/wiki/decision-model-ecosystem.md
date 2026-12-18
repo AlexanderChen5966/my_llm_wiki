@@ -118,6 +118,7 @@ Laya 的安裝、數字前提與移植見 [[laya-open-source-decision-model]]。
 3. Laya 以 GGUF 在 llama.cpp 執行的實際形態（Laya 是 BERT 系編碼器）
 4. OpenAI Decisions API 正式文件：Luna 代數、價格、是否回傳機率、GA 日期
 5. Laya 第一次出現 `laya-serve` 的版本（可化解 9/23「沒有 API」的時間點，見 [[laya-open-source-decision-model]]）
+6. Gemini Decision 1 官方規格與跑分（Google 官方部落格 blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/）：價格、上限、延遲、7 項共用測試成本；以及 TechCrunch「Decisions API 10-22 全面開放」是否屬實（見「補充資料」2026-12-16）
 
 ## 原始摘要
 
@@ -125,6 +126,16 @@ Laya 的安裝、數字前提與移植見 [[laya-open-source-decision-model]]。
 《Ollama 支援本機決策模型》（aiposthub，2026-10-01，未實測）→ 本機矩陣；《OpenAI Decisions API 完整解析》（aiposthub，2026-09-30，未實測）→ Decisions API 一節；
 《llama.cpp 支援決策模型》（aiposthub，2026-10-04，轉述 ggml-org 10/2 公告，未實測）→ 本機矩陣、時間線、授權。
 比較表數字引自 klab（2026-09-25）、恆遠數位科技（2026-09-23，廠商）、vervecode（2026-09-19）三篇實測，細節都在 [[laya-open-source-decision-model]]。
+
+## 補充資料
+
+**2026-12-16 補充（來源：數位時代〈輸出Token免費！Google推出決策模型Gemini Decision 1，不逐字生成直接替選項打分〉，李先泰，2026-11-12，https://www.bnext.com.tw/article/93032/google-gemini-decision-1-decisions-api）**——🔴 **二手報導、初稿為 AI 編撰**，轉述 Google 官方部落格、SiliconANGLE、TechCrunch，本庫未回原文核對；**以下數字一律待核對**。這是本條第一個**非 aiposthub** 的生態來源，也是第三家大廠進場：
+- **Google 以 Gemini Decisions API＋Gemini Decision 1 進場**（美國時間 2026-11-11）：是非（條件成立機率）／選擇（2–255 個選項，附各選項機率）／評分（依開發者分級量表）三種題型，single forward pass 一次替所有選項打分，每個答案附 0–1 信心分數；輸入可混文字、圖片、音訊、影片、PDF，上限 25.6 萬 token，一次請求最多 1,000 題（待核對）
+- **計費只收輸入**：每百萬輸入 token 0.10 美元，輸出、思考、語音轉文字、OCR 不收；同一份輸入每次請求只算一次，多問題只加題目與選項 token。延遲：輸入 1.6 萬 token 內端到端約 0.15–0.25 秒、模型運算中位數 50–100 毫秒，1 題與 100 題幾乎無差（皆官方說法，待核對）
+- **官方跑分（廠商自報，待核對）**：9 項中拿 7 項最高，但音訊 MMAU、影片 Video-MME 兩項 Jev 與 GPT-6 Luna 無成績；三家共有的 7 項 Gemini 贏 5、Jev 贏 2，校準誤差 Gemini 最低；跑完 7 項成本 Jev 0.68／Gemini Decision 1 0.88／GPT-6 Luna 0.93／Gemini 3.5 Flash-Lite 4.14 美元。🔴 本條 C 層「各模型 confidence 算法不同、門檻不能跨模型沿用」仍適用
+- **Google 內部當分流器與安全層**：Gemini Notebook 用它判斷每個查詢交給哪一級模型與思考深度（宣稱一般查詢延遲最多降 40%）；Google 搜尋把它當 **MCP 工具的安全層**偵測對抗性行為與內容；Stitch 的 rapid canvas、Google Labs 的 CC 也在用——與本條第 5 節「決策層放在 Harness 哪裡」的路由／守門用法一致
+- 取用：Google AI Studio 申請 API 金鑰（有免費額度）；OpenRouter、LangChain、Vercel 串接陸續推出；Google Cloud 上的 Gemini 標「coming soon」（截至 11-11）。🔴 未提及是否相容 `/v1/systemone` 路徑，不可推定
+- 🔴 **與本條第 4 節相關的轉述（未核對、不改正文）**：報導以「GPT-6 Luna」稱 OpenAI 的決策模型成績，並引 TechCrunch 稱 Decisions API **10-22 起開放給所有客戶**——若屬實，第 4 節「limited preview」與待核對第 4 項的 Luna 代數、GA 日期都有新線索，但仍不可據此套用 GPT-6 Luna 價格；另引 SiliconANGLE 稱 TypeSafe 10 月以約 75 億美元估值募得約 8.7 億美元
 
 ## 相關連結
 

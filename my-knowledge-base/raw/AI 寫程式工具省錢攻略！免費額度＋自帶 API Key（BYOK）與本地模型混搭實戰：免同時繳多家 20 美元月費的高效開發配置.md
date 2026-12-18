@@ -8,7 +8,7 @@ created: 2026-11-30
 description: "別再同時訂閱 Cursor、Copilot 與 Claude Pro 月燒 60 美元！本文實測 VS Code 開源外掛（Cline、Continue、Plandex、Void）搭配 BYOK API 與本地 Ollama 補全的精算省錢配置。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 對台灣軟體工程師、全端開發者與資工系學生來說，2026 年寫程式已經很難離開 AI 輔助了。但打開每個月的信用卡帳單，許多工程師卻陷入另一種「開發工具通膨」：IDE 訂了 Cursor Pro（US$20／月）、公司或個人又留著 GitHub Copilot（US$10／月），遇到複雜架構設計還會開網頁版 Claude Pro（US$20／月）或 ChatGPT Plus（US$20／月）。算一算，光是为了寫程式，每個月就得固定噴掉 **US$50 到 US$70（約新台幣 1,600 至 2,300 元）** ，一年下來超過兩萬台幣。
 

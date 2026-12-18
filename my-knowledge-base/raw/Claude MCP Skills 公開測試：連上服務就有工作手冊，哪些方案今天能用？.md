@@ -8,7 +8,7 @@ created: 2026-11-26
 description: "Claude MCP Skills 進入公開測試，Pro、Max、Ultra 預設開啟，Team 需管理員啟用。一次看懂工具隨附指引、背景任務、補問與檔案上傳的不同進度。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 連上公司用的服務後，Claude 看得到工具，卻還要你逐句解釋工作順序，這是把 AI 接進日常流程時很常見的落差。工具名稱能說明可以做什麼，未必交代一件工作該怎麼完成。
 

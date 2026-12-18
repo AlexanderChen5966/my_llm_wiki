@@ -8,7 +8,7 @@ created: 2026-11-25
 description: "Awesome-MCP-Servers 是什麼？GitHub 累積超過 9.8 萬顆星的 MIT 開源資源庫，完整分類資料庫、瀏覽器、雲端服務與開發工具的現成 MCP 伺服器，附官方導覽影片。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 每次想讓 AI 代理連上公司的 PostgreSQL 資料庫、讀取 Notion 筆記或操作 Figma 設計稿，很多工程師第一個念頭就是自己從頭寫一支串接腳本。結果寫到一半才發現，GitHub 上早就有人把穩定又支援驗證的現成工具寫好了。
 

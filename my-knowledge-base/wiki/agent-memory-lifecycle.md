@@ -220,3 +220,13 @@ Memory Lifecycle：`Observed → Selected → Extracted → Stored → Recalled 
 - 金鑰、客戶資料、一次性對話不寫進共享記憶 repo（作者觀點）——對應 Sensitive Information／Ephemeral State 不值得記
 
 對照：[[devin-two-years-intelligence-saturation]]（同一家公司 Cognition）、[[claude-code-auto-memory]]（Claude Code 的自動記憶寫入）、[[ideas/githarness-versioned-requirement-memory]]（同為「Git 化、可回退的狀態」思路，但 GitHarness 管同一任務內需求變更時選哪個版本，Dreaming 管跨任務記憶的整理與淘汰，機制不同，並列即可）。
+
+## 補充資料：背景資訊放哪一層——三問判斷法（📎 2026-12-15 併入）
+
+**2026-12-15 補充（來源：韋惟珊〈ChatGPT、Claude自訂指令怎麼寫？3個重點教你判斷，工作背景該放指令、專案還是新任務？〉，數位時代〈一天一AI〉，2026-12-02，<https://www.bnext.com.tw/article/93300/20261201-profile-instructions>）**
+- 自訂指令每次對話都自動套用，把只適用某類工作或已過期的資訊放進去，AI 會在無關任務中套用（例：上個案子的預算、期限被帶進新任務）——對應本條「只讓值得記住的事繼續影響未來」與 Scope／Expired Information
+- **三問**（依「適用範圍＋有效期限」）：Q1 不管做什麼都適用 → 全域自訂指令（語言、溝通偏好、不能擅自做的事）；Q2 長期成立但只跟某類工作有關 → Project 指示或參考檔（主管要求、月報格式）；Q3 換任務就可能過期 → 開新任務時再給（這次的客戶、預算、期限）。對應 [[claude-code-auto-memory]] 的全域／專案 CLAUDE.md 分流
+- 自訂指令三類內容：我是誰、希望怎麼回覆（先結論、不重述題目）、不要做什麼（查不到不編造、未經同意不以我的名義寄信或發布）
+- 挖隱性習慣用情境題：不問「主管在意什麼」，改問「上次交東西給主管，他第一個問什麼？」
+- 工作或使用習慣改變時回頭檢查，「AI 越來越不合拍」可能是舊指令過時——即手動版 Consolidation；精簡原則見 [[context-rot-seven-problems-new-chat-handoff]]
+- 設定位置（2026-12 快照）：Claude「設定 → 你的 Claude → 指示」、ChatGPT「設定 → 個人化 → 自訂指令」。正文少、重點多在圖卡；付費工作流推廣與檔尾萊雅業配不收

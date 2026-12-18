@@ -8,7 +8,7 @@ created: 2026-12-09
 description: "審計跨分頁 Excel 模型最怕 AI 亂編數字！Anthropic 在 Microsoft AppSource 上架「Claude for Microsoft 365」外掛，支援網頁版、Windows 與 Mac，本文解析就地編輯、儲存格引用追蹤與跨 Office 實戰。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 財務分析師、會計與資深營運主管打開一份動輒十幾個分頁的三表模型（損益表、資產負債表、現金流量表），最怕看到的不是複雜的折舊公式，而是某個角落突然跳出 `#REF!` 或對不起來的資產負債差額。
 

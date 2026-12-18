@@ -8,7 +8,7 @@ created: 2026-11-30
 description: "ChatGPT Tasks 排程任務完整教學！免寫程式、不用學 n8n 或 Python，三分鐘教你設定每日財經早報、每週競品追蹤與條件監控通知，讓 AI 主動定時透過手機推播與 Email 回報，完整比較 Free／Plus／Pro 方案額度上限與台灣職場實戰避坑指南。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 每天早上九點進公司前，你是不是都得重複做同一件事：打開五個財經與科技新聞網站、點進競爭對手的官網看看有沒有發新產品、再切回信箱整理今天要跟進的客戶事項？為了省下這半小時，很多人想過要學自動化工具，結果一打開 Zapier、Make 或 n8n，看到滿滿的 Webhook、JSON 格式與 API 金鑰設定，不到十分鐘就默默關掉視窗。
 

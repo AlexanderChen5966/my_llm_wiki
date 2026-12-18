@@ -60,3 +60,4 @@ Anthropic 與 Theorem 以 OSS-Fuzz 開發者既有的 fuzzing 入口為規格，
 - [[agent-bug-fix-eval-green-is-not-correct]] — 同樣的提醒：「通過」要先問檢查了什麼；測試綠燈不等於改對，Rocq 接受也不等於程式庫安全
 - [[ai-collaboration-five-step-acceptance-criteria]] — 驗收思路：條件要可核對、證據要可回查；本篇是把這個思路套到廠商研究的「命題與前提」
 - [[agent-permission-and-os-sandbox]] — 信任邊界概念（弱關聯）：形式保證只在前提成立的邊界內有效，與沙箱隔離一樣要先問邊界在哪
+- [[ai-code-review-logic-bugs-invariants]] — 📎 2026-12-15：同作者後續——本篇只證「不崩潰」，那篇處理不崩潰但違反規則的邏輯 bug（21 題研究，三次合計數字與評分限制並列）

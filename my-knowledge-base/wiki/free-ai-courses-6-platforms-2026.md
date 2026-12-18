@@ -37,6 +37,14 @@ asset_value: 44
 - [ ] 想放 LinkedIn 履歷的證書優先選 Anthropic/Canva/Hugging Face 有官方認證的課程
 - [ ] 哈佛課程教材雖免費但正式證書要付費，僅為取得知識可跳過認證
 
+## 補充資料
+
+**2026-12-15 補充（來源：AI 郵報 Philo〈Awesome-Free-AI-Course 免費開源 AI 課程懶人包〉https://www.aiposthub.com/awesome-free-ai-course-mit-stanford-roadmap-20261125/）**
+- **第七類：名校免登入的文字講義**。GitHub 清單 `MarcosSete/awesome-free-ai-course-notes` 收錄標準三條：只收有完整段落與推導的文字講義（排除純投影片、純影片）；公開免登入、無付費牆；以名校一手課程筆記為主。代表課程：MIT 6.390（機器學習導論，重直覺）、Stanford CS229（推導最完整）、Harvard CS181（機率／貝氏視角）、Princeton COS 324（精煉，適合有工程背景者複習）。**沒有證書**，適合要補數學底層、不需上 LinkedIn 的人
+- **三角自學法**：中文影片建立直覺（如台大李宏毅）＋名校講義補理論＋開源專案累積作品
+- **12 週學習地圖**（每週 6–8 小時）：1–4 週 MIT 6.390 前半＋用 numpy 手刻線性／邏輯迴歸；5–8 週 CS229、CS181＋PyTorch 小模型觀察過擬合；9–12 週 RAG、Agent 工具呼叫，做一個本地 Ollama＋PDF 問答的作品
+- ⚠️ 二手整理、作者未實測；文中沒列清單規模與星數，「活躍維護」未核對
+
 ## 相關連結
 
 - [[anthropic-academy-courses]] — Anthropic Academy 13 門課程完整介紹（本文的平台①的深入版）

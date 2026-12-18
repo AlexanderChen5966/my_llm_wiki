@@ -70,6 +70,7 @@ asset_value: 75
 - [[claude-code-context-management]] — Context 管控策略
 - [[claude-5-context-engineering-rules]] — 官方漸進式揭露原則（本篇「知道有但不全載入」的機制依據）
 - [[api-cli-skills-agent-architecture]] — 「Skill 不取代 CLI 而是包裝 CLI」與本篇「Skills 可教代理用 MCP 工具」是同一模式
+- 📎 2026-12-15：[[claude-connector-auth-and-long-task-tasks-elicitations]] — Skills over MCP（SEP-2640）2026-11-24 進 Claude 公開測試：skills 由 MCP 伺服器按需交付、隨伺服器更新，模糊了「MCP 管工具、Skills 管知識」的二分
 
 ## 補充資料：Progressive Disclosure 的四層與「Context Hoarding」（2026-08-07 併入）
 
@@ -117,6 +118,13 @@ asset_value: 75
 
 **第四層 Execution 的關鍵**：Skill 寫「在部署前要取得批准」是不夠的，必須做到**沒有批准就真的不能部署**。
 → 這正是 [[agent-control-layer-permission-hooks-planning]] 的「Prompt 不是安全邊界」在 Skill 層的對應：**Skill 內文只是 guide，強制力要放在 Tool Runtime 的 Permission Gate。**
+
+**2026-12-15 補充（來源：〈2026 年底 GitHub 開源 MCP 與 Agent Skills 實戰懶人包：從 SKILL.md 規範到 Rust／Go 高速閘道一次打包〉https://www.aiposthub.com/github-2026-mcp-agent-skills-open-source-stack-guide-20261206/ ）**
+> ⚠️ 整理型懶人包、作者未實測；「5 組 MCP 工具定義約 2–4 萬 Token」「兩階段載入省七成以上」皆未附量測方法。且與本頁 T 的修正一致——**若用戶端已啟用 Tool Search 延遲載入，這組數字不適用**（對照 [[mcp-server-vs-mod-rewrite]] 單一工具定義實測僅 174 tokens）。
+- **`modelcontextprotocol/servers` 四層權限建議**：本機基礎層（檔案／Git／Shell）綁專案根目錄白名單；資料檢索層（PostgreSQL／SQLite）用唯讀帳號並強制 `LIMIT` 與欄位過濾；外部協作層（GitHub／Slack／Jira）只暴露常用 3–5 個動作；瀏覽器層（Playwright／Fetch）先轉純文字或摘要，避免回傳完整 HTML
+- **閘道器門檻**：同時用 2 個以上 AI 寫碼工具或掛 5 組以上 MCP 才導入 `mcpproxy-go`／`bifrost` 類閘道——單一常駐行程複用連線（取代每個視窗各起一份 stdio 子行程）、在閘道層隱藏冷門工具、集中憑證與審計日誌、統一逾時與工具白名單；1–2 個本機工具直接用 stdio 即可（閘道實作語言等細節未核對 repo）
+- **落地四步**：先寫 3 份最常重複交代的 `SKILL.md` → 只留 2–3 個高頻 MCP（Git、本機測試、唯讀 DB）→ 超過五組才上閘道 → `git push`／刪檔／寫正式 DB／對外發訊一律人工確認
+- **三大資安地雷**：間接提示詞注入（外部網頁、Issue、郵件誘導讀 `.env`／SSH 金鑰）、過寬 PAT、盲目複製社群 `SKILL.md`（逐行審 curl 下載與外連網址）——審查方法見 [[github-skill-security-audit]]
 
 ## 同系列後續（Day 09–10）
 

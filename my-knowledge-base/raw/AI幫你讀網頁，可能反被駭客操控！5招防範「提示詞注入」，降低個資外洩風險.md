@@ -8,7 +8,7 @@ created: 2026-11-24
 description: "AI讀取網頁、郵件也可能遭惡意指令操控！一文搞懂提示詞注入是什麼，整理5招防範方法、ChatGPT安全設定與可直接複製的防護提示詞。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 使用ChatGPT、Claude或Gemini查資料、整理電子郵件、閱讀PDF，已經成為許多人的日常。但當AI替你讀取網頁或文件時，也可能接觸到駭客埋入的惡意指令，進而執行你沒有要求的操作，甚至造成私人資料外洩。
 

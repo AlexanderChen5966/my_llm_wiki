@@ -8,7 +8,7 @@ created: 2026-11-05
 description: "Graphify Skill 完整教學！透過知識圖譜快速理解專案架構與功能關聯，從程式碼分析、修改影響評估，到自動產生 Wiki、PR 審查，帶你了解 Graphify 的核心功能、實際操作方式，以及如何應用在日常工作中。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Graphify 是近期很受關注的 GitHub Skill，2026 年 11 月初約有 14 萬顆 Stars。這次我用 Chrome 小恐龍做了一個簡單測試，但如果只單看我的測試「把程式碼畫成圖」，其實會錯過它不少功能。以下整理官方提供的能力，以及可以怎麼用在實際工作上。
 

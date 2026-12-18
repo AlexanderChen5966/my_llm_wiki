@@ -8,7 +8,7 @@ created: 2026-12-10
 description: "AI接手蒐集資料、整理報表等基礎工作，新人做中學的過程可能被跳過。91APP產品長建議，用AI加速真實問題的「行動、觀察、修正」循環，企業也須重設新人任務。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![](https://pk-img.learnin.tw/prod/photos/2026-11/img-1795680706-16434.gif)](https://bnext.surveycake.biz/s/we8VP?utm_source=web_bn&utm_medium=logo_banner&utm_campaign=2026_AI%20TAIWAN&utm_content=182247&utm_term=channel_all)
 

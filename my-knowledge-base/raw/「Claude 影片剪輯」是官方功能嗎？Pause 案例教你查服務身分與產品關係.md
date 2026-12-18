@@ -8,7 +8,7 @@ created: 2026-11-13
 description: "「Claude 影片剪輯」是官方功能嗎？Pause 案例教你查服務身分與產品關係。看到「Claude for Video Editing」的標題，很容易以為 Anthropic 新增了剪片功能。但產品名稱使用 Claude，和服務由誰經營，是兩個需要分別查的問題。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 看到「Claude for Video Editing」的標題，很容易以為 Anthropic 新增了剪片功能。但產品名稱使用 Claude，和服務由誰經營，是兩個需要分別查的問題。
 

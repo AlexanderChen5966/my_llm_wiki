@@ -8,7 +8,7 @@ created: 2026-11-30
 description: "想打造 AI Agent 卻總是陷入成本失控與無限迴圈？本文深度解析 Anthropic 官方工程指南《Building Effective Agents》，釐清 Workflow 與 Agent 的本質差異、5 大高可靠度設計模式，以及決定成敗的 ACI 工具介面設計法則。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 過去一年，「AI Agent（人工智慧代理）」成了所有技術簡報裡最燙手的關鍵字。許多團隊一接到自動化需求，第一反應就是直接套用厚重的開源多代理框架，一口氣設定好「研究員 Agent、工程師 Agent、審查員 Agent」三個角色讓它們自由對話。結果系統上線一跑，不是在無意義的互誇中燒光幾十美元 Token，就是因為某個步驟理解偏差，一路把錯的結果執行到底。
 

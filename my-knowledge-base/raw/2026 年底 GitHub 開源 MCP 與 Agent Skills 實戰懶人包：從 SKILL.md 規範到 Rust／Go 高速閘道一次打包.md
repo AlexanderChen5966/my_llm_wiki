@@ -8,7 +8,7 @@ created: 2026-12-08
 description: "整理 2026 年底 GitHub 開源 MCP 與 Agent Skills 核心生態，涵蓋 SKILL.md 按需載入規範、modelcontextprotocol/servers、mcpproxy-go 與 bifrost 高速閘道器實戰選型與資安檢查。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 你剛在終端機打開寫程式用的 AI 代理工具，還沒輸入第一行需求，系統就已經默默吃掉上萬個 Token。
 

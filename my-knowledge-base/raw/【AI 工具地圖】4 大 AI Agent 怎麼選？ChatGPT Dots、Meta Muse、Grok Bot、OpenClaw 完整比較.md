@@ -8,7 +8,7 @@ created: 2026-12-09
 description: "ChatGPT Plus 開放 Dots！一次比較 OpenAI Dots、Meta Muse、Grok Bot 與 OpenClaw的核心功能、價格、隱私安全、使用限制及適用情境，找出適合自己的 AI Agent。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 OpenAI 在 12 月 2 日宣布，原本主要提供給 ChatGPT Pro 等方案使用者的 Dots，現在 ChatGPT Plus 使用者也能使用了，不需要額外訂閱。
 

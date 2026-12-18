@@ -258,3 +258,4 @@ skill-creator（官方，`/skill-creator`）現在把整套 Eval 驅動開發自
 - [[agent-skill-evaluation-tools-comparison]] — skill-creator/darwin-skill/SkillOpt 三工具實測（Eval 驅動開發的工具化落地）
 - [[claude-code-skill-survivors-20-picks]] — 「純 prompt 包裝」型 Skill 的淘汰訊號（與「模糊 Skill 輸給 baseline」實測互相佐證）
 - [[custom-gpt-gems-to-skills-migration]] — 跨平台佐證（2026-10-08）：Gemini 官方撰寫指南同樣先看名稱與描述、再讀全文、必要時才開附檔（與本條按需載入原則一致）；⚠️ Gemini 的 Skill 名稱會自動轉成小寫加連字號，Skill 內腳本不能對外部網站發請求
+- [[skill-file-maintenance-practices]] — 📎 2026-12-16 新增：寫完之後的維護面——規則從確認過的改稿原因（退稿庫）累積、存檔前檢查清單、定期合併重複／列衝突／標過時

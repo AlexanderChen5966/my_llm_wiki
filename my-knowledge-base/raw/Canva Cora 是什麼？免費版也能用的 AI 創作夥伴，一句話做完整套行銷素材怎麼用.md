@@ -8,7 +8,7 @@ created: 2026-12-11
 description: "Canva Cora 是 Canva 12 月 9 日推出的新一代 AI 創作夥伴，取代原本的 Canva AI，免費版與 Pro 全球可用。本文整理 Cora 能做什麼、從首頁或編輯器開始使用的步驟、Standard／Premium／Ultra 三種等級差別、台灣方案價格與 AI 額度，以及小編與小店主適不適合用。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 週五下午五點，老闆丟來一句「下週新品上市，IG 貼文、限動、DM 和活動頁都要」，社群小編通常得先開四、五個 Canva 檔案，分別找範本、換顏色、改文案，再一張張對齊品牌色。Canva 這次想解決的，正是這種「同一個點子要做成很多種格式」的重複勞動。
 

@@ -7,7 +7,7 @@ created: 2026-11-11
 description: "装好 Claude Code 却当成终端版 ChatGPT？我把每天做内容的六步拆成六个工位，每步配一个 Skill，从选题、审稿、配图到多平台发布全自动。先有工作流再找工具，才是正确用法。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 > **本期要点**
 > 

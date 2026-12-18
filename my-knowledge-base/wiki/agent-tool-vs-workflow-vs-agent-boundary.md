@@ -38,6 +38,19 @@ Tool Use 不等於 Agent：即使系統擁有很多工具，只要每次執行�
 
 「Data Machi 30 天學習系列」Day 16：釐清 Tool Use、Workflow、Agent 三者分界，強調 Agent 關鍵特性是「前一次 Tool Result 會改變下一次行動」，並用 CDP 縮寫案例示範。反對什麼都做成 Agent，因為每多一次模型判斷代表更多 Token、等待時間與走錯路機會；企業 Agent 必須有明確邊界（可用 Tool、資料範圍、嘗試次數有限，高風險動作需確認）。系列後續重點將從「怎麼讓 AI 做更多事」轉向「怎麼讓 AI 決策過程可被觀察、驗證與控制」。下一篇（Day 17）介紹 ReAct，把 Agent 決策循環拆得更清楚。
 
+## 補充資料
+
+**2026-12-15 補充（來源：AI Post Hub〈Anthropic《Building Effective Agents》官方工程聖經解析：Workflow vs Agent 怎麼選？5 大高可靠度設計模式〉，2026-11-25，https://www.aiposthub.com/anthropic-building-effective-agents-engineering-guide-20261125/ ；原文 https://www.anthropic.com/engineering/building-effective-agents ）**
+
+> ⚠️ 2024-12 Anthropic 原文的二手摘要改寫，作者未實測，本庫未回原文逐句核對；只取本條目沒寫的部分（Workflow／Agent 分界、最大步數與高風險人工確認已見上方 T、R 層）。
+
+- **在本條三層之前還有一層**：官方選型順序是「單次 LLM 呼叫＋RAG 能解決就不做 Workflow；可預測的 Workflow 能穩定交付就不做 Agent」；分界用語是「誰掌握控制流程（Control Flow）」——程式寫死路徑＝Workflow，LLM 動態決定下一步＝Agent
+- **五種可組合的 Workflow 模式**：① **Prompt Chaining**——固定順序拆小步，中間插程式檢查點（Gate），拆分會增加延遲、要用測試比較；② **Routing**——先分類再導向專屬提示詞或不同等級模型（簡單問題給便宜模型、複雜的給高階模型或真人）；③ **Parallelization**——Sectioning（不相依子任務同時跑，如回答與安全審查並行）與 Voting（同一題跑多次、一致或過半才放行）；④ **Orchestrator-Workers**——協調者依每次輸入**即時**拆子任務再分派、彙整（與③的差別是子任務不事先固定）；⑤ **Evaluator-Optimizer**——生成者與評估者來回迭代，前提是人能寫出明確的好壞標準
+- **ACI（Agent-Computer Interface）**：設計工具介面的心力應與設計人類 UI 相當——工具說明像寫給新進實習生（舉例參數格式、絕對或相對路徑、日期格式）、錯誤訊息要讓模型看得懂並能自我修正（「找不到檔案，請先呼叫 list_files」而非 `Error 500`）、防呆（Poka-yoke，例如要求傳絕對路徑）。細節見 [[tool-description-and-error-message-as-prompt]]
+- **框架立場**：建議先直接呼叫 LLM API 實作上述模式；用第三方框架就要看懂它實際送給模型的 prompt 與工具格式，別讓封裝蓋掉除錯線索
+- **煞車三件**：最大執行步數、單次任務 Token 預算上限、高風險操作前的人工中斷點（前後兩項與本條 R 層第 4 點一致，Token 預算是新增）
+- **升級起點**：既有問答機器人的 System Prompt 塞滿「問 A 做 X、問 B 做 Y」時，就該拆成分類器加幾個專精小提示詞（從 Routing 或 Prompt Chaining 開始）
+
 ## 相關連結
 
 - [[agent-cross-source-workflow-partial-success-traceability]] — **系列上一篇（Day 15）**：本篇承接該篇固定 Deterministic Workflow 的限制，說明何時真正需要 Agent

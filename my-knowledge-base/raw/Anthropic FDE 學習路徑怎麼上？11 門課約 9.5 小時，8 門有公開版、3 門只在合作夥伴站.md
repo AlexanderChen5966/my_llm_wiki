@@ -8,7 +8,7 @@ created: 2026-12-14
 description: "Anthropic 官方 Claude Forward Deployed Engineer（FDE）學習路徑共 11 門課、約 9.5 小時，整條路徑的報名只開放 Claude Partner Network 成員。逐門對照公開 Claude Academy 版本，說明第 3、10、11 門只在合作夥伴站、網路整理版的替代課差在哪，以及台灣工程師與企業 IT 該怎麼排課。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 12 月 11 日，X 上一則貼文說 Anthropic 公開了 FDE 官方課程，整條路徑 11 門課、約 9.5 小時，到隔天已累積四百多次收藏。實際點進官方路徑頁，報名區塊寫的卻是只開放給 Claude Partner Network 成員，一般人無法註冊整條路徑。
 

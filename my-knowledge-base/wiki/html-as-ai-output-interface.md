@@ -143,6 +143,7 @@ markdown 的簡單是優點也是天花板——**字體大小沒辦法分層次
 - [[design-md-for-ai-ui]] — 用 DESIGN.md 約束 AI 的視覺產出（與本篇「把外觀做成 skill」同一思路）
 - 📎 2026-10-19：[[claude-motion-beta-2026-10]] — 實測者請 Claude 把 Motion 動畫打包成約 97 KB 的單一 HTML（含播放器與配樂、離線可播）；[[ideas/claude-code-animation-prompt-qa-delivery]] — 動畫交付時 HTML／SVG／MP4 依用途選，HTML 要交代依賴
 - 📎 2026-10-19：[[claude-code-pure-code-animation-practice]] — Opus 5.5 首週動畫最多人走的「單檔 HTML 即時動畫」路線（像素巫師、3MB 單一 HTML 的 artifact 遊戲）
+- 📎 2026-12-15：[[gemini-notebook-official-mcp-claude]] — Gemini Notebook「make me a site」依來源生成互動網站（狀態保存、共享時每人輸入隔離）
 
 ## 補充資料：Bento Slides —— 把「單一 HTML 檔」推到簡報領域（2026-08-18 併入）
 

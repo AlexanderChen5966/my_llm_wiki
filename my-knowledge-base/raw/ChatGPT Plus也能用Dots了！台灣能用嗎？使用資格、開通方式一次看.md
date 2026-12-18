@@ -8,7 +8,7 @@ created: 2026-11-25
 description: "ChatGPT dot向部分Plus用戶開放測試，台灣也在適用地區內。本文整理dot與ChatGPT Work差異、各方案開放情況、開通步驟等。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 OpenAI的全天候AI代理dot，使用門檻逐步降低！原先主要提供給高階付費方案及企業用戶的dot，自11月19日起開始向部分每月20美元的ChatGPT Plus用戶開放測試。根據OpenAI最新的 [官方說明文件](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) ，台灣也在適用地區內，但並非所有Plus用戶都已取得使用權限。
 

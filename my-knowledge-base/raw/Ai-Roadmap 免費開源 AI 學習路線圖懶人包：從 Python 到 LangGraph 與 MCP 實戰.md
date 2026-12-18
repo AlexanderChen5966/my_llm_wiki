@@ -8,7 +8,7 @@ created: 2026-11-24
 description: "開源專案 udaysharmadev/Ai-Roadmap 採 MIT 授權，整理 2026 年最新 7 階段 AI 工程師學習地圖，內建 5 本 Colab 筆記本、7 個實戰專案、70 題隨堂測驗與 ReAct／CrewAI／MCP 範本，不需 API Key 就能離線開學。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 想轉職或自學 AI 工程的人，最常卡在「資源太多反而不知道從哪開始」：昨天剛看完一段 LangChain 教學，今天社群又在洗版 MCP 與多代理協作，結果書籤存了幾百個連結，電腦裡卻連一個能跑的專案都沒有。
 

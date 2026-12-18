@@ -59,6 +59,21 @@ asset_value: 78
 
 針對中小企業導入決策，本文以官方文件、條款、價格為據，用 8 個獨創指標橫向比較 14 款 AI 代理產品（Claude Code、Cursor、Devin、Manus、Agentforce、Copilot 等），並揭露一個關鍵事實：14 款產品全數在條款中明定「不保證」，操作事故責任一律由企業自行承擔。文末提供中小企業「不失敗導入」7 步驟與 13 項自我檢查清單，並依業務目的提供反向查找選型建議。
 
+## 補充資料
+
+**2026-12-15 補充（來源：〈【AI 工具地圖】4 大 AI Agent 怎麼選？ChatGPT Dots、Meta Muse、Grok Bot、OpenClaw 完整比較〉https://www.aiposthub.com/ai-agent-comparison/ ）**
+> ⚠️ 作者整理官方資訊並引用 Reddit、WSJ、WIRED、TechRadar 心得，**非親測**；偏消費型主動式代理，與本篇企業導入範圍不同，價格與額度為 2026-12 快照。
+- **四款定位**：Dots（長期工作助理，12/2 起含於 ChatGPT Plus US$20、有每日額度，可委派給 Work／Codex）、Muse（生活助理，免費起，WIRED 提隱私疑慮、部分地區未開放）、Grok Bot（多 Agent 團隊，US$30／月起，曾因運算成本調整額度，見 [[grok-bot-cloud-agent-product-overview]]）、OpenClaw（自架開源，軟體免費但 API／硬體／維護另計，更新可能讓設定失效）
+- **呼應本篇 T 的三點結論**：Agent 越多不一定越有效率（沒定義職責、交接、驗收會產生重複工作；有使用者把多 Agent 團隊縮回單一 Agent 反而更好）；**成本不只訂閱費，還有設定、管權限、修錯、審成果的時間**；自架不等於更安全，寄信、付款、刪檔、改重要文件保留人工核准
+
+**2026-12-15 補充（來源：數位時代 林美欣〈ChatGPT Dots正式開放Plus用戶！每月20美元就能擁有全天候AI代理，開通方式、使用限制一次看〉https://www.bnext.com.tw/article/93196/chatgpt-dots-plus-users-guide ）**
+> 整理自 OpenAI Help Center 與官方頁，非親測；2026-12-03 快照，額度與方案會變。
+- **開放範圍**：12/2 起擴大到全球支援地區的 Plus（分批推出，尚未公布全數開放日期），台灣在內，歐洲經濟區、英國、瑞士也納入；個人用戶須滿 18 歲。Free、Go 尚未宣布；Pro、Business Premium 方案內含第一隻 dot；Business Standard 受工作區資格與用量限制；Enterprise 符合資格的工作區預設開放、管理員可停用，**2027-01-13 前免費、01-14 起計費**
+- **開通途徑**：電腦網頁、桌面 App（macOS／Windows）或手機 App；**手機瀏覽器不支援**。看不到時先查是否在受管理員限制的企業工作區、App 是否最新
+- **額度上限行為**：Plus 每日工作額度目前暫時調高、日後可能調降（數字未公布）；達上限仍可對話，但不能啟動新任務；交給 Work／Codex 執行的部分另計各自額度
+- **權限設計（對應本篇「委任統制」）**：Custom Rules 分三層——可自主執行／須先核准／完全禁止（例：蒐集資料、寫草稿可自主，對外寄信、改檔、發布須核准）；Activity 可看進行中、已完成與背景追蹤的工作，可隨時暫停
+- **登入委派**：經使用者核准後，dot 可用 ChatGPT 內建密碼管理、已連接的 1Password 或手機密碼管理工具登入網站，**密碼不貼進對話、也不提供給模型**；仍建議只開任務所需的應用程式，高風險操作設為人工核准
+
 ## 相關連結
 
 - [[four-vendor-ai-tool-selection]] — 同類產品選型比較，主題高度重疊，建議日後由 knowledge-synthesizer 評估是否合併或建立更明確的交叉連結

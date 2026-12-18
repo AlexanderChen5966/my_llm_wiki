@@ -8,7 +8,7 @@ created: 2026-11-19
 description: "Stop Slop、Claude-Mem、UI/UX Pro Max、Task Observer、Find Skills 對照 README、原始碼與 skills.sh 稽核頁，整理安裝指令與十二項檢查表。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 Instagram 上有一篇貼文列了五個 Claude Skills：Stop Slop、Claude-Mem、UI/UX Pro Max、Task Observer、Find Skills，說「同樣用 Claude，為什麼別人用得比你好？差別常常在有沒有裝對 Skills」，留言「Claude」就私訊五個安裝指令。我們回到這五個專案自己的 GitHub 頁面、文件和 skills.sh 的稽核頁，逐一查：它是什麼、誰維護、授權、安裝指令寫什麼，以及裝了之後會在你的電腦上做什麼。
 

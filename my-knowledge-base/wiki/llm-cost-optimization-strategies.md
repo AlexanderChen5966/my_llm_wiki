@@ -339,3 +339,11 @@ npm exec betahi-copilot-bridge@latest -- start --port 4142 --account-type indivi
 - ⚠️ 部分工具若直接用自己的 API 金鑰，**閘道統計會少一塊**（作者提醒）
 
 相關：[[loop-engineering-6-components]]（LangSmith Sandboxes 與 durable execution，本庫既有的 LangSmith 提及）
+
+**2026-12-15 補充（來源：〈AI 寫程式工具省錢攻略！免費額度＋自帶 API Key（BYOK）與本地模型混搭實戰：免同時繳多家 20 美元月費的高效開發配置〉https://www.aiposthub.com/ai-coding-tools-byok-free-tier-cost-saving-guide-20261130/ ）**
+> ⚠️ 作者自稱「實測」但**沒附方法**；成本表（輕度 US$2–5、中度 12–20、重度 25–35／月）與補全延遲 200–400ms 視為作者估算。本節是第三層「複雜度路由」在**個人寫程式工具**上的落地版。
+- **三層分配**：Tab 補全（高頻短任務）→ 本地 Ollama FIM 模型（US$0、程式碼不出本機）；單檔問答／小修錯 → 免費額度或 Flash／Mini 級廉價模型；跨多檔重構、複雜除錯 → 才切 BYOK 旗艦模型按量計費。重度使用者的解法不是全改 API，而是**只留一套主力訂閱＋本地補全＋BYOK 備援**
+- **工具定位**：Continue（本地補全＋側欄對話分別指定模型）、Cline（自主 Agent、每步人工核准、即時顯示本次花費）、Plandex（終端機跨檔重構、累積式 Diff 沙盒）、Void（開源 Cursor 式編輯器）
+- **補全模型與硬體**：16GB 筆電用 `qwen2.5-coder:1.5b`／`starcoder2:3b`（約 1.5–2.5GB）；24–32GB Mac 用 7B 4-bit（約 5–6GB）；Continue 的 `tabAutocompleteModel` 指向 `localhost:11434`
+- **BYOK 防失血四招**：`.clineignore`／`.continueignore` 排除 `node_modules`、`dist`、lock 檔；一個小任務一個新對話（commit 後就開新的）；選支援 Prompt Caching 的供應商；Plan／Act 分離，先確認只動哪幾個檔再執行
+- 相關：[[omniroute-local-ai-gateway]]、Continue 本地模型實作見 research/ollama-continue-local-ai.md、research/continue-dev-review-2026.md

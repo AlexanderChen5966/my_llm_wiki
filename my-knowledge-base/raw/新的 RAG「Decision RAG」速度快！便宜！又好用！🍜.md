@@ -7,7 +7,7 @@ created: 2026-11-05
 description: "[](#%EF%B8%8F-%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)⚖️ 前言----------------------------------------------------------最近像 Jev 這類專門用於判斷的模型陸續出現了呢。不需要生成文章..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [11月04日](https://codelove.tw/@tony/post/q5V5Qx "2026-11-04 17:15:10")
 

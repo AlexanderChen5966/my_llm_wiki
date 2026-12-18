@@ -8,7 +8,7 @@ created: 2026-11-25
 description: "Anthropic 推出 Claude Desktop「Install as App」Beta，支援 macOS 與 Windows 一鍵將 Artifacts 打包成獨立原生視窗桌面 App。完整解析安裝步驟、權限控管、與 Electron／PWA 差異及 5 個高實用工具範本。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 許多人在 Claude 裡隨手請 AI 寫出一個報價單計算機、番茄鐘、會議紀錄整理器，或專門解析公司 CSV 報表的視覺化儀表板，剛做完時覺得驚為天人，但過了三天就再也懶得打開——因為它深埋在上週某段冗長的對話紀錄裡，要嘛得先開瀏覽器登入、翻找側邊欄歷史紀錄，要嘛在幾十個分頁中迷路。工具明明已經做出來了，卻卡在「最後一哩的啟動成本」，最後還是默默回到 Excel 或付費 SaaS。
 

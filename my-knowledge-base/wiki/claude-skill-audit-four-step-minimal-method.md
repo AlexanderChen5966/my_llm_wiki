@@ -49,3 +49,4 @@ asset_value: 60
 
 - [[claude-code-skill-scaling-hidden-costs]] — 互補視角：該篇從系統底層行為（token 預算、靜默截斷、限制模式全滅）解釋「為什麼 Skill 說明會消失」，本篇則從使用者流程角度給「該如何主動審計、決定去留」的方法論；前者說明現象與成因，後者提供對策
 - [[agent-eval-regression-testing]] — 📎 2026-11-19 新增：同作者；本篇第四步「用復跑實驗驗證」的具體做法（凍結輸入、三種填法的檢查表、一次只改一個對象）
+- [[skill-file-maintenance-practices]] — 📎 2026-12-16 新增：單一 Skill 長期使用後的規則累積與汰換（退稿庫、定期整理不覆蓋原檔）；本篇四步審計可當其整理後的驗證

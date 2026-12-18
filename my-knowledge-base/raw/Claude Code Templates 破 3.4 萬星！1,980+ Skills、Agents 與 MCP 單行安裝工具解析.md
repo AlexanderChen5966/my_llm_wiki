@@ -8,7 +8,7 @@ created: 2026-12-01
 description: "davila7/claude-code-templates 在 GitHub 突破 3.4 萬星，整合超過 1,980 個 Claude Code 技能、子代理、Hook 與 MCP 元件，支援單行 npx 安裝與合併既有設定。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 每次開啟新專案準備用 Claude Code 寫程式，你是不是也常常重複同一個動作：翻找舊專案的 `SKILL.md`、複製子代理提示詞、重新貼上 MCP 伺服器的 JSON 設定，甚至一不小心就把既有的設定檔整份蓋掉？
 

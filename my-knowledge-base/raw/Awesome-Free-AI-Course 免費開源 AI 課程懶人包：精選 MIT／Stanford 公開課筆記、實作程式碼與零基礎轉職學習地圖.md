@@ -8,7 +8,7 @@ created: 2026-11-30
 description: "精選 GitHub 熱門開源清單 Awesome-Free-AI-Course（MarcosSete/awesome-free-ai-course-notes），一次收錄 MIT、Stanford、Harvard、Princeton 官方免費 AI 講義，附上 12 週零基礎轉職學習地圖與本地 AI 輔助閱讀攻略。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 想跨足 AI 工程或系統性補強機器學習基礎的人，多半踩過同一個坑：坊間動輒三、五萬台幣的付費訓練營，教的往往只是呼叫現成 API 的表層套殼語法；滑 YouTube 或 B 站找免費教學影片，看兩集發現投影片過於簡略，遇到梯度下降或損失函數的數學推導就直接「魔法帶過」，結果面試一問底層原理當場露餡。
 

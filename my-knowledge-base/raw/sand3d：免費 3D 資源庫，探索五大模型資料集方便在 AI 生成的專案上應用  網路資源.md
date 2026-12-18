@@ -8,7 +8,7 @@ created: 2026-11-10
 description: "sand3d 不只有 Python 建模函式庫，也整理了來自 Objaverse、CAD、Articraft、NVIDIA SimReady 和 AutoMate 的 3D 模型程式資料集，並提供 Hugging Face Explorer 瀏覽。讀者可探索不同類型的 3D 物件、查看模型如何以程式組成，再依需求用 sand3d 修改或匯出。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 網站連結 [https://github.com/Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d)
 

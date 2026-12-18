@@ -8,7 +8,7 @@ created: 2026-11-19
 description: "llama.cpp CI 公開改造：用 Hugging Face Buckets 保存編譯快取，以 Jobs 增加臨時執行資源。解析工作分流、權限、費用與其他專案能借鏡的條件。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 本機 AI 專案的更新速度，往往也受測試能不能跑完影響。llama.cpp CI 的改造經驗，說明開源團隊如何處理程式碼變多、硬體測試排隊與快取空間不足的問題。
 

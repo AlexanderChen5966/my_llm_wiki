@@ -4,6 +4,7 @@ date: 2026-11-19
 tags: [ai/workflow, dev/testing, type/how-to]
 source: https://www.aiposthub.com/openai-low-resource-coding-20261020/（aiposthub／Philo〈OpenAI 低資源程式語言研究：COBOL、Fortran 與 Visual Basic 為何成為 AI 重點？〉，2026-10-20；依 OpenAI 2026-10-19 研究整理）
 source_2: https://www.aiposthub.com/codex-gpt-6-software-maintenance-workflow/（aiposthub／Philo〈OpenAI 用 Codex 清理技術債：從 Slack 線索到正式流量證據，再產生修正 PR〉，2026-10-17；資料核對日 2026-10-17）
+source_3: https://www.aiposthub.com/x-web-rewrite-ai-agents-streaming-ssr-performance/（aiposthub／Philo〈X 網頁重寫公開工程細節，5 位工程師如何用 AI 代理改善載入速度？〉，2026-11-05；依 X 官方工程文章 2026-11-04 整理）
 official_refs:
   - https://openai.com/index/low-resource-programming-languages/
   - https://github.com/openai/MultiLangBench
@@ -95,6 +96,18 @@ OpenAI 的做法（官方個案）：Astra 讀過去 PR、Slack 討論與內部�
 **Codex 清理技術債**（OpenAI 開發者部落格）：GPT-6 家族從 Slack、歷史 PR 與專案線索找維護候選，再對照正式流量證據提出小型清理 PR，由工程師審核；沒有呼叫紀錄不等於可刪，每份候選要附位置、執行證據、保留例外與回復方式。
 
 **合併判斷（2026-11-19）**：[[refactor-with-claude-code-measured-by-graph]] 是單一重構實作（以圖結構衡量、characterization test），[[ai-code-review-safeguards]] 是 AI 生成新程式碼的審查防護，都不涵蓋「搬遷看結果相同、刪除看正式流量證據」這條既有程式碼的驗證論點，故合併兩篇新建。[[gpt-6-astra-prompting-guide]] 是提示詞校正、[[codex-2026-10-feature-updates]] 是產品功能更新，主題不同只連結。
+
+## 補充資料
+
+**2026-12-16 補充（來源：aiposthub／Philo〈X 網頁重寫公開工程細節，5 位工程師如何用 AI 代理改善載入速度？〉https://www.aiposthub.com/x-web-rewrite-ai-agents-streaming-ssr-performance/ ，2026-11-05；依 X 官方工程文章 2026-11-04 整理的二手文，數字為 X 自行公布的實驗室數據，本庫未核對）**
+
+網站重寫版的「相同輸入、相同輸出」實例：5 位工程師＋AI coding agent 不到 6 個月完成第一版，把一般網頁、搜尋爬蟲、未登入頁三套服務收斂成一個應用（React、Fastify、Relay、streaming SSR）。
+
+- **先把舊站行為轉成可比對的規格，代理才可靠**：同一網址交給新舊服務，比對狀態碼、重新導向、標題、摘要、canonical、robots 規則、社群分享卡片、語言替代版本、結構化資料種類——畫面相似取代不了這項檢查。代理負責移植行為、補測試、修 CI；工程師決定架構並審每次變更
+- **約束代理的三件套**：AGENTS.md 存共用規則＋25 個以上可重用 skills＋pre-commit／pre-push 檢查攔下不合規改動
+- 🔴 **指標選錯會把改善判成退步**：新版 TTFB 反而變慢（430–560ms vs 舊版 <300ms），但慢速網路下讀者看到第一則貼文：單則貼文 21.7→1.7 秒、個人檔案 24.7→3.0 秒、首頁 24.6→14.1 秒（7 次交替、空快取、4 倍 CPU 降速）。驗收要先定義「讀者能開始閱讀」的狀態；未限速時改善幅度小很多（首頁 2.2→1.8 秒）
+- **保留退路的切換**：登入用戶逐國切換、首國分實驗組／對照組；新應用只接自己能處理的路徑，其餘由舊版回答；路由＋功能開關可把一群用戶送回舊版。先承接行為、再退役舊服務（爬蟲服務先從 2,400 縮到 1,200 個執行個體，之後才完全停用）
+- 「5 人」只限第一版；9 月底後已有 20 人以上提交程式
 
 ## 相關連結
 

@@ -7,7 +7,7 @@ created: 2026-11-10
 description: "你向你的 AI 助手要一個日期選擇器。它安裝 flatpickr、寫一個包裝元件、加上一份樣式表、設定主題覆寫，然後開始跟你解釋時區處理。四百行之後，你得到一個日期選擇器。坐在兩個座位外的資深工程師本來會這樣寫：```html<input type=\"date\">```[Pony..."
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [小編精選 - 技術文章翻譯](https://codelove.tw/@tony) · [11月09日](https://codelove.tw/@tony/post/3V2ey3 "2026-11-09 10:04:58")
 

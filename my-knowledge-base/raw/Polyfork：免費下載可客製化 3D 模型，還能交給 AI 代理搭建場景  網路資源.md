@@ -8,7 +8,7 @@ created: 2026-11-05
 description: "Polyfork 是一座面向遊戲開發、3D 網頁與 AI 創作流程的模型素材庫，提供免費低多邊形模型與主題套件。部分素材可直接調整顏色、比例或部件，再匯入 three.js、Unity、Godot、Blender 等工具；也能透過 MCP 或 API 讓 AI 代理搜尋、預覽並挑選合適的 3D 資產。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 網站連結 [https://polyfork.dev/](https://polyfork.dev/)
 

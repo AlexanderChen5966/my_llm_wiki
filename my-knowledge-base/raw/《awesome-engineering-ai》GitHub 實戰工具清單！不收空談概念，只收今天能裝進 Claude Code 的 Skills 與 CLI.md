@@ -8,7 +8,7 @@ created: 2026-12-09
 description: "GitHub 熱門清單 Lancetnik/awesome-engineering-ai 不收概念論文與行銷玩具，專收今天就能裝進 Claude Code 的 Skills、Harnesses、CLI 與本機 MCP 實戰工具。本文為你分類拆解核心工具組。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 滑過無數個「Awesome AI」GitHub 清單後，工程師最常感到的不是興奮，而是疲乏。
 

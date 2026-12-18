@@ -65,6 +65,7 @@ notebooklm download audio ./podcast.mp3
 
 - [[notebooklm-skill-research-pipeline]] — 基於 notebooklm-py 的完整自動化管線（趨勢發現 → 研究 → 發布）
 - [[agent-skills-vs-mcp]] — Claude Code Skill 與 MCP 雙模式選擇邏輯
+- [[gemini-notebook-official-mcp-claude]] — 📎 2026-12-15：Google 官方 Gemini Notebook API＋MCP（公開預覽、只管筆記本與來源、不能傳 PDF），可與本條非官方路線對照
 
 ## 補充資料：notebooklm-mcp（MCP 方案）
 

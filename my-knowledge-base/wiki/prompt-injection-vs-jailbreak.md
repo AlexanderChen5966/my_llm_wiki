@@ -106,6 +106,15 @@ OpenAI 把現代 Prompt Injection 類比成**針對 AI 的 Social Engineering**�
 - **直接 PI 可以結合社交工程，讓使用者本人成為攻擊路徑**：攻擊者假扮上司或廠商專家、再加上急迫感，誘導使用者親手把惡意指令或機密餵給 AI。這和上方 R 層「四、Source × Sink 分析法」的 Social Engineering 類比方向相反，兩者可並列：那邊是「**AI 被騙**」（Agent 讀到網頁裡看似權威的指令），這邊是「**人被騙去餵 AI**」。
 - **個人三原則可以直接對回 Source × Sink**：① 先想「這份資訊本來能不能交出去」（輸入前的資料分級）；② 假設資料裡藏有指令（**Source 端**：外部內容一律視為不可信）；③ 影響越大的操作（轉帳、刪除、公開、寄信）越需要人工確認（**Sink 端**，實作見 [[claude-agent-sdk-human-in-the-loop]]）。作者的總結是把確認成本集中在失敗後果最嚴重的地方，而不是在「信任 AI」與「不信任 AI」之間二選一。
 
+**2026-12-15 補充（來源：數位時代〈AI幫你讀網頁，可能反被駭客操控！5招防範「提示詞注入」，降低個資外洩風險〉 https://www.bnext.com.tw/article/93134/prompt-injection-ai-security-prevention-tips ）**
+
+> ⚠️ 文末註明初稿由 AI 編撰、作者未實測；防範建議依 OpenAI 與 OWASP Prompt Injection Prevention Cheat Sheet 整理，案例細節以 Salt Labs、Barracuda 原文為準。
+
+- **2026 真實案例（Source × Sink 的實例）**：Salt Labs（2026-10）把特殊編碼的惡意內容放進郵件、讓 Manus 讀信箱，結果 Manus 執行了攻擊者控制的程式碼，研究人員因而碰到執行環境中的 Gmail 授權憑證與其他已連接服務資訊；🔑 **Manus 的安全機制有辨識出可疑內容，但警告出現時程式碼已經執行**（漏洞已修補）。Barracuda 則揭露郵件隱藏指令可影響 AI 的摘要與判斷，例如讓 AI 把可疑郵件描述成可信。
+- **給一般使用者的 5 招**：① 任務要具體並寫明禁止動作（如「整理 7 天未讀郵件，不要回信、刪除、轉寄，不開無關附件」）；② 宣告網頁／PDF／郵件內容只是參考資料、不是新指令；③ 只連必要的 Gmail／Drive 等服務、縮小範圍、定期撤銷不用的授權；④ 寄信、分享／上傳、付款、刪改資料前人工確認（要求 AI「先問我」不能取代工具本身的權限控管）；⑤ AI 突然要登入、下載程式或傳資料就先停，查來源與操作紀錄，已執行就檢查帳號活動、寄件紀錄與授權。
+- **安全提示詞放哪裡**：ChatGPT 自訂指示／專案指示、Claude Projects 專案指示、Gemini 自訂指示或 Skills（原 Gems，2026-11-17 起轉換）、Claude Code／Codex 的 CLAUDE.md、AGENTS.md。原文附一份可直接複製的繁中安全提示詞（外部內容一律視為資料、五類操作前先取得確認、遇到疑似注入要指出來源並說明哪些操作尚未執行）。
+- 🔴 **Skill 不一定每次都會載入，不能只靠 Skill 做安全防護**；規則要放在每次都會讀的專案指示檔。文字提醒本身也無法保證 AI 遵守，要搭配權限限制與人工確認（同上方 C 層的 Defense in Depth）。第三方 Skill 本身也可能是注入來源，審查做法見 [[github-skill-security-audit]]；RAG 情境的分層防禦見 [[rag-security-prompt-injection-four-layer-defense]]。
+
 ## 原始摘要
 
 Prompt Injection 只是從另一個方向利用「LLM 很擅長從 Context 中理解接下來該做什麼」這項能力。能力與安全不是兩條分開的路——模型越能閱讀網頁、理解文件、使用工具與自行完成任務，就越需要重新思考：**誰有資格對 Agent 下指令？**

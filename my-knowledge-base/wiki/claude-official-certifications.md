@@ -59,6 +59,15 @@ asset_value: 65
 - **命名沿革**：2026-03 首發時通稱 CCA-F／CCAF，2026-07 上 Pearson VUE 時定案考試代碼 CCAR-F，指的是同一張
 - **官方素材**：Exam Guide（含 12 題附解析樣題＋4 組 Preparation Exercises），在認證頁免註冊即可下載
 
+**2026-12-15 補充（來源：AI Post Hub〈Anthropic FDE 學習路徑怎麼上？11 門課約 9.5 小時，8 門有公開版、3 門只在合作夥伴站〉，Philo，2026-12-12，https://www.aiposthub.com/anthropic-claude-fde-learning-path-11-courses-20261212/）**
+
+> 作者引述官方說明頁與 FAQ；本庫未回官方頁核對。720/1000、Pearson VUE、效期 12 個月與上方一致，不重複。
+
+- 🔴 **報名資格不只 CCAR-F**：官方說明頁寫明「認證考試」整體只開放給 **Claude Partner Network 成員組織的員工**，報名要用合作夥伴紀錄上的公司網域信箱——上方「其餘三張原文未說明」的缺口，依本文應視為四張都限合作夥伴（報名前仍以官方頁為準）。非成員官方建議改上公開 Claude Academy 拿完成證書
+- **Developer - Foundations**：FDE 學習路徑頁建議的下一步；考過會計入 Claude Partner Network 的合作夥伴等級；準備課程涵蓋提示詞、代理與工具使用、評測與資安，官方建議預留約 13 小時；官方 FAQ 列 **125 美元**（未扣合作夥伴等級折扣，與上表一致）
+- **往上的方向**（本文所列，與上表四張不完全對應，未核對）：Developer - Professional（代理架構、可靠性、可觀測性、評測、成本延遲與資安）、Architect - Professional，以及替客戶部署 Claude Code 的 **Claude Code 合作夥伴徽章**（8 門課約 12 小時）
+- 公司要取得考試資格與完整 FDE 路徑，官方說可到 claude.com/partners 申請加入合作夥伴網路；FDE 路徑本身見 [[anthropic-academy-courses]]
+
 ### 二、免費課程結業證書（Skilljar 平台）
 
 平台上有二十多門免費課（Claude Code in Action、Introduction to MCP、Building with the Claude API、AI Fluency 系列等），修完發**課程結業證書**。

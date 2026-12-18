@@ -8,7 +8,7 @@ created: 2026-11-13
 description: "lemo-opuscar 是什麼？與 HyperFrames 的分工、影片製作流程與素材授權。一句話做出影片的示範很吸引人，但背後可能是 AI 寫程式畫每一格，也可能是影片模型生成影像。知道製作方式，才知道下一輪能改什麼。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 一句話做出影片的示範很吸引人，但背後可能是 AI 寫程式畫每一格，也可能是影片模型生成影像。知道製作方式，才知道下一輪能改什麼。
 

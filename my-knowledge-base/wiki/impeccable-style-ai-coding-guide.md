@@ -5,6 +5,7 @@ tags: [ai/agent, ai/claude]
 source:
   - https://tools.wingzero.tw/article/sn/3915
   - https://codelove.tw/@tony/post/qJRgrq （2026-10-29 快照；Qiita 原文 jinxin4869 的中譯）
+  - https://codelove.tw/@tony/post/ayoLgx （2026-11-08；dev.to erikch 原文的中譯，2026-12-16 補充）
 type: article
 status: processed
 asset_value: 12
@@ -177,3 +178,12 @@ cp -r dist/claude-code/.claude/* ~/.claude/
 - **檢測工具誤報與漏抓**：c 被警告「文字只有 4px」實測為 32px；被說間距太小者實測足夠；大數字配小標籤版型在 a-pure／a／c 都出現卻一次都沒抓到
 - **外部通訊與 telemetry**：候選世界觀從外部 API 取得，另有 telemetry，可設環境變數 `IMPECCABLE_NO_TELEMETRY` 關閉；放進工作儲存庫前先確認
 - 年份畫廊（2022 紫色漸層／2025 奶油色＋斜體／2026 粗黑框＋硬陰影）是 Impeccable 方面的整理：避開 AI 味的努力本身會成為下一波 AI 味，所以它提供的是流程而非特定風格
+
+## 補充資料（2026-12）
+
+**2026-12-16 補充（來源：codelove.tw 小編精選轉載〈每位前端開發者都該嘗試的 2 種 Agent Skills〉，2026-11-08，https://codelove.tw/@tony/post/ayoLgx ；原文 https://dev.to/erikch/2-agent-skills-every-frontend-developer-should-try-16pl ）**——作者（AWS 員工）在 Kiro 單次實測，對象是 Claude Opus 5.5 vibe code 出來的小型貓咪計數網站；感受為作者主觀（自稱對前端設計沒有強烈偏好）。文末作者公司 Agent Toolkit for AWS 推廣與頁面廣告不收。
+- 流程與上方 v4.x 一致：`npx impeccable install` → `/impeccable init` 檢查專案、問它判斷不了的事、寫出 PRODUCT.md；請它重新設計後回了五、六種方向，作者選「貼紙書」風格，功能保留、動畫增加
+- 🔑 **讓 Impeccable 把每個方向各建在一個 Git 分支**，全部跑起來並排比較，再決定採用哪個——把 v4.x「由人選」從選擇頁的卡片推進到可執行的版本
+- 也能在 Claude Code／Cursor／Codex 以外的 agent（Kiro）使用。作者從 Skill Leaderboard（依 GitHub stars 排行）找到它：可依相容 agent 篩選，因為有些倉庫在特定 agent 上比較好裝；stars 只代表受歡迎程度，挑選仍看合不合自己的專案
+- **安裝前讀 SKILL.md 與它載入的腳本**，當成 npm 套件審查——技能在代理的權限下執行
+- 同文簡評：Ponytail 在 Kiro 以常駐規則集載入、看不到斜線指令（見 [[ponytail-lazy-senior-dev-skill]]）；Caveman 作者自己沒看到明顯節省（見 [[caveman-prompt-compression]]）；同文的 Diagram Design 補在 [[drawio-skill-editable-architecture-diagrams]]

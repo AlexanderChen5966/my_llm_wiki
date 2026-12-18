@@ -67,7 +67,6 @@ status: processed
 - copilot-notebooks.md｜4｜微軟推出 Copilot Notebooks 重大升級，挑戰 Google 的 NotebookLM.md｜委派任務與循環自動化、音訊評論／辯論模式；Frontier 預覽｜2026-11-19
 - suno-music-skills-mcp.md｜4｜用 Claude 和 Suno 生成音乐！MCP 一键集成指南.md｜第三方託管 Suno MCP 安裝；疑似 AI 生成＋平台導流，可信度低｜2026-11-19
 - claude-meetings-beta.md｜4｜Claude 開始挑戰 Office！推出 3 大 AI 辦公工具：試算表、白板和數據分析.md｜主體與 claude-whiteboards-sheets-data 重複；只有 Meetings 新資訊：以可見與會者身分加入、有外部來賓預設不加入、外部來賓中途加入會自動離開｜2026-11-19
-- gemini-notebook-interactive-sites.md｜18｜Gemini Notebook 推出互動網站生成功能：輸入「make me a site」將研究筆記變為互動網頁.md｜依來源生成互動網頁、操作狀態自動保存；共享網站上每人輸入互相隔離（含建立者）、分享需整本筆記本權限；可連 notebooklm 系列、html-as-ai-output-interface｜2026-11-19
 - ai-interactive-prototype-evidence.md｜12｜Perplexity Computer 重建 Big Boy 蒸汽機車：1,324 零件 SVG 示範，怎麼看 AI 原型？.md｜互動原型的證據邊界：零件／凸面數是作品建構資訊不是工程模型；可連 ai-threejs-game-prototype-iteration、cloud-computer-agent-delegation-handoff｜2026-11-19
 - ai-security-agent-pentagi.md｜24｜PentAGI 開源 AI 資安工具解析：授權評測、部署隔離與報告驗收.md｜軟體授權≠測試許可、停止條件要可觀察、Docker 沙盒不是全部邊界（勿交主機 Docker 控制權）、2.2 版修 CVE；可連 agent-permission-and-os-sandbox｜2026-11-19
 - partllm-3d-part-segmentation.md｜6｜PartLLM 3D 分割解析：用文字與點選找零件，模型編輯能省哪些工作.md｜文字／點選／整體三種網格分割；分割區域≠CAD 零件，先改醒目色旋轉檢查｜2026-11-19
@@ -78,13 +77,11 @@ status: processed
 - google-sheets-canvas-gemini.md｜12｜Sheets canvas 協作教學：用 Gemini 把點子變成卡片，腦力激盪如何接到行動.md｜Gemini 從資料分頁生成可回寫的互動小應用；先定欄位、投票規則與權限｜2026-12-01
 - sciencemadereadable-paper-search-mcp.md｜18｜ScienceMadeReadable 論文搜尋解析：兩億筆資料如何接上 AI，引用怎麼查.md｜OpenAlex 論文搜尋＋MCP；兩億筆紀錄≠讀過全文，引用回原文查 DOI｜2026-12-01
 - ramp-glass-enterprise-ai-workspace.md｜18｜Ramp Glass 企業 AI 工作區解析：共享知識與技能，如何讓團隊少做一次重工？.md｜企業 AI 工作區：知識連線＋共享 Skills＋多人工作階段；成效數字為廠商自述｜2026-12-01
-- scenario-blender-mcp-ai-assets.md｜18｜Scenario Blender 外掛開源：把 AI 圖片、影片與材質帶進 3D 現場.md｜AI 圖片／影片／材質直接進 Blender 場景；作者未實測（與 image-blaster-concept-to-3d 同領域，未共用檔名）｜2026-12-01
 - podcast-to-youtube-ai-workflow.md｜24｜Podcast 轉 YouTube：音檔、配圖、章節到上架檢查的 AI 工作流.md｜音檔→配圖→章節→上架檢查的 AI 工作流；文末課程業配｜2026-12-01
 - reason-network-p2p-agent-collaboration.md｜12｜Reason Network 推出：讓 Grok Bot、Claude Code 與 Codex 跨電腦協作.md｜跨電腦讓不同代理協作；篇幅短、作者未實測（與 humanlayer-team-review 同領域，未共用檔名）｜2026-12-01
 - sweety-handdraw-video-narrated-drawing.md｜18｜sweety-handdraw-video 更新 v1.4.1：把文章做成手繪講解，聲畫節奏怎麼安排？.md｜文章轉手繪講解影片、聲畫節奏安排；作者未實測｜2026-12-01
 - ai-assisted-learning-vs-progress.md｜12｜我實際上在用 AI 開發時學到的事.md｜用 AI 開發時區分「有進度」與「真的學會」的個人心得｜2026-12-01
 - ai-assisted-learning-vs-progress.md｜16｜用AI工作，如何避免只交出成果卻沒學會？用「白板測試」檢查理解與判斷.md｜白板測試檢查理解；成長斜率概念、Hashimoto 三個自問（同檔名合計 28）｜2026-12-01
-- scenario-blender-mcp-ai-assets.md｜24｜scenario-labsblender-plugin Scenario for Blender AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later..md｜官方 README：本機 MCP 127.0.0.1:9876、免憑證、可 headless、任意 Python 需另開（同檔名合計 42）｜2026-12-01
 - meta-muse-agent-monetization.md｜4｜祖克柏總算押對寶！AI助理Muse上線45天衝破千萬用戶，為何它是Meta智慧眼鏡變現關鍵？.md｜Muse 助理 45 天破千萬用戶、購物為最大用途；Meta 商業面（Muse 系列各檔名全加仍 <50）｜2026-12-01
 - strawberry-ai-browser-companions.md｜8｜Strawberry 1.0 AI 瀏覽器上線：九種工作夥伴、共享脈絡與任務額度怎麼看？.md｜AI 瀏覽器九種工作夥伴、共享脈絡與額度計價；作者未實測｜2026-12-01
 - claude-slides-code-paster.md｜8｜生成方便貼到 Claude Slides 的彩色程式.md｜作者自製工具：產生可貼進 Claude Slides 的語法上色程式碼｜2026-12-01
@@ -97,5 +94,24 @@ status: processed
 - wabi-shared-ai-assistant-group-chat.md｜4｜Wabi 2.0 是什麼？把群組聊天變成可操作工具，朋友出遊也能一起用 AI 助理.md｜群組聊天＋AI 助理依任務生成介面；消費型產品｜2026-12-01
 - python-certifi-emudhra-ca-revocation.md｜18｜Python 憑證事件更新：pip、certifi、uv 怎麼修，為何只更新系統還不夠？.md｜pip 內附獨立 certifi、虛擬環境／容器要逐一盤點更新；開發環境供應鏈安全｜2026-12-09
 - seven-day-delivery-scope-prompt.md｜12｜專案卡住怎麼辦？七天交付計畫 Prompt 與刪減範圍教學.md｜停滯專案用七天交付計畫刪減範圍；可連 ideas/ai-task-decomposition-prompt-template｜2026-12-09
+- ag-ui-agent-frontend-protocol.md｜24｜ag-ui-protocolag-ui 開源代理前端協議教學：用標準事件流把 AI 代理接進網頁與 App 介面.md｜代理與前端的事件流標準（1.0 版 31 種事件／8 家族、SSE／Protobuf 傳輸解耦）；作者未實測；建條目時連 a2a-agent-protocol-implementation、generative-ui-a2ui-open-intelligent-ui 組成 MCP／A2A／AG-UI 協議三角｜2026-12-15
+- ai-era-41-startup-opportunities.md｜4｜AI 時代的 41 個創業機會：從人際連結到 Agent 基礎設施  教學與資訊.md｜改寫 Greg Isenberg 貼文的創業方向清單；只有 Agent 基礎設施段（支出管理、權限／撤銷）與代理治理相關｜2026-12-15
+- ai-assisted-learning-vs-progress.md｜12｜AI幫你交出漂亮作業，卻沒留下多少經驗！91APP產品長教學生用AI長出判斷力.md｜「交出的作業 vs 留下的經驗」、用追問檢驗判斷、企業重新設計新人任務；文末夾無關業配（同檔名合計 40）｜2026-12-15
+- assistant-ui-react-ai-chat-framework.md｜18｜assistant-ui 是什麼？GitHub 破萬星開源 React AI 對話介面框架教學：10 分鐘打造支援串流、工具呼叫與人機協作的 ChatGPT 級前端.md｜React AI 對話元件框架（串流、工具呼叫、人工核准卡片）；API 名稱可能隨 AI SDK 改版過時；與 ag-ui-agent-frontend-protocol 層次不同（元件框架 vs 事件流協議），建條目時互連｜2026-12-15
+- rust-agent-skills-beautifulrust-vs-rust-skills.md｜18｜AI 寫 Rust 只會加 .clone()？BeautifulRust 與 Rust Skills 怎麼選.md｜領域規範寫成 SKILL.md 的兩條路線（風格＋lint vs 三層追問）；Claude Code 不讀 .agents/skills/；自測數字單次跑、Claude 評分｜2026-12-15
+- blinko-ai-card-notes-local-rag.md｜12｜Blinko 是什麼？GitHub 破 1.8 萬星開源 AI 卡片筆記神器：專為碎片靈感設計、內建 RAG 語意檢索與本地模型支援.md｜短卡片即 RAG 分塊、pgvector 映像、換 embedding 要重建索引；疑似批量產生（Ollama 埠號寫錯）｜2026-12-15
+- browser-harness-cdp-skill-shell.md｜18｜browser-usebrowser-harness 開源網頁技能外殼教學：用 Markdown 指令讓代理安全操作複雜網站.md｜唯讀核心＋代理可寫 helper、SKILL.md 紀律、勿接管已登入設定檔；官方評測 token 成本 Harness 2.1M vs Playwright MCP 4.4M｜2026-12-15
+- canva-cora-ai-creative-partner.md｜12｜Canva Cora 是什麼？免費版也能用的 AI 創作夥伴，一句話做完整套行銷素材怎麼用.md｜Canva 單一代理、原生理解設計格式；整理自官方新聞稿，未實測｜2026-12-15
+- canva-cora-ai-creative-partner.md｜4｜Canva 推出「AI 關閉開關（AI Off Switch）」實戰教學！一鍵過濾 AI 模板卻保留去背與 Magic Grab 神器設定指南.md｜傳聞可分項關閉生成式 AI；無官方來源、路徑像推測（同檔名合計 16）｜2026-12-15
+- chatgpt-projects-and-tasks-guide.md｜12｜ChatGPT Projects 免寫程式辦公實戰：把合約、SOP 與歷史簡報整理成專屬專案大腦的 5 個高效率模板.md｜Projects 當專案大腦的 5 個模板、Project vs Custom GPT 選用；檔案上限數字無出處（姊妹文 Tasks 已補進 research/chatgpt-scheduled-task-diff-prompt）｜2026-12-15
+- ai-service-identity-verification.md｜4｜「Claude 影片剪輯」是官方功能嗎？Pause 案例教你查服務身分與產品關係.md｜名稱掛 Claude 的第三方服務，查經營者與產品關係再授權；媒體識讀型短文｜2026-12-15
+- awesome-agent-tool-lists.md｜2｜《awesome-ai-agent-stack》GitHub 懶人包！收錄 6,000+ 開源 AI 代理工具，按寫碼、MCP、記憶層與 Star 數分級.md｜代理工具目錄懶人包，全文未點名任何具體工具，只有分層與 Star 數判讀泛論（同作者 awesome-engineering-ai 已補進 github-skill-security-audit）｜2026-12-15
+- chatgpt-voice-kids-english-play-prompt.md｜8｜想讓孩子對英文有好感？我寫了一份ChatGPT語音陪玩指示，不考試也不糾正.md｜親子英文語音陪玩的 Project 指示；可借鏡的只有「指示分段＋切換指令（家長模式／開始陪玩／家長總結）」寫法；無成效數據、文末業配｜2026-12-16
+- together-compiler-continuous-inference-optimization.md｜12｜Together Compiler 推出持續推理最佳化，AI 代理如何依流量改寫執行方式？.md｜推理服務端依實際流量持續改寫執行方式；二手整理官方研究文，數字官方自報且分母不同不可混用｜2026-12-16
+- sakutto-local-browser-translation.md｜4｜Sakutto 免費開源 AI 翻譯擴充功能，透過瀏覽器本地 LLM 模型運行、免註冊、免 API.md｜瀏覽器內跑本地 LLM 的翻譯擴充；消費端工具介紹；可連 ideas/sakana-translate（目標只在 ideas/ 故不補）、wiki/local-llm-deployment-overview｜2026-12-16
+- claude-artifacts-travel-itinerary-site.md｜12｜用Claude一次整理出國行程！免費版製作旅遊網站，航班、地圖、記帳全都有.md｜Claude Artifacts 生活應用；可借鏡「先提規格讓我確認」「先用標『範例』的假資料測版面」；免費版資料存瀏覽器本機、不能分享；可連 claude-code-artifacts-publish-update-share-guide、trek-self-hosted-travel-planner｜2026-12-16
+- google-ai-pro-subscription-tools.md｜8｜買了Google AI Pro只會用Gemini聊天？這8種隱藏AI工具，幫你把訂閱費用好用滿.md｜Google AI Pro 權益盤點；Flow 與 Antigravity 共用 AI 點數（Pro 每月 1,000＋每日 50、不累積）；文末大段無關業配｜2026-12-16
+- ai-ebook-saas-getebook-case.md｜8｜把手動工作做成 AI 工具：AI 電子書生成服務的產品與變現案例  教學與資訊.md｜AI 產品變現案例；選題判準「重複手動、步驟固定、結果容易檢查」；營收數字二手未核實；可與 ai-era-41-startup-opportunities（4）同組，合計 12｜2026-12-16
+- llamacpp-ci-huggingface-buckets-jobs.md｜24｜llama.cpp CI 改造公開：用 Hugging Face Buckets 與 Jobs 解開測試塞車.md｜CI 擴容順序：依 diff 分流、main 上傳快取 PR 只讀、快取失敗退回正常編譯、先量再加資源；不受信 PR 與發布 secrets 分開；可對照公司 GitLab CI｜2026-12-16
 
 > 第 1–5 批（2026-11-05）的分類檔已隨暫存區清除，上列該批素材的 wiki_filename 是 2026-11-19 補建清單時依報告重新指定的。

@@ -8,7 +8,7 @@ created: 2026-11-19
 description: "訂閱Google AI Pro後，除了Gemini還能用哪些工具？整理8大AI工具的功能與使用教學，涵蓋資料研究、文件處理、影片生成及網站製作。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![](https://pk-img.learnin.tw/prod/photos/2026-09/img-1790646651-30210.gif)](https://edm.bnext.com.tw/martech-trends/?utm_source=web_bn&utm_medium=logo_banner&utm_campaign=2026_martech&utm_content=175754&utm_term=channel_all)
 

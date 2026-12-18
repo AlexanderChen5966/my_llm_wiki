@@ -8,7 +8,7 @@ created: 2026-11-11
 description: "動態提示詞資源怎麼選？OneShotPrompts 與 Motion Library 的用法與限制。知道「想讓文字動起來」，和能清楚描述動作，是兩個階段。動態提示詞庫能補上語彙，但複製之後仍要決定時間、配色和輸出格式。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 知道「想讓文字動起來」，和能清楚描述動作，是兩個階段。動態提示詞庫能補上語彙，但複製之後仍要決定時間、配色和輸出格式。
 

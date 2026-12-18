@@ -8,7 +8,7 @@ created: 2026-12-01
 description: "blender-skills 是一套開源 Blender Agent Skills，將建模、材質、Rigging、動畫、匯出與品質檢查等流程整理成 AI 代理可參照的專業工作指引。搭配支援的程式開發代理與 Blender，協助把自然語言需求轉化為更具體、可重複的 3D 製作步驟。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 網站連結 [https://github.com/EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)
 

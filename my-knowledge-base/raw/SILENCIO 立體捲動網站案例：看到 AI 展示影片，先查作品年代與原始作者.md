@@ -8,7 +8,7 @@ created: 2026-11-11
 description: "SILENCIO 立體捲動網站案例。看到一段立體商品隨捲動轉換的網站影片，貼文說是 Claude Code 做的，就能直接拿來證明模型能力嗎？先查畫面裡的品牌與作品年代，答案可能會改變。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 看到一段立體商品隨捲動轉換的網站影片，貼文說是 Claude Code 做的，就能直接拿來證明模型能力嗎？先查畫面裡的品牌與作品年代，答案可能會改變。
 

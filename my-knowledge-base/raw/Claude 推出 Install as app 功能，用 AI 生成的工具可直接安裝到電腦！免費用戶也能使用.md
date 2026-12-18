@@ -8,7 +8,7 @@ created: 2026-11-26
 description: "隨著 AI 寫程式越來越厲害，雖然之前就能猜到，軟體商未來很可能會變得越來越難存活，尤其是當 Claude、OpenAI 等 AI 公司也加入這戰場，但沒想到速度似乎越來越快。既 Claude 進軍 Office 市場後，稍早又發表一個全新的殺手級功能「Install as app」，可以把在 Claude 上製作出的 Artifacts 工具，直接裝成 Mac、Windows 應用程式，有自己的圖示、自己的視窗，使用方式就跟一般軟體一樣。而且不只是換個視窗而已，裝好的 App 還能發通知、放進選單列，給它權限的話，甚至能讀寫電腦裡的檔案。更重要的是，這項功能也開放給免費用戶，目前正逐步開放中。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 隨著 AI 寫程式越來越厲害，雖然之前就能猜到，軟體商未來很可能會變得越來越難存活，尤其是當 Claude、OpenAI 等 AI 公司也加入這戰場，但沒想到速度似乎越來越快。既 Claude 進軍 Office 市場後，稍早又發表一個全新的殺手級功能「Install as app」，可以把在 Claude 上製作出的 Artifacts 工具，直接裝成 Mac、Windows 應用程式，有自己的圖示、自己的視窗，使用方式就跟一般軟體一樣。
 

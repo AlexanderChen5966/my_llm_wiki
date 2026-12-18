@@ -48,6 +48,14 @@ drawio-skill（Agents365-ai 開源專案）把自然語言、程式碼、基礎�
 
 aiposthub（作者 Philo）2026-10-05 文章，整理官方 GitHub 文件並以「課程網站」為假設情境示意，無實測、無價格。
 
+## 補充資料
+
+**2026-12-16 補充（來源：codelove.tw 小編精選轉載〈每位前端開發者都該嘗試的 2 種 Agent Skills〉，2026-11-08，https://codelove.tw/@tony/post/ayoLgx ；原文 dev.to erikch）**——同類的另一個圖表 skill：Diagram Design（https://github.com/cathrynlavery/diagram-design ），作者在 Kiro 單次實測：
+- 安裝 `npx skills add cathrynlavery/diagram-design`；輸出**獨立的 HTML＋SVG 檔**，支援 45 種圖表（架構、流程到雷達、維恩圖）
+- 作者對一個沒有後端的小網站不指定題目，它自己選畫訪客流程（點擊 → 動作 → 數值 → 衍生統計），連 `localStorage` 讀寫路徑都畫出來，並沿用網站的粉紅配色
+- 作者建議：**接手幾乎沒文件的 codebase，先叫它畫幾張圖再讀程式**——本條 T 的提醒同樣適用，圖畫得好看不代表連線正確，要回程式碼對照
+- 與 drawio-skill 的差別：Diagram Design 出的是一次性呈現用的 HTML／SVG，drawio-skill 出可再編輯、可增量更新的 `.drawio`；要長期維護的圖選後者
+
 ## 相關連結
 
 - [[ai-architecture-diagram-tool-vs-instruction-comparison]] — 互補：5 種方式（含 draw.io MCP／外掛）實測，結論「指示明確度＞工具」；本條是無實測工具導覽，宜對照閱讀

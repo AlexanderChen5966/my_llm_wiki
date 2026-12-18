@@ -118,6 +118,16 @@ ponytail 是一個跨 CLI 的 Agent Skill，核心是一個六梯級決策樹，
 
 **開發流程整合建議**（對應三模式開發流程，詳見 research/dev-workflow-optimization-tools）：不直接照裝，**讓 AI 把六梯級規則改寫進自己的 CLAUDE.md**（避免「AI 變笨/失去創意」副作用），可只取前四梯級；多 Agent 環境則放進共讀的 AGENTS.md 讓所有實作 agent 一致遵循。
 
+## 補充資料
+
+**2026-12-16 補充（來源：codelove 小編譯〈Ponytail：讓你的代理少寫程式碼的 AI 編碼技能〉https://codelove.tw/@tony/post/3V2ey3 ，2026-11-09；原文 https://dev.to/arshtechpro/ponytail-the-ai-coding-skill-that-makes-your-agent-write-less-code-29l3 ；轉述官方基準 benchmarks/results/2026-06-18-agentic.md，原作者未自行實測）**
+
+- **階梯已改為 7 階**：在 YAGNI 之後多了「**這個程式庫裡已經有了嗎？→ 重用，不要重寫**」，其餘依序為標準函式庫 → 原生平台 → 已安裝相依 → 一行 → 最小實作。規則也要求代理**先讀懂變更碰到的程式碼、追蹤實際流程，才選階梯**（「對解法懶，不要對讀程式碼懶」）。正文「六梯級」是舊版
+- **issue #126 後重做的 agentic 基準**（對無 skill 基準）：ponytail LOC -54%／token -22%／成本 -20%／時間 -27%／安全 100%；caveman -20%／+7%／+3%／+2%／100%；「YAGNI＋一行式」提示詞 -33%／-14%／-21%／-30%／**95%**。⚠️ 正文「yagni-one-liner 僅 83%」出自另一輪（Haiku、12 項任務），兩組數字口徑不同、並列不取代
+- **安全差距的具體案例**：路徑合併任務，一行提示詞寫最少（6 行）但 **1/4 次執行讓 `../../` 逃出目錄**；ponytail 約 9.5 行、4/4 通過，多的三行就是穿越檢查
+- **收益集中在有過度建置陷阱的前端元件**：日期選擇器 404→23、顏色選擇器 287→23、檔案拖放 251→95、多步驟精靈 571→312；後端 CRUD 幾乎沒差（依標題搜尋 44→44、匯出 CSV 36→33）。-54% 是兩類的平均，應讀成「有時很驚人、有時完全沒差」
+- **官方自陳限制**：只測一個模型、n=4、安全只是底線不是證明；曾發現 `SessionStart` hook 也在基準組觸發、讓 ponytail 在對照組生效的汙染 bug 並公開。只有指令提示的適配器（Cursor、Windsurf、Cline、Copilot Chat、Kiro）拿得到常駐規則但沒有斜線指令；Codex 安裝第二步為 `codex plugin add ponytail@ponytail`
+
 ## 相關連結
 
 - [[addyosmani-engineering-skills]] — Addy Osmani 的工程師 Skills 也強調「隱性直覺→顯性規則」，與 ponytail 理念互補

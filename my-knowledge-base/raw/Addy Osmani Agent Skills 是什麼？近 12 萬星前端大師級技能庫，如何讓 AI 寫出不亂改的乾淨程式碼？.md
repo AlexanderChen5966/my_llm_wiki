@@ -8,7 +8,7 @@ created: 2026-11-20
 description: "Addy Osmani Agent Skills 是什麼？前 Google Chrome 團隊技術領袖開源的 MIT 技能庫在 GitHub 突破 11.9 萬星，將網頁效能、測試與重構紀律寫成跨代理通用規格。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 叫 AI 幫忙修一個按鈕樣式，結果它順手把整個共用元件重寫了一遍、刪掉原本的錯誤處理，還引進三個沒必要的第三方套件。這種「改一個地方、壞三個地方」的開發亂象，幾乎是每個前端與全端工程師都遇過的日常痛點。
 

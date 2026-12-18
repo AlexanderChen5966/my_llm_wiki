@@ -67,3 +67,4 @@ asset_value: 64
 - [[synthesis-llm-cost-routing]] — 多工具分工的本質是任務路由（弱規劃者+強執行者）
 - [[claude-personal-data-dashboard-case-study]] — Claude 把資料寫成互動式產出的另一案例
 - [[karpathy-knowledge-base-method]] — 人策展 / AI 整理的分工哲學
+- [[gemini-notebook-official-mcp-claude]] — 📎 2026-12-15：Gemini Notebook 官方 MCP 接 Claude（反方向：Claude 分析寫回筆記本 → Gemini 挑毛病／做互動網站）

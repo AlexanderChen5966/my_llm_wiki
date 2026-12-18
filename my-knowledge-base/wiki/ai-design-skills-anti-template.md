@@ -7,6 +7,7 @@ source_2: https://www.aiposthub.com/huashu-design-3-style-ledger-reference-board
 source_3: https://www.aiposthub.com/ling-ui-design-skill-ming-image-visual-directions/（aiposthub／Philo〈Ling UI Design Skill 是什麼？先比較四種視覺方向，再讓 AI 寫介面〉，2026-10-05）
 source_4: https://tools.wingzero.tw/articles/4148（赤紅翼零〈GradientDeck UI：搜尋設計靈感並複製 DESIGN.md，讓 AI 產出的介面更有方向〉，2026-11-04）
 source_5: https://tools.wingzero.tw/articles/4077（赤紅翼零〈Jakub Krehel Skills：開源 AI Skills 助你檢視與優化 UI〉，2026-09-24）
+source_6: https://www.aiposthub.com/tobi-app-designer-skill/（aiposthub／Philo〈Tobi App Designer Skill 是什麼？先做三個方向，免費版與 Pro 怎麼選〉，2026-11-11；補充資料，作者未購買、未安裝）
 official_refs:
   - https://github.com/Nutlope/hallmark（經 aiposthub 轉述，本庫未核對）
   - https://raw.githubusercontent.com/inclusionAI/ling-cookbook/main/resources/recommended-skills/ling-ui-design/SKILL.md（經 aiposthub 轉述，本庫未核對）
@@ -101,6 +102,14 @@ AI 能很快生出一頁網站，但打開幾個成品，常是相似的大標�
 - **Huashu Design 3.0 篇（30）**：六候選選三、參考板先截圖、外觀帳本、設計體檢、簡報／原型／動畫分別驗收、依賴與素材權利；10-23 公開介紹 vs GitHub 標籤 10-17 是兩個不同記錄
 - **Ling UI 篇（30）**：Ming-Image-0.1-Design 生成四種方向設計稿，圖像模型／技能／程式代理三層分工；設計稿不是可用介面
 - **GradientDeck UI 篇（30）**：真實網站設計參考庫，一鍵複製 DESIGN.md，免費免帳號
+
+## 補充資料
+
+**2026-12-16 補充（來源：aiposthub〈Tobi App Designer Skill 是什麼？先做三個方向，免費版與 Pro 怎麼選〉，Philo，2026-11-11，https://www.aiposthub.com/tobi-app-designer-skill/）**——🔴 作者**未購買、未安裝**，依作者公開頁面整理，內容接近產品介紹；本庫未回官方頁核對。同屬「先比方向再寫介面」，補 App 情境的做法：
+- **先定一個具體概念，再出三個方向**：Tobi 的 Claude Code 設計 Skill App Designer 要求先給具體概念（例：跑步 App 從「跑道」出發），概念決定字體、顏色與動態，比先挑流行配色更說得出設計理由；接著為主要畫面出三個方向，每頁**渲染成 iPhone 尺寸檢查**
+- 驗收：**固定同一個產品、同一份內容**保存三個方向，請 AI 各自說明字體、色彩、版面怎麼幫主要任務，再用手機尺寸操作；補**空資料、錯誤、長文字、付費條件**狀態，付費頁要看清價格、訂閱週期、取消條件
+- 🔑 **模型自評分不能取代看畫面**：即使 Skill 內建批評者評分，評分仍是模型意見，要對回實際畫面與行為（與本條 R 層「檢查通過是看過瀏覽器還是只讀了程式」同一提醒）；三張只是換顏色的方案學不到什麼（呼應 T 第 1 點）
+- 版本差異（作者頁，2026-11-11）：免費版以 Email 索取（附訂閱文案）；Pro 一次性 €5，加 Android、動態展示、文案、引導與付費頁、商店素材——售價與交付物以購買頁為準，別把 Pro 功能當成免費版已含
 
 ## 相關連結
 

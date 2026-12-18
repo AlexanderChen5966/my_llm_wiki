@@ -8,7 +8,7 @@ created: 2026-11-30
 description: "assistant-ui 是什麼？GitHub 破萬星 MIT 開源 React／Next.js AI 對話前端框架完整教學！10 分鐘串接 Vercel AI SDK、LangGraph 與 MCP 工具卡片，輕鬆打造企業級 AI 助理介面。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 幾乎每一家台灣軟體公司與新創團隊在開發內部 AI 助理或商業產品時，都踩過同一個看似簡單卻極度消耗工時的坑：後端串接大模型 API、RAG 檢索與工具呼叫明明兩天就寫完了，結果前端工程師光是刻一個「像 ChatGPT 一樣順滑的對話視窗」，竟然得花上兩三週還修不完 Bug。
 

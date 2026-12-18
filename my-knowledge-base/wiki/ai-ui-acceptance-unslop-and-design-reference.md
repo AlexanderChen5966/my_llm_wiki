@@ -9,6 +9,11 @@ source_4: https://www.aiposthub.com/fable-52-ui-component-inventory/（aiposthub
 source_5: https://tools.wingzero.tw/articles/4075（wingzero／赤紅翼零〈Recent：做網站沒靈感？這座設計資料庫把近期好作品都整理好了〉，2026-09-21；補充資料）
 source_6: https://www.aiposthub.com/transitions-dev-ui-skeleton-agent-design/（aiposthub／Philo〈Transitions.dev 骨架動畫教學：讓 AI 生成介面有清楚節奏，也保留可用性〉，2026-10-14；補充資料）
 source_7: https://www.aiposthub.com/ai-creative-scrolltide-guide/（aiposthub／Philo〈Scrolltide 教學：把動態首頁參考變成 AI 看得懂的設計需求〉，2026-10-25；補充資料，作者未實作、有推介關係）
+source_8: https://www.aiposthub.com/frontend-design-skill-checklist/（aiposthub／Philo〈frontend-design 官方技能怎麼用？把五種模板感改成可檢查的設計需求〉，2026-11-11；補充資料）
+source_9: https://www.aiposthub.com/silencio-3d-website-attribution/（aiposthub／Philo〈SILENCIO 立體捲動網站案例：看到 AI 展示影片，先查作品年代與原始作者〉，2026-11-11；補充資料，主體在 [[opus-5-5-video-case-libraries]]）
+source_10: https://www.aiposthub.com/ui-component-names-behavior/（aiposthub／Philo〈UI 元件名稱教學：下拉選單、抽屜、載入與手勢，怎麼寫成 AI 看得懂的需求？〉，2026-11-11；補充資料）
+source_11: https://www.aiposthub.com/five-web-effects-ai-prompts/（aiposthub／Philo〈五種網頁效果名稱教學：毛玻璃、視差、輪播、跑馬燈與新粗野主義〉，2026-11-12；補充資料）
+source_12: https://www.aiposthub.com/uiverse-galaxy-components/（aiposthub／Philo〈Uiverse Galaxy 元件庫教學：網站與 GitHub 快照怎麼選，複製前要看哪些授權〉，2026-11-11；補充資料）
 official_refs:
   - https://github.com/heydamir/unslop
   - https://component.gallery/
@@ -174,6 +179,28 @@ AI 說完成後先測：最主要操作 → 空資料 → 長文字 → 取消�
 - **先把首頁縮成一個訊息＋一個動作**，挑參考前填內容表：目標訪客／首頁主標／主圖（已取得使用權）／主要動作／支持資訊——這張表決定動態不能遮住什麼。🔴 **別讓 AI 生成不存在的客戶評價、品牌合作或交付數字**，進了漂亮模板更容易被當成事實
 - 動態規則要寫「觸發條件＋開始／結束狀態」（停在哪、標題是否仍可見、能否往回捲），並限定「只採參考中的圖片進場關係，不複製品牌、文案與作品」；已有網站加「只改首頁主視覺，保留導覽、網址與其他章節」
 - **首頁五情境驗收**（通過條件／失敗先改什麼）：第一次打開（讀得到服務與下一步）、**手機直向**（文字完整、按鈕沒被擠出）、**往下捲再回來**（內容沒消失或卡住）、**偏好減少動態**（資訊完整、無大幅持續移動）、**鍵盤操作**（找得到並能啟動主要連結）；捲動不能是讀到價格／聯絡方式的唯一途徑
+
+**2026-12-16 補充（來源：aiposthub〈frontend-design 官方技能怎麼用？把五種模板感改成可檢查的設計需求〉，Philo，2026-11-11，https://www.aiposthub.com/frontend-design-skill-checklist/）**——解讀 Anthropic 官方 anthropics/skills 的 frontend-design SKILL.md（作者讀的是 2026-11-11 版本），非實測，本庫未回官方文件核對：
+- 官方流程：先懂**主題、讀者、用途**（玩具網站和金融分析工作台的資訊密度、語氣、互動都不同）→ 設計計畫（把顏色、字體、版面、原則寫成一套小規則）→ 對照需求，確認不是在重複預設外觀 → 製作 → 自我檢查；客戶已指定視覺方向時以需求為準
+- 🔑 **五種模板感特徵與檢查問句**：暖米色＋強對比襯線字＋陶土色（符合品牌與內容嗎？）／近黑底＋鮮綠或鮮紅（讀者任務需要這麼強的反差嗎？）／細線＋密集報紙欄位（手機閱讀與層級清楚嗎？）／同樣圓角陰影漸層的卡片（不同資訊被切成同樣重量了嗎？）／全大寫標籤＋裝飾性中點與箭頭（這些標記幫人理解了嗎？）
+- 不是禁令：問題在「不分主題地出現」，清到零不等於變好，既有品牌就是米色也不必換——與 [[impeccable-style-ai-coding-guide]] craft-floor「定番非禁令」同一立場；也和 unslop 換名測試互補（一個查特徵，一個查是否屬於這個產品）
+- 交給 AI：先給真實內容與主要動作（例：「讓店家查今日訂單與處理退款」），要兩個有差異的方向並說明各自怎麼幫這個任務；用**局部修改**（保留資料與既有互動、確認計畫後再改），才看得出改善來自哪裡；驗收照走手機、鍵盤焦點、空資料、錯誤提示
+- 收尾問法：請 AI 解釋最醒目的顏色、字體、版面各在幫誰完成什麼，說不出理由的就是下一輪修改點（官方技能在清單中的位置見 [[anthropic-official-17-skills]]，其他驗收工具見 [[ai-design-skills-anti-template]]）
+
+**2026-12-16 補充（來源：aiposthub〈SILENCIO 立體捲動網站案例：看到 AI 展示影片，先查作品年代與原始作者〉，Philo，2026-11-11，https://www.aiposthub.com/silencio-3d-website-attribution/）**——主體（歸因查核）在 [[opus-5-5-video-case-libraries]]，這裡只補第 5 節沒寫的一點：借動態網站參考時，**先拆故事再寫需求**——使用者在逛什麼、捲動時為什麼換場、最後一個畫面怎麼變成聯絡入口，看清每個互動對品牌目的的作用；接著用自己的內容寫一個小場景（例：三項服務各對應一個物件），整理成需求清單，再請 AI 做最小原型測閱讀、捲動與手機操作。
+
+**2026-12-16 補充（來源：aiposthub〈UI 元件名稱教學：下拉選單、抽屜、載入與手勢，怎麼寫成 AI 看得懂的需求？〉，Philo，2026-11-11，https://www.aiposthub.com/ui-component-names-behavior/ ；〈五種網頁效果名稱教學：毛玻璃、視差、輪播、跑馬燈與新粗野主義〉，Philo，2026-11-12，https://www.aiposthub.com/five-web-effects-ai-prompts/）**——同系列兩篇教學文，作者整理、**未實測**（提示詞範本作者明言未替所有網站測試）；共同立場：**名稱只是共同詞彙，後面要接行為條件才能驗收**。補第 2 節「彈窗四種」以外的歧義：
+- **「下拉選單」至少三種**：Select（從固定選項選一個值，選完欄位顯示結果）／Dropdown menu（執行分享、刪除等動作，點後清單關閉）／Combobox（輸入文字篩選，選中後填入欄位）——把搜尋需求交給純選單會少一個輸入入口
+- **「加個 loading」至少三種**：Spinner（旋轉等待）／Skeleton（內容輪廓）／進度條（已完成多少）；🔴 **系統不知道完成比例就別顯示像真實進度的百分比**（與 transitions.dev 補充「無法估時別顯示精確倒數」一致）。Drawer 通常從邊緣進入、Sheet 常指覆蓋部分畫面的面板；手機底部面板要直接寫「從底部開啟、能否拖曳、背景可否操作」；長按手勢要指定是貼物件選單還是底部動作表
+- 🔑 **每個互動補五項：名稱、觸發、位置、關閉、鍵盤**（範例：「點頭像後在頭像右下方開啟 Dropdown menu，列帳號設定與登出；點其他位置或按 Escape 關閉；不遮整頁；鍵盤可選擇」）；Accordion 一次開一項或多項、名稱本身不決定。專案固定一套名稱，別名以行為規格消歧；已有元件先沿用
+- **五種效果名稱各要補的條件**：毛玻璃 Glassmorphism（文字對比、模糊範圍、背景內容；NN/g：玻璃感不代表每種背景上字都清楚）／視差 Parallax（哪一層移動、距離、手機處理；寫明移動的是背景圖，免得正文也追著捲）／輪播 Carousel（自動或手動、上下張、暫停）／跑馬燈 Marquee（方向、速度、停止、減少動態版本；🔴 MDN 不建議舊 `<marquee>` 元素，要用現代 CSS 動畫）／新粗野主義 Neobrutalism（套用範圍、字體色彩範圍；粗框不能取代操作回饋）
+- 提示詞寫法「**區塊＋效果＋保留內容＋操作條件**」，一次只套一種效果、明寫「文字不改」並在交件時比對文字；自行移動的內容要給使用者控制（W3C APG 輪播模式：旋轉控制、鍵盤操作、可存取名稱，不能只留沒說明的小圓點）；驗收用手機寬度看文字裁切、控制鈕可點、停止動畫後資訊完整，毛玻璃要換不同背景測（風格表另見 [[ai-web-design-system-guide]]）
+
+**2026-12-16 補充（來源：aiposthub〈Uiverse Galaxy 元件庫教學：網站與 GitHub 快照怎麼選，複製前要看哪些授權〉，Philo，2026-11-11，https://www.aiposthub.com/uiverse-galaxy-components/）**——教學文、未實測；補第 5 節「先說要借什麼」在**接入現成元件**時的做法：
+- Uiverse 網站（uiverse.io）適合挑效果，GitHub Galaxy 倉庫（uiverse-io/galaxy）適合讀程式與版本紀錄；🔴 **兩者不一定同步**，倉庫內容以自己的 commit 時間為準，比較時找同一個元件對照程式與作者
+- 複製前檢查：HTML／CSS 還是框架語法、是否依賴字體／圖片／外部套件；讀 README 與授權、**保留原作者**；元件夾帶的品牌、圖片、字型各依其條件；整庫放進產品前另看再散布條件
+- 交給 AI：「**只借用這個互動與結構，顏色和字體沿用目前專案**」；請 AI 列出新增的選擇器與依賴，確認全域 CSS 只作用在目標元件、沒被既有規則蓋掉
+- 驗收：手機（只在滑鼠移入才顯示文字的按鈕，手機看不到）、鍵盤、減少動態；換成**繁體中文長按鈕名稱**測尺寸與換行；一次只接一個元件（按鈕、開關或載入狀態擇一），測完再擴充
 
 ## 相關連結
 

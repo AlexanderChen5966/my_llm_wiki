@@ -299,6 +299,7 @@ client = TypeSafeClient(model="jev-1.13.0")   # 固定版本
 - [[decision-model-ecosystem]] — 決策模型生態總綱：Jev／Laya／Decisions API 比較、`/v1/systemone` 時間線（2026-10-08 補）
 - [[laya-open-source-decision-model]] — 自架替代：laya-serve 相容端點與移植差異（2026-10-08 補）
 - [[agent-skill-design-patterns]] — Skill 路由型；GodsBoy/jev-agent-skill-router 三出口（2026-10-08 補）
+- [[decision-rag-hierarchical-jev-retrieval]] — 同作者 kikuziro 系列第三篇：Jev 逐層下探階層的 DecisionRAG，對照向量＋Rerank 實測 Hit@1 0.91 vs 0.72、成本約一半（2026-12-16 補）
 
 ## 原始摘要
 

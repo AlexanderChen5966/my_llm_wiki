@@ -184,3 +184,10 @@ Agent Skill 最核心的改變：替提示詞加上「說明（Description）」
 - 第三次執行：10 分鐘，越做越順
 
 **本質**：你的 AI 助手不再是每次重開機就失憶的金魚，而是能不斷累積專案經驗、跟著你一起進化的超級員工。
+
+**2026-12-15 補充（來源：〈Agent Skills（SKILL.md）標準是什麼？一次寫好規則，用 npx skills 跨 Claude Code、Cursor 與 Gemini CLI 共用〉https://www.aiposthub.com/agent-skills-standard-npx-skills/ ）**
+> ⚠️ 整理型介紹、作者未實測；星數為文章引用快照，未核對。開放標準的治理現況（2026-10-22 名稱與網域捐給 AAIF）見 [[agent-plugins-open-standard]]。
+- **跨工具安裝**：社群慣用 `npx skills add <owner>/<repo>`，把技能拉進 `.agents/skills/` 或各代理指定目錄（需 Node.js）；文中列支援工具含 Claude Code、Cursor、Codex、Gemini CLI、Antigravity
+- **快照**：`anthropics/skills` 約 197,525 星（2026-11）
+- **起步法**：從「最常重複糾正 AI 的那件事」下手（例如提交 PR 前的測試與 Commit 格式），寫成一份不到一百行的 `SKILL.md` 放團隊倉庫；私有規範放私有 Git 倉庫即可
+- **安裝第三方技能前**：除上方安全注意事項外，多一步先用沙箱評測工具（如 NVIDIA SkillEvaluator）跑過再進正式環境——評測工具比較見 [[agent-skill-evaluation-tools-comparison]]；功能高度重疊的技能避免同時安裝，以免觸發錯亂

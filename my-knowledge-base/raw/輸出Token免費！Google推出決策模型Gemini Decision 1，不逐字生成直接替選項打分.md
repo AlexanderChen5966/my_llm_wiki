@@ -8,7 +8,7 @@ created: 2026-11-13
 description: "Google推出Gemini Decision 1，不逐字寫答案、只替選項打分，專攻是非、選擇與評分判斷，約0.25秒回傳，輸出token完全免費。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 如果只是要AI回答「是」或「不是」，其實不必讓它寫出一整段話。Google在美國時間11月11日推出Gemini Decisions API，搭配新模型Gemini Decision 1，專門處理是非、選擇與評分三種有固定選項的判斷題。模型不逐字生成回答，而是一次替所有選項打分，回傳機率與信心分數。
 

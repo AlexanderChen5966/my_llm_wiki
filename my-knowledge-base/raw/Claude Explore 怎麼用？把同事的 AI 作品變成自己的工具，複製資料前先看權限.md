@@ -8,7 +8,7 @@ created: 2026-12-11
 description: "Claude Explore 讓你找出同事與創作者分享的互動工具，再免寫程式改成私人版本。整理公共瀏覽、Team／Enterprise 入口、檔案與儲存資料的複製規則，以及推薦用量、手機和台灣使用限制。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 同事用 Claude 做好的任務看板，另一組卻重新做了一次。Claude Explore 把團隊已分享的作品集中起來，讓需要工具的人先找到可用版本，再決定要直接使用還是改成自己的工具。
 

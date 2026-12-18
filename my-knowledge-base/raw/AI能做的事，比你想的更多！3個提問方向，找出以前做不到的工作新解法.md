@@ -8,7 +8,7 @@ created: 2026-12-08
 description: "AI能做的事變多了，我們交辦任務的方式也能跟著改變。從追問流程瓶頸、交代想達成的結果，到用大膽目標挑戰舊假設，3個提問方向，帶你找出工作新解法。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 [![](https://pk-img.learnin.tw/prod/photos/2026-11/img-1795680706-16434.gif)](https://bnext.surveycake.biz/s/we8VP?utm_source=web_bn&utm_medium=logo_banner&utm_campaign=2026_AI%20TAIWAN&utm_content=182247&utm_term=channel_all)
 

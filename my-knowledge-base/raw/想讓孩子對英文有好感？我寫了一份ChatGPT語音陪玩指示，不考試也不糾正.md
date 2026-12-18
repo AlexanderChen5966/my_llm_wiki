@@ -8,7 +8,7 @@ created: 2026-11-05
 description: "想讓孩子自然接觸英文，我把 ChatGPT 設定成陪玩夥伴。結合孩子熟悉的歌曲、繪本，從簡單遊戲開始，附上可以照著設定的 6 張圖卡。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 2026.11.04 | [職場/工作術](https://www.bnext.com.tw/categories/digitalskill)
 

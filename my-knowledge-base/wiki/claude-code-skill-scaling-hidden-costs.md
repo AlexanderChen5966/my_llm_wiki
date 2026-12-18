@@ -65,3 +65,4 @@ asset_value: 64
 - [[claude-code-official-skills-top10-2026]] — 性質不同：該篇是推薦榜單，本篇是底層行為的技術實測方法論，互為補充而非合併
 - [[claude-code-skill-survivors-20-picks]] — 性質不同：該篇是精選清單，本篇聚焦規模化後的隱性成本（字數預算/靜默截斷/限制模式全滅），互建連結供交叉參考
 - [[claude-code-prompt-audit-scope-trap]] — 同作者（suwa_nobu）系列、同屬「Claude Code 靜默失效」：本篇是 skill 說明被靜默清空，該篇是 `/doctor prompt-audit` 在 `-p` 下稽核範圍靜默縮水（2026-09-29 新增）
+- [[skill-file-maintenance-practices]] — 📎 2026-12-16 新增：本篇談 skill「數量」變多的隱性成本；該篇談單一 skill「內容」變長後怎麼整理

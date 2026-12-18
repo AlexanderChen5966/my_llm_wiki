@@ -187,3 +187,12 @@ gh skill install K-Dense-AI/scientific-agent-skills scanpy  # 指定單一 skill
 | 地理空間（2）| GeoPandas、GeoMaster（500+ 範例） |
 | 科學溝通（20+）| 文獻查詢、科學寫作、LaTeX 海報、Mermaid 圖 |
 | 研究方法論（12+）| 假設生成、批判思考、What-If Oracle、grant writing |
+
+## 補充資料（來源：aiposthub〈Claude Code Templates 破 3.4 萬星！〉，2026-11-23）
+
+**2026-12-15 補充（來源：AI Post Hub〈Claude Code Templates 破 3.4 萬星！1,980+ Skills、Agents 與 MCP 單行安裝工具解析〉，Philo，2026-11-23，https://www.aiposthub.com/davila7-claude-code-templates-34k-stars/）**：GitHub 專案介紹文，作者未實測；星數、元件數、旗標與版本皆為 2026-11 快照，容易過時。更新上表 `davila7/claude-code-templates` 一列：
+- **規模**：34k 星（上表 27k 為 2026-05 數字）、MIT、11 類 1,980+ 元件——Skills 918、Agents 422、Commands 288、MCPs 119、Settings 80、Hooks 63、Mods 50、Loops 18、Templates 14、Sandboxes 11、Plugins 1
+- **安裝是合併不是覆蓋**；`aitmpl.com` 可先預覽元件實際會寫入哪些檔案，也能勾選多個元件組成一條 `npx` 指令（`--skill`／`--agent`／`--command`／`--mcp`／`--hook`／`--setting`／`--mod`／`--loop`，加 `--yes` 略過確認）
+- **本機工具**：`--analytics`（localhost:3333 用量儀表板）、`--chats`（localhost:9876 對話紀錄瀏覽）、`--health-check`（診斷安裝與專案設定）；儀表板只綁 127.0.0.1
+- 🔴 CLI **1.31.0 移除 17 個舊旗標**（`--plugins`、`--skills-manager`、`--studio`、`--agents` 等），舊教學會失敗；盤點已裝元件改用 `--mod ui/stack-viewer` 後在 Claude Code 打 `/stack`
+- 建議與本條 T 一致：採「最小必要組合」，依專案類型挑三類元件；套用前先在 aitmpl.com 檢查 Hook 腳本與 MCP 權限（對照 [[github-skill-security-audit]]），用 `--analytics` 觀察實際呼叫頻率再移除不常用的。另見 [[agent-skills-toolkit]]

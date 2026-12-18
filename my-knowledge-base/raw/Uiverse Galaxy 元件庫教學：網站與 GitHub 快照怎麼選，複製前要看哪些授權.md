@@ -8,7 +8,7 @@ created: 2026-11-13
 description: "Uiverse Galaxy 元件庫教學。想做一個有質感的按鈕或載入動畫，從現成元件改起通常比空白畫面快。但 Uiverse 網站和 GitHub Galaxy 倉庫，不一定代表同一個更新時間點。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 想做一個有質感的按鈕或載入動畫，從現成元件改起通常比空白畫面快。但 Uiverse 網站和 GitHub Galaxy 倉庫，不一定代表同一個更新時間點。
 

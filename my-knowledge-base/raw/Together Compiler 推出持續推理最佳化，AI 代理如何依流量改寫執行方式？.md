@@ -8,7 +8,7 @@ created: 2026-11-05
 description: "Together Compiler 讓 AI 代理持續調整推理執行方式。拆解持久引擎、252 倍實驗吞吐與最高 2.6 倍推理數字，以及正式部署和有限測試的差異。"
 tags:
   - "clippings"
-status: "inbox"
+status: processed
 ---
 開放模型換得快，使用者輸入長度和同時上線人數也會改變，推理服務很難一直沿用同一套最佳設定。
 
